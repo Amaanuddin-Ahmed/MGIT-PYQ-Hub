@@ -261,15 +261,24 @@ html:not([data-theme="dark"]) :is(.semester-cards-grid .semester-card-upcoming, 
   background: var(--library-lilac-glass);
   border-color: #d2c5e3;
 }
-html:not([data-theme="dark"]) .subjects-grid .subject-card:is([data-subject="s1-matrices"], [data-subject="s1-electronics"]) {
+html:not([data-theme="dark"]) .subjects-grid .subject-card:is(
+  [data-subject="s1-matrices"], [data-subject="s1-electronics"],
+  [data-subject="s2-ode-vc"], [data-subject="s2-english"],
+  [data-subject="s4-networks"]
+) {
   background: var(--library-lilac-glass);
   border-color: #d2c5e3;
 }
-html:not([data-theme="dark"]) .subjects-grid .subject-card[data-subject="s1-chemistry"] {
+html:not([data-theme="dark"]) .subjects-grid .subject-card:is(
+  [data-subject="s1-chemistry"], [data-subject="s2-physics"], [data-subject="s4-os"]
+) {
   background: linear-gradient(112deg, #f6fbf9, #eaf5ef 56%, #daeee4);
   border-color: #c2dbcd;
 }
-html:not([data-theme="dark"]) .subjects-grid .subject-card[data-subject="s1-electrical"] {
+html:not([data-theme="dark"]) .subjects-grid .subject-card:is(
+  [data-subject="s1-electrical"], [data-subject="s2-graphics"],
+  [data-subject="s4-algorithms"], [data-subject="s4-ml"]
+) {
   background: linear-gradient(112deg, #fdf5f8, #faeaf0 56%, #f4dce7);
   border-color: #e3c7d4;
 }
