@@ -1,127 +1,89 @@
-# 🏛️ MGIT PYQ Hub — CSE Semester III
+# 🏛️ MGIT PYQ Hub
 
-[![Curriculum](https://img.shields.io/badge/Curriculum-MGIT%20%7C%20CSE%20Semester%20III-1e3a8a.svg)](https://mgit.ac.in)
-[![Source Drive](https://img.shields.io/badge/Google%20Drive-101%20Verified%20Files-2563eb.svg)](https://drive.google.com/drive/folders/1v_S2vjhz1mAkgfUk1WHkxIcyEMS_RlNr?usp=sharing)
+[![Live Site](https://img.shields.io/badge/Live%20Site-mgit--pyq--hub.vercel.app-2563eb.svg)](https://mgit-pyq-hub.vercel.app/)
+[![Curriculum](https://img.shields.io/badge/Curriculum-MGIT%20CSE%20%7C%20MR--25-1e3a8a.svg)](https://mgit.ac.in)
+[![Google Drive](https://img.shields.io/badge/Google%20Drive-Direct%20Access-0f9d58.svg)](https://drive.google.com/drive/folders/1ACP5xm7NUdgXR7Go0sUV_5lULXVKGzrF?usp=sharing)
 [![License: MIT](https://img.shields.io/badge/License-MIT-slate.svg)](LICENSE)
 
-> **Your all-in-one platform for MGIT CSE Semester III Previous Year Questions, Notes and Study Resources.**
+> **Your all-in-one study platform for MGIT CSE Notes, Previous Year Questions (PYQs), Practice Tools, and Direct Google Drive Folders (Semesters I–IV · MR-25).**
+
+🌐 **Live Website:** [https://mgit-pyq-hub.vercel.app](https://mgit-pyq-hub.vercel.app/)
 
 ---
 
-## 📖 Overview
+## 📁 Direct Google Drive Links
 
-**MGIT PYQ Hub** is a clean, formal web application specifically engineered for **Mahatma Gandhi Institute of Technology (MGIT)** Computer Science and Engineering students (B.Tech II Year, Semester I / Semester III).
+Jump straight into the shared Google Drive folders anytime:
 
-Instead of sifting through fragmented folders, handwritten copies, or unorganized PDFs, MGIT PYQ Hub organizes **101 authentic past papers and lecture notes** from the official SEM 3 Google Drive repository into a streamlined, accessible academic interface.
-
----
-
-## 📚 Subject Coverage (MGIT CSE Semester III)
-
-The platform strictly covers all **7 syllabus subjects**, each organized with dedicated **Notes** and **PYQs** subfolders:
-
-| Subject | Short Code | Verified Past Papers | Notes & Materials | Direct Drive Links |
-| :--- | :---: | :---: | :---: | :---: |
-| Discrete Mathematics | `DM` | 24 Papers (PDF/Scanned) | 22 Unit Notes & Slide Decks | Dedicated Notes & PYQs Folders |
-| Computer Organization & Architecture | `COA` | 21 Past Papers | 29 Unit Notes, Slides & Revision Guides | Dedicated Notes & PYQs Folders |
-| Object-Oriented Programming through Java | `OOPJ` | 20 Past Papers | 19 Verified Notes & Question Banks | Dedicated Notes & PYQs Folders |
-| Database Management Systems | `DBMS` | 12 Past Papers | 11 Unit Notes, Slides & Question Banks | Dedicated Notes & PYQs Folders |
-| Software Engineering | `SE` | 17 Past Papers | 5 Unit Notes & Slides | Dedicated Notes & PYQs Folders |
-| Environmental Studies | `ES` | 3 Papers & Solution Keys | 5 Comprehensive Unit Notes | Dedicated Notes & PYQs Folders |
-| Innovation and Entrepreneurship | `I&E` | Drive Bank Initialized | 1 Verified Unit 5 Note | Dedicated Notes & PYQs Folders |
+| Folder | Direct Link |
+| :--- | :--- |
+| **Main Hub Drive (All Semesters)** | [Open Main Drive Folder](https://drive.google.com/drive/folders/1ACP5xm7NUdgXR7Go0sUV_5lULXVKGzrF?usp=sharing) |
+| **Semester 1** | [Open SEM 1 Drive](https://drive.google.com/drive/folders/11_vmk8TTRl-_cQZLKqR3XPtV0e674KbF) |
+| **Semester 2** | [Open SEM 2 Drive](https://drive.google.com/drive/folders/1e3nXCGZOJCMnV3NWg8F0gD0UFpiae0lZ) |
+| **Semester 3** | [Open SEM 3 Drive](https://drive.google.com/drive/folders/1v_S2vjhz1mAkgfUk1WHkxIcyEMS_RlNr) |
+| **Semester 4** | [Open SEM 4 Drive](https://drive.google.com/drive/folders/1F2NJHv9Wlxy1LidxsZrYf7gIQfwd3rYe) |
 
 ---
 
-## ✨ Key Features & Architecture
+## ✨ What MGIT PYQ Hub Offers
 
-### 1. Two-Step Subject Navigation
-- **Focused Study Category Selection**: When a student selects any subject, the hub presents two clear, tactile choice cards:
-  - **[ 📄 Notes & Resources ]**: Unit-wise lecture notes, question bank answers, and faculty slides.
-  - **[ 📚 Previous Year Questions (PYQs) ]**: Curated semester exam questions with recurrence tracking, filters, and direct PDF links.
-- **Dynamic Category Breadcrumb**: Once inside a category, students can toggle between Notes and PYQs with a single click, or return to choose another subject.
-
-### 2. Direct-to-Paper PDF Links
-- Every question card links directly to its verified Google Drive question paper PDF (`driveFileId`), eliminating the need to browse through dozens of unorganized files.
-
-### 3. Integrated Google Gemini AI Study Assistant
-- Uses a server-side Gemini proxy (`/api/gemini`) so students can use the study assistant without exposing the API key in browser code. Configure `GEMINI_API_KEY` privately in Vercel.
-- Delivers academic concept explanations, code implementations, formula derivations, and university examination scoring blueprints.
-
-### 4. Modern, Human-Centric Typography
-- Crafted with modern fonts (**Plus Jakarta Sans** and **Inter**) with comfortable line-height, soft borders, and zero AI-generated visual clutter.
-
-### 5. Flexible Multi-Format Contributions
-- Students can contribute study notes, question papers, and assignment solutions supporting **PDF, Word (.docx), PowerPoint (.pptx), and Images**.
-- No roll number is collected, keeping contributions private and frictionless. Every submission is reviewed by the maintainer before it is added to the shared Drive folders.
-
-### 7. Direct Feedback & Attribution
-- Dedicated feedback division connecting directly to WhatsApp: [Got an Idea to Improve ? Let me know](https://wa.me/916303191696).
-- Attribution: **Made by Amaan..**
+- **Semester-Wise Library (Semesters I–IV):** Clean home entrance with direct navigation into subjects, **Notes & Resources**, **Previous Year Questions (PYQs)**, and matching Google Drive folders.
+- **Built-in Study Experience:** In-site Notes Reader, PYQ filters & recurrence tags, Quiz & Flashcard revision mode, and saved study progress.
+- **AI Study Assistant:** Integrated Gemini assistant backed by a secure server-side `/api/gemini` endpoint (`GEMINI_API_KEY` configured privately on Vercel).
+- **Light & Dark Mode + PWA Support:** Smooth responsive UI for desktop and mobile with Add-to-Home-Screen install support and a guided onboarding tour for first-time visitors.
+- **Privacy-First Contributions & Feedback:** No student login or roll-number tracking required.
 
 ---
 
-## 📁 Repository Structure
+## 📁 Repository Overview
 
-```
-CSE-III-sem/
-├── index.html                   # Main single-page application interface
-├── style.css                    # Formal academic light stylesheet
-├── app.js                       # Interactive UI, filters, modal logic & practice engine
-├── pyq-data.js                  # Authentic questions database, notes & Drive metadata
-├── MGIT_PYQ_HUB_MASTER_SPEC.md  # Master product & technical specification
-├── README.md                    # Project documentation
-├── LICENSE                      # MIT License
-├── .gitignore                   # Safe version control ignores
-├── .env.example                 # Environment variables template
-├── docs/                        # Complete Phase 0 & Phase 1 documentation
-│   ├── PROJECT_SPEC.md
-│   ├── ARCHITECTURE.md
-│   ├── DATABASE_SCHEMA.md
-│   ├── DATA_INGESTION.md
-│   ├── DRIVE_SYNC.md
-│   ├── GEMINI_AI.md
-│   ├── SECURITY.md
-│   ├── BACKUP_RESTORE.md
-│   ├── DEPLOYMENT.md
-│   ├── ANALYTICS.md
-│   ├── TESTING.md
-│   ├── TROUBLESHOOTING.md
-│   ├── INITIAL_AUDIT.md
-│   └── inventory/
-│       └── source_drive_inventory.md # 101-file verified Drive inventory
-└── .agents/
-    └── skills/
-        └── mgit-pyq-hub/
-            └── SKILL.md         # Antigravity operational skill
+```text
+├── index.html                  # Single-page application shell
+├── app.js                      # Navigation, study views, AI chat, onboarding & rating UI
+├── style.css                   # Base light stylesheet & responsive layout
+├── css/                        # Dark theme & study-library component styles
+├── data/                       # Semester catalog & runtime PYQ/practice bundles
+├── api/gemini.js               # Server-side Vercel function for AI Study Assistant
+├── server.js                   # Local Node HTTP preview server
+├── sw.js                       # Service worker & offline shell caching
+├── manifest.webmanifest        # PWA manifest & icons
+├── scripts/                    # Data build, cache stamping & verification utilities
+├── AGENTS.md                   # Coding guidelines for AI/developer workflows
+├── vercel.json                 # Vercel headers & SPA routing config
+└── LICENSE                     # MIT License
 ```
 
 ---
 
-## 🚀 Getting Started
+## 🚀 Local Setup
 
-### Local Setup
 1. Clone the repository:
    ```bash
-   git clone https://github.com/Amaanuddin-Ahmed/CSE-III-sem.git
-   cd CSE-III-sem
+   git clone https://github.com/Amaanuddin-Ahmed/MGIT-PYQ-Hub.git
+   cd MGIT-PYQ-Hub
    ```
-2. Start the local preview server from the repository folder:
+2. Start the local preview server:
    ```bash
    node server.js
    ```
-3. Open [http://127.0.0.1:5050](http://127.0.0.1:5050) in a browser. The question banks load on demand over HTTP, so opening `index.html` directly with `file://` will not load PYQs.
+3. Open [http://127.0.0.1:5050](http://127.0.0.1:5050) in your browser *(note: study banks load over HTTP, so use the local server rather than opening `index.html` via `file://`)*.
 
-When you update the source question data in `pyq-data.js`, run `npm run build:runtime-data` before pushing so the per-subject browser data stays in sync.
+### Useful Commands
+- `npm run verify` — Run syntax and runtime integrity checks (`scripts/verify-all.js`)
+- `npm run build:runtime-data` — Rebuild lightweight runtime data bundles after updating `pyq-data.js`
+- `npm run stamp` — Stamp the current build commit hash into `sw.js` and `version.json` before production deploys
 
 ---
 
-## 🔒 Security & Privacy Notice
-- Never commit private API keys or `.env` secrets into Git. The AI key lives only in the server environment.
-- Contributions are reviewed privately before publication; the public site has no sign-in, no admin dashboard and no visitor accounts.
+## 🔒 Security & Privacy
+
+- Never commit `.env`, `.env.local`, or private API keys (`GEMINI_API_KEY`, Supabase service keys) to Git. Configure environment variables privately in Vercel / local `.env.local`.
+- The public site requires no visitor accounts or sign-in.
 
 ---
 
 ## 💬 Feedback & Connect
 
-- **WhatsApp**: [Got an Idea to Improve ? Let me know](https://wa.me/916303191696)
-- **Maintainer**: Amaan
+- **WhatsApp:** [Got an idea? Help improve it](https://wa.me/916303191696)
+- **Rate the Hub:** [Share quick feedback](https://tally.so/r/8N1QaP)
+- **Maintainer:** [Amaan](https://www.linkedin.com/in/amaanuddin-ahmed-725617340)

@@ -6,7 +6,7 @@
 
 **Initial audience:** Mahatma Gandhi Institute of Technology (MGIT), CSE, Semester III students
 
-**Primary repository:** https://github.com/Amaanuddin-Ahmed/CSE-III-sem
+**Primary repository:** https://github.com/Amaanuddin-Ahmed/MGIT-PYQ-Hub
 
 **Primary source Drive folder supplied by the owner:** https://drive.google.com/drive/folders/1v_S2vjhz1mAkgfUk1WHkxIcyEMS_RlNr?usp=sharing
 
@@ -768,7 +768,7 @@ Authenticated admins can perform the specific management actions granted to thei
 
 ## 40. Repository and branches
 
-Use the existing repository: `https://github.com/Amaanuddin-Ahmed/CSE-III-sem`.
+Use the existing repository: `https://github.com/Amaanuddin-Ahmed/MGIT-PYQ-Hub`.
 
 The repository is owned by the owner's personal GitHub account and may remain separate from the Google account owning the Drive archive. They are separate services and separate storage quotas. The code repo does not consume Google Drive storage.
 
@@ -783,7 +783,7 @@ GitHub history can preserve old code and old content after a file is removed fro
 Create and maintain this structure as appropriate to the actual framework; do not force an unnecessary file into existence if a framework has a better conventional location. Document any justified variation.
 
 ```text
-CSE-III-sem/
+MGIT-PYQ-Hub/
   README.md
   AGENTS.md
   .gitignore
@@ -1407,7 +1407,7 @@ Any major change to schema, Drive flow, AI architecture or deployment process mu
 After loading this file into the repository, paste the following first-stage prompt in the Antigravity agent panel. This is **not** the instruction to build and deploy the entire system blindly. It is the safe discovery/setup stage. Continue to use this specification as the reference for the subsequent implementation phases.
 
 ```text
-Read MGIT_PYQ_HUB_MASTER_SPEC.md from beginning to end before acting. Read the existing README.md, AGENTS.md if present, package files, source files, git status/history and current folder structure. You are working in the existing repository https://github.com/Amaanuddin-Ahmed/CSE-III-sem and the currently connected local workspace. Do not create a second unrelated repository.
+Read MGIT_PYQ_HUB_MASTER_SPEC.md from beginning to end before acting. Read the existing README.md, AGENTS.md if present, package files, source files, git status/history and current folder structure. You are working in the existing repository https://github.com/Amaanuddin-Ahmed/MGIT-PYQ-Hub and the currently connected local workspace. Do not create a second unrelated repository.
 
 The product is MGIT PYQ Hub for MGIT CSE Semester III. The source Drive folder supplied by the owner is https://drive.google.com/drive/folders/1v_S2vjhz1mAkgfUk1WHkxIcyEMS_RlNr?usp=sharing. The supplied Supabase project URL is https://nnqhtpuylejrahgfklzw.supabase.co, project reference nnqhtpuylejrahgfklzw. The owner expects Mumbai ap-south-1, but you must verify the actual region in the dashboard and report the evidence rather than infer region from the URL. WhatsApp feedback URL is https://wa.me/916303191696. Gemini key must be read from a private server environment variable named GEMINI_API_KEY. Do not request, print, commit, or invent its value.
 
@@ -1792,7 +1792,7 @@ The app should make Gemini calls through a server endpoint. It should precompute
 
 Repository:
 
-https://github.com/Amaanuddin-Ahmed/CSE-III-sem
+https://github.com/Amaanuddin-Ahmed/MGIT-PYQ-Hub
 
 Vercel:
 
@@ -1800,7 +1800,7 @@ https://vercel.com/docs
 
 Use the existing repository as the single codebase. Since the local folder is already open in Antigravity, a GitHub MCP is not needed to start. Use `git status`, review diffs, run tests and commit intentional code/documentation changes. Do not store each student PDF or the live database dump in the public repository. Per-approval GitHub commits would expose student-supplied academic files and grow the repo unnecessarily. A commit for a safe, small, non-sensitive metadata manifest can be considered separately, but Drive and Supabase remain the source of truth for documents and application data.
 
-After the application builds locally and a preview is tested, sign in to Vercel with GitHub, import `Amaanuddin-Ahmed/CSE-III-sem`, configure environment variables privately, deploy a preview and test it before production. The site uses Vercel Analytics for page views and traffic. Store subject/chapter/feature usage counters in Supabase if you need product-specific analytics on the Hobby plan; Vercel custom events have plan-dependent availability. Documentation: https://vercel.com/docs/analytics and https://vercel.com/docs/analytics/limits-and-pricing.
+After the application builds locally and a preview is tested, sign in to Vercel with GitHub, import `Amaanuddin-Ahmed/MGIT-PYQ-Hub`, configure environment variables privately, deploy a preview and test it before production. The site uses Vercel Analytics for page views and traffic. Store subject/chapter/feature usage counters in Supabase if you need product-specific analytics on the Hobby plan; Vercel custom events have plan-dependent availability. Documentation: https://vercel.com/docs/analytics and https://vercel.com/docs/analytics/limits-and-pricing.
 
 Potential runtime variable names (the agent must document exact actual usage and not set fake values):
 

@@ -2,10 +2,10 @@
 
 ## 1. Project Context
 - **Project Name:** MGIT PYQ Hub
-- **Purpose:** Public academic resource website for Mahatma Gandhi Institute of Technology (MGIT) CSE Semester III students.
-- **Repository:** `https://github.com/Amaanuddin-Ahmed/CSE-III-sem`
+- **Purpose:** Public academic resource website for Mahatma Gandhi Institute of Technology (MGIT) CSE students (Semesters I–IV, MR-25).
+- **Repository:** `https://github.com/Amaanuddin-Ahmed/MGIT-PYQ-Hub`
 - **Source of Truth:** [`MGIT_PYQ_HUB_MASTER_SPEC.md`](file:///c:/Users/DELL/OneDrive/Desktop/Exm%20prep/CSE-III-sem/MGIT_PYQ_HUB_MASTER_SPEC.md)
-- **Primary Google Drive:** `https://drive.google.com/drive/folders/1v_S2vjhz1mAkgfUk1WHkxIcyEMS_RlNr?usp=sharing` (101 verified files across 6 subject subfolders + 1 empty/contribution bank).
+- **Primary Google Drive:** `https://drive.google.com/drive/folders/1ACP5xm7NUdgXR7Go0sUV_5lULXVKGzrF?usp=sharing` (Semesters I–IV hub; Semester III includes 101 verified indexed files across 6 subject subfolders + 1 contribution bank).
 - **Supabase Reference:** `nnqhtpuylejrahgfklzw` (`https://nnqhtpuylejrahgfklzw.supabase.co`).
 
 ---

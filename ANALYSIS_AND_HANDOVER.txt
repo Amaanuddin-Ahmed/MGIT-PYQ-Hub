@@ -2,7 +2,7 @@
 MGIT PYQ HUB — MOBILE UX OVERHAUL & PRODUCTION HANDOVER REPORT
 ================================================================================
 Timestamp: 2026-10-29
-Branch: main (https://github.com/Amaanuddin-Ahmed/CSE-III-sem)
+Branch: main (https://github.com/Amaanuddin-Ahmed/MGIT-PYQ-Hub)
 Production URL: https://mgit-pyq-hub.vercel.app/
 Target Audience: Senior Full-Stack Engineer, Mobile QA Lead, and Gemini 3.8 / LLM Agents
 ================================================================================

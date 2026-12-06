@@ -8,7 +8,7 @@
  * - External Drive, Gemini and Tally requests always go straight to the network.
  */
 
-const CACHE_NAME = 'mgit-hub-v2026.12.05-1e4a04e';
+const CACHE_NAME = 'mgit-hub-v2026.12.06-120151c';
 
 const STATIC_ASSETS = [
   './',

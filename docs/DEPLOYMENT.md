@@ -3,7 +3,7 @@
 ## 1. Vercel Deployment (Production App)
 1. **Connect GitHub:**
    - Log in to [Vercel](https://vercel.com).
-   - Click **Add New** > **Project** and import `Amaanuddin-Ahmed/CSE-III-sem`.
+   - Click **Add New** > **Project** and import `Amaanuddin-Ahmed/MGIT-PYQ-Hub`.
 2. **Configure Environment Variables:**
    Under **Project Settings** > **Environment Variables**, add:
    - `NEXT_PUBLIC_SUPABASE_URL`: `https://nnqhtpuylejrahgfklzw.supabase.co`
@@ -17,10 +17,10 @@
 ---
 
 ## 2. GitHub Pages Deployment (Static Client Alternative)
-1. Open [Amaanuddin-Ahmed/CSE-III-sem](https://github.com/Amaanuddin-Ahmed/CSE-III-sem).
+1. Open [Amaanuddin-Ahmed/MGIT-PYQ-Hub](https://github.com/Amaanuddin-Ahmed/MGIT-PYQ-Hub).
 2. Go to **Settings** > **Pages**.
 3. Under **Build and deployment**:
    - Source: `Deploy from a branch`
    - Branch: `main` / `root`
 4. Click **Save**. The static client will be accessible at:
-   `https://Amaanuddin-Ahmed.github.io/CSE-III-sem/`
+   `https://Amaanuddin-Ahmed.github.io/MGIT-PYQ-Hub/`
