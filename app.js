@@ -3721,55 +3721,64 @@ Do not provide meta-advice, revision hints, or disclaimers—write the actual wo
     });
   }
 
-  const GEMINI_SUGGESTIONS_BY_SEMESTER = {
-    home: [
-      { subjectId: 's1-pps', iconClass: 'oopj', icon: 'fa-solid fa-code', title: 'PPS C Pointers & Recursion', sub: 'Pointers, arrays, dynamic memory & recursion', query: 'Explain Pointers and Recursion in C (PPS) with clear memory diagrams and code examples' },
-      { subjectId: 's1-matrices', iconClass: 'dm', icon: 'fa-solid fa-square-root-variable', title: 'Matrices & Eigenvalues', sub: 'Rank, Cayley-Hamilton & diagonalization', query: 'How to find Eigenvalues, Eigenvectors, and apply Cayley-Hamilton Theorem in Matrices and Calculus' },
-      { subjectId: 's2-data-structures', iconClass: 'coa', icon: 'fa-solid fa-diagram-project', title: 'Data Structures Trees & Graphs', sub: 'AVL rotations, BST & BFS/DFS traversals', query: 'Explain AVL Tree rotations (LL, RR, LR, RL) and BFS vs DFS graph traversals in Data Structures' },
-      { subjectId: 'DBMS', iconClass: 'dbms', icon: 'fa-solid fa-database', title: 'DBMS Normalization', sub: '1NF to BCNF closures & anomalies', query: 'DBMS Schema Normalization: Explain 1NF, 2NF, 3NF, BCNF with table decomposition examples' },
-      { subjectId: 's4-os', iconClass: 'se', icon: 'fa-solid fa-gears', title: 'OS Deadlocks & Scheduling', sub: 'Banker’s algorithm, CPU scheduling & paging', query: 'Explain Deadlock avoidance using Banker’s Algorithm and CPU scheduling algorithms in Operating Systems' },
-      { subjectId: 's4-algorithms', iconClass: 'coa', icon: 'fa-solid fa-sitemap', title: 'ADA Dynamic Programming', sub: '0/1 Knapsack, LCS & Dijkstra’s algorithm', query: 'Explain Dynamic Programming approach for 0/1 Knapsack and Longest Common Subsequence in Algorithm Design and Analysis' }
-    ],
-    1: [
-      { subjectId: 's1-pps', iconClass: 'oopj', icon: 'fa-solid fa-code', title: 'PPS Pointers & Functions', sub: 'Call by reference, recursion & arrays in C', query: 'Explain Pointers, Call by Reference, and Recursion in C (Programming for Problem Solving) with examples' },
-      { subjectId: 's1-matrices', iconClass: 'dm', icon: 'fa-solid fa-square-root-variable', title: 'Matrices & Calculus', sub: 'Eigenvalues, Rank & Mean Value Theorems', query: 'How to solve Rank of a Matrix, Eigenvalues, and Cayley-Hamilton Theorem problems step-by-step' },
-      { subjectId: 's1-chemistry', iconClass: 'se', icon: 'fa-solid fa-flask', title: 'Engineering Chemistry', sub: 'Electrochemistry, polymers & water hardness', query: 'Explain Electrochemical cells, Nernst equation, and EDTA method for water hardness in Engineering Chemistry' },
-      { subjectId: 's1-electrical', iconClass: 'dbms', icon: 'fa-solid fa-bolt', title: 'Basic Electrical Engineering', sub: 'Thevenin’s theorem, AC circuits & transformers', query: 'Explain Thevenin’s and Superposition Theorems and single-phase transformer working in Basic Electrical Engineering' },
-      { subjectId: 's1-electronics', iconClass: 'coa', icon: 'fa-solid fa-microchip', title: 'Electronic Devices & Circuits', sub: 'PN junction diode, BJT & FET characteristics', query: 'Explain PN Junction Diode V-I characteristics, Half/Full-wave rectifiers, and BJT CE configuration in EDC' }
-    ],
-    2: [
-      { subjectId: 's2-data-structures', iconClass: 'coa', icon: 'fa-solid fa-diagram-project', title: 'Data Structures', sub: 'Stacks, queues, BST rotations & sorting', query: 'Explain Linked Lists, Binary Search Trees, and Quick Sort vs Merge Sort time complexities in Data Structures' },
-      { subjectId: 's2-ode-vc', iconClass: 'dm', icon: 'fa-solid fa-infinity', title: 'ODE & Vector Calculus', sub: 'Exact ODEs, Stokes’ & Gauss’ divergence', query: 'Explain Exact Differential Equations, Green’s Theorem, Stokes’ Theorem, and Gauss Divergence Theorem with steps' },
-      { subjectId: 's2-physics', iconClass: 'se', icon: 'fa-solid fa-atom', title: 'Advanced Engineering Physics', sub: 'Quantum mechanics, lasers & semiconductors', query: 'Explain Schrödinger wave equation, Ruby/He-Ne Lasers, and Hall Effect in Advanced Engineering Physics' },
-      { subjectId: 's2-graphics', iconClass: 'dbms', icon: 'fa-solid fa-ruler-combined', title: 'EG-CAD Projections', sub: 'Orthographic, isometric & conic sections', query: 'Explain First Angle vs Third Angle Orthographic Projection and Isometric Projections in Engineering Graphics' },
-      { subjectId: 's2-english', iconClass: 'oopj', icon: 'fa-solid fa-book-open-reader', title: 'English for Skill Enhancement', sub: 'Technical writing, précis & formal reports', query: 'How to structure a formal Technical Report, Précis writing, and official business letters for Engineering English' }
-    ],
-    3: [
-      { subjectId: 'COA', iconClass: 'coa', icon: 'fa-solid fa-microchip', title: 'COA Addressing Modes', sub: 'Direct, Indirect, Indexed & diagrams', query: 'Explain Addressing Modes in Computer Organization (COA) with clear memory diagrams' },
-      { subjectId: 'DBMS', iconClass: 'dbms', icon: 'fa-solid fa-database', title: 'DBMS Normalization', sub: '1NF to BCNF closures & anomalies', query: 'DBMS Schema Normalization: Explain 1NF, 2NF, 3NF, BCNF with table decomposition examples' },
-      { subjectId: 'DM', iconClass: 'dm', icon: 'fa-solid fa-calculator', title: 'DM Recurrence Relations', sub: 'Roots, characteristic equations & steps', query: 'How to solve Homogeneous Recurrence Relations using Characteristic Equations in Discrete Mathematics (DM)' },
-      { subjectId: 'OOPJ', iconClass: 'oopj', icon: 'fa-solid fa-code', title: 'Java OOP Differences', sub: 'Overloading vs Overriding rules', query: 'Difference between Method Overloading and Method Overriding in Java OOP with code examples' },
-      { subjectId: 'COA', iconClass: 'coa', icon: 'fa-solid fa-sitemap', title: 'Booth’s Algorithm', sub: 'Signed binary multiplication tables', query: "Booth's Signed Binary Multiplication Algorithm flowchart and step-by-step example in COA" },
-      { subjectId: 'SE', iconClass: 'se', icon: 'fa-solid fa-diagram-project', title: 'SE SDLC Models', sub: 'Waterfall vs Agile trade-offs', query: 'Software Engineering SDLC Models: Waterfall vs Agile comparison and phase deliverables' }
-    ],
-    4: [
-      { subjectId: 's4-os', iconClass: 'coa', icon: 'fa-solid fa-gears', title: 'Operating Systems', sub: 'Process synchronization, paging & deadlocks', query: 'Explain Process Synchronization (Semaphores), Banker’s Algorithm, and Page Replacement algorithms in Operating Systems' },
-      { subjectId: 's4-algorithms', iconClass: 'dbms', icon: 'fa-solid fa-sitemap', title: 'Algorithm Design & Analysis', sub: 'Divide & conquer, DP & NP-completeness', query: 'Compare Greedy vs Dynamic Programming and explain Dijkstra’s and Kruskal’s algorithms in ADA' },
-      { subjectId: 's4-networks', iconClass: 'se', icon: 'fa-solid fa-network-wired', title: 'Computer Networks', sub: 'TCP/IP layers, subnetting & routing', query: 'Explain OSI vs TCP/IP model, Sliding Window protocols, and Distance Vector vs Link State routing in Computer Networks' },
-      { subjectId: 's4-statistics', iconClass: 'dm', icon: 'fa-solid fa-chart-column', title: 'COSM Probability & Testing', sub: 'Distributions, ANOVA & hypothesis testing', query: 'Explain Binomial, Poisson, Normal distributions and t-test / chi-square hypothesis testing in COSM' },
-      { subjectId: 's4-ml', iconClass: 'oopj', icon: 'fa-solid fa-robot', title: 'Machine Learning', sub: 'Regression, SVM, decision trees & bias-variance', query: 'Explain Gradient Descent, Decision Trees (ID3/Gini), SVM, and Bias-Variance tradeoff in Machine Learning' }
-    ]
-  };
+  const GENERAL_STUDY_SUGGESTIONS = [
+    {
+      iconClass: 'dm',
+      icon: 'fa-solid fa-calendar-days',
+      title: 'Make a Study Timetable',
+      sub: 'Day-by-day exam prep plan & daily schedule',
+      query: 'Create a realistic day-by-day study timetable for my upcoming MGIT CSE exams. Ask me which subjects I have, how many days are left, and my strong or weak topics first.'
+    },
+    {
+      iconClass: 'dbms',
+      icon: 'fa-solid fa-pen-nib',
+      title: 'Exam Answer Blueprint',
+      sub: 'Structure 2-mark & 10-mark answers to score more',
+      query: 'Give me an exam answer writing blueprint for JNTUH/MGIT exams: how to structure 2-mark short answers and 10-mark long answers with headings, diagrams, and formulas.'
+    },
+    {
+      iconClass: 'coa',
+      icon: 'fa-solid fa-lightbulb',
+      title: 'Explain Any Topic Simply',
+      sub: 'Step-by-step intuition, diagrams & examples',
+      query: 'I want to understand a tough engineering topic clearly. Ask me which subject, semester, and topic I am studying, then break it down step-by-step with real examples.'
+    },
+    {
+      iconClass: 'se',
+      icon: 'fa-solid fa-bolt',
+      title: 'Rapid Revision Cheat Sheet',
+      sub: 'Key formulas, definitions & quick comparisons',
+      query: 'Build me a rapid last-minute revision cheat sheet with key definitions, important formulas, differences, and common exam mistakes. Ask me which subject or unit to cover.'
+    },
+    {
+      iconClass: 'oopj',
+      icon: 'fa-solid fa-code',
+      title: 'Code & Algorithm Dry Run',
+      sub: 'Trace C, Java, DS & logic step by step',
+      query: 'Help me trace code or an algorithm line by line with a dry-run table and time/space complexity. Tell me you are ready and ask me to share the code or problem.'
+    },
+    {
+      iconClass: 'dm',
+      icon: 'fa-solid fa-list-check',
+      title: 'Practice Quiz & Viva Prep',
+      sub: 'Test weak topics with MCQs & short questions',
+      query: 'Quiz me actively on my weak topics with MCQs, viva questions, and numericals! Ask me my semester, subject, and difficulty first, then ask one question at a time.'
+    }
+  ];
 
   function renderGeminiSuggestions() {
     if (!el.geminiPromptGrid) return;
-    const semKey = state.activeSemester ? Number(state.activeSemester) : 'home';
-    const baseList = (GEMINI_SUGGESTIONS_BY_SEMESTER[semKey] || GEMINI_SUGGESTIONS_BY_SEMESTER.home).slice();
+    const baseList = GENERAL_STUDY_SUGGESTIONS.slice();
 
-    // Prioritize suggestion matching the currently open subject if applicable.
-    if (state.currentSubject && state.currentSubject.id) {
-      const activeId = state.currentSubject.id;
-      baseList.sort((a, b) => (a.subjectId === activeId ? -1 : b.subjectId === activeId ? 1 : 0));
+    if (state.currentSubject && state.currentSubject.title) {
+      const subjName = state.currentSubject.title;
+      baseList.push({
+        iconClass: 'coa',
+        icon: 'fa-solid fa-book-open',
+        title: `Revise ${state.currentSubject.shortName || subjName}`,
+        sub: 'Important topics, PYQ patterns & key concepts',
+        query: `Help me revise the highest-yield topics and common exam questions in ${subjName} for my MGIT CSE exam.`
+      });
     }
 
     el.geminiPromptGrid.innerHTML = '';
