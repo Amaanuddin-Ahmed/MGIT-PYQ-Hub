@@ -53,7 +53,7 @@
           notesActionUrl: 'https://drive.google.com/drive/folders/1boDk6AJOWmwxdzA_9R7-wB-VelDaIqFx',
           pyqsActionUrl: 'https://drive.google.com/drive/folders/1NEKsnx9Z2I7cbvnTkRmlAzOLLAES8Tae',
           indexedNotes: 9,
-          indexedPyqs: 0,
+          indexedPyqs: 1,
           notes: [],
           questions: []
         },
@@ -93,7 +93,7 @@
           notesActionUrl: 'https://drive.google.com/drive/folders/15k7osxmlsK60m_Krz48D4NN04gAHf0VX',
           pyqsActionUrl: 'https://drive.google.com/drive/folders/1P7lsriFs5WZohacW8SINJ3ZceLZJ6fqD',
           indexedNotes: 5,
-          indexedPyqs: 0,
+          indexedPyqs: 1,
           notes: [],
           questions: []
         },
@@ -113,7 +113,7 @@
           notesActionUrl: 'https://drive.google.com/drive/folders/1gjWkFhu5p0Nfa1fc5UxTOKw9KoNAlcNx',
           pyqsActionUrl: 'https://drive.google.com/drive/folders/1Qak8v8-wRgIcsRXglZyzS4fOl_QNLqVR',
           indexedNotes: 18,
-          indexedPyqs: 0,
+          indexedPyqs: 1,
           notes: [],
           questions: []
         }
@@ -222,7 +222,7 @@
           notesActionUrl: 'https://drive.google.com/drive/folders/1Z8xERLff6DMAuyi-ma1kvIyUEwtdebxx',
           pyqsActionUrl: 'https://drive.google.com/drive/folders/1zw_emXnvPjvDndW4eUj55c1g1c-rOM1h',
           indexedNotes: 0,
-          indexedPyqs: 0,
+          indexedPyqs: 1,
           notes: [],
           questions: []
         },
@@ -378,8 +378,13 @@
     if (!sem) return [];
     if (sem.id === 3 && typeof window !== 'undefined' && window.SUBJECTS_DATA) {
       return Object.keys(window.SUBJECTS_DATA).map(function (key) {
-        return Object.assign({ semesterId: 3, hasExamSelector: true }, window.SUBJECTS_DATA[key]);
-      });
+        var sub = window.SUBJECTS_DATA[key];
+        // The original seven Semester 3 records carry no explicit semester ID and
+        // resolve as Semester 3. First-year records carry an explicit semesterId
+        // of 1 or 2 and must not leak into Semester 3.
+        if (sub.semesterId && Number(sub.semesterId) !== 3) return null;
+        return Object.assign({ semesterId: 3, hasExamSelector: true }, sub);
+      }).filter(function (sub) { return sub !== null; });
     }
     return sem.subjects || [];
   }

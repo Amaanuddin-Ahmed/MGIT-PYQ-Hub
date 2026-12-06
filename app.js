@@ -485,7 +485,12 @@
     const examKey = state.activeExam || 'sem';
     const examConfig = getExamConfig(examKey);
 
-    const subjectKeys = Object.keys(SUBJECTS_DATA);
+    const subjectKeys = Object.keys(SUBJECTS_DATA).filter(function (key) {
+      var sub = SUBJECTS_DATA[key];
+      // Semester 3 renders only the legacy records with no explicit semester ID.
+      // First-year records carry semesterId 1 or 2 and belong to Semester 1/2 tiles.
+      return !(sub.semesterId && Number(sub.semesterId) !== 3);
+    });
     subjectKeys.forEach(key => {
       const sub = Object.assign({ semesterId: 3, hasExamSelector: true }, SUBJECTS_DATA[key]);
       const card = document.createElement('button');
@@ -1193,12 +1198,52 @@ Do not provide meta-advice, revision hints, or disclaimers—write the actual wo
       updateTopDriveBtnLabel();
 
       if (isTargetSubject(sub)) {
-        state.questionDataSubject = null;
-        state.questionDataLoading = false;
+        const entry = getTargetSubjectEntry(sub) || sub;
+        const bankId = entry.id || sub.id;
+        state.questionDataSubject = bankId;
+        state.questionDataLoading = true;
         state.filteredQuestions = [];
-        if (el.pyqsDivisionBox) el.pyqsDivisionBox.setAttribute('aria-busy', 'false');
+        if (el.pyqsDivisionBox) el.pyqsDivisionBox.setAttribute('aria-busy', 'true');
         if (el.toggleAllChaptersBtn) el.toggleAllChaptersBtn.style.display = 'none';
-        renderTargetPyqsDivision(sub);
+        const questionList = el.chapterAccordionsContainer;
+        if (questionList) {
+          questionList.innerHTML = `
+            <div class="notes-reader-loading" role="status" aria-live="polite">
+              <i class="fa-solid fa-circle-notch fa-spin" aria-hidden="true"></i>
+              <span>Loading question bank…</span>
+            </div>`;
+        }
+
+        const loadQuestions = typeof window.ensureSubjectQuestionData === 'function'
+          ? window.ensureSubjectQuestionData(bankId)
+          : Promise.resolve();
+
+        loadQuestions.then(function () {
+          if (state.questionDataSubject !== bankId) return; // stale response guard
+          state.questionDataLoading = false;
+          if (state.currentSubject?.id !== sub.id || state.currentMode !== 'pyqs') return;
+          if (el.pyqsDivisionBox) el.pyqsDivisionBox.setAttribute('aria-busy', 'false');
+          renderTargetPyqsDivision(sub);
+        }).catch(function (error) {
+          if (state.questionDataSubject !== bankId) return; // stale response guard
+          state.questionDataLoading = false;
+          if (state.currentSubject?.id !== sub.id || state.currentMode !== 'pyqs') return;
+          if (el.pyqsDivisionBox) el.pyqsDivisionBox.setAttribute('aria-busy', 'false');
+          if (!questionList) return;
+          const driveUrl = sub.pyqsActionUrl || sub.pyqsUrl || sub.driveUrl || DRIVE_ROOT_URL;
+          questionList.innerHTML = `
+            <div class="empty-state-box" role="alert" style="padding: 22px; margin: 8px 0;">
+              <div class="empty-state-title">Could not load this question bank</div>
+              <div class="empty-state-sub">Check your connection and try again. The original papers are still available in Google Drive.</div>
+              <div class="empty-notes-actions">
+                <button type="button" class="btn-action-primary" id="retryQuestionBankBtn">Try again</button>
+                <a class="btn-secondary-flat" href="${escapeHtml(driveUrl)}" target="_blank" rel="noopener noreferrer">Open Drive folder</a>
+              </div>
+            </div>`;
+          const retryButton = document.getElementById('retryQuestionBankBtn');
+          if (retryButton) retryButton.addEventListener('click', () => showPyqsView({ fromHistory: true }));
+          console.error('[PYQ bank load error]', bankId, error);
+        });
       } else if (!isSem3Subject(sub)) {
         state.questionDataSubject = null;
         state.questionDataLoading = false;

@@ -191,7 +191,7 @@ const SUBJECTS_DATA = {
     "driveUrl": "https://drive.google.com/drive/folders/1l1sUY5YX0IwU0IG-KIb82NJT8iQLswMU",
     "notesUrl": "https://drive.google.com/drive/folders/1gjWkFhu5p0Nfa1fc5UxTOKw9KoNAlcNx",
     "pyqsUrl": "https://drive.google.com/drive/folders/1Qak8v8-wRgIcsRXglZyzS4fOl_QNLqVR",
-    "paperCount": 0,
+    "paperCount": 1,
     "notesCount": 18,
     "semesterId": 1,
     "chapters": {
@@ -201,7 +201,7 @@ const SUBJECTS_DATA = {
       "4": "Recursion, Structures and Unions",
       "5": "File Handling, Searching and Sorting"
     },
-    "questionCount": 0
+    "questionCount": 15
   },
   "EC": {
     "id": "EC",
@@ -217,7 +217,7 @@ const SUBJECTS_DATA = {
     "driveUrl": "https://drive.google.com/drive/folders/1JRFIEewTDOdtcXM7QZc-mvK-GCG-W1gM",
     "notesUrl": "https://drive.google.com/drive/folders/1boDk6AJOWmwxdzA_9R7-wB-VelDaIqFx",
     "pyqsUrl": "https://drive.google.com/drive/folders/1NEKsnx9Z2I7cbvnTkRmlAzOLLAES8Tae",
-    "paperCount": 0,
+    "paperCount": 1,
     "notesCount": 9,
     "semesterId": 1,
     "chapters": {
@@ -227,7 +227,7 @@ const SUBJECTS_DATA = {
       "4": "Energy Sources",
       "5": "Engineering Materials"
     },
-    "questionCount": 0
+    "questionCount": 12
   },
   "EDC": {
     "id": "EDC",
@@ -243,7 +243,7 @@ const SUBJECTS_DATA = {
     "driveUrl": "https://drive.google.com/drive/folders/1l_cFSsfvwhEtmBne427-fSDcpOQCQ8rN",
     "notesUrl": "https://drive.google.com/drive/folders/15k7osxmlsK60m_Krz48D4NN04gAHf0VX",
     "pyqsUrl": "https://drive.google.com/drive/folders/1P7lsriFs5WZohacW8SINJ3ZceLZJ6fqD",
-    "paperCount": 0,
+    "paperCount": 1,
     "notesCount": 5,
     "semesterId": 1,
     "chapters": {
@@ -253,7 +253,7 @@ const SUBJECTS_DATA = {
       "4": "Transistor Amplifiers",
       "5": "Field Effect Transistors and Advanced Devices"
     },
-    "questionCount": 0
+    "questionCount": 11
   },
   "AEP": {
     "id": "AEP",
@@ -295,7 +295,7 @@ const SUBJECTS_DATA = {
     "driveUrl": "https://drive.google.com/drive/folders/1kgR99XpMXkQL31EyNjxEO6tXR_SzmV-k",
     "notesUrl": "https://drive.google.com/drive/folders/1Z8xERLff6DMAuyi-ma1kvIyUEwtdebxx",
     "pyqsUrl": "https://drive.google.com/drive/folders/1zw_emXnvPjvDndW4eUj55c1g1c-rOM1h",
-    "paperCount": 0,
+    "paperCount": 1,
     "notesCount": 0,
     "semesterId": 2,
     "chapters": {
@@ -305,7 +305,7 @@ const SUBJECTS_DATA = {
       "4": "Entrepreneurship",
       "5": "Integrity and Professionalism"
     },
-    "questionCount": 0
+    "questionCount": 10
   },
   "EGCAD": {
     "id": "EGCAD",
@@ -2351,7 +2351,7 @@ const NOTES_DATA = [
     "subjectId": "PPS",
     "chapter": 4,
     "title": "PPS Unit IV: Structures & Unions (Slides)",
-    "fileName": "Microsoft PowerPoint - UNIT4_Structuresu0026Unions.pdf",
+    "fileName": "Microsoft PowerPoint - UNIT4_Structures&Unions.pdf",
     "fileSize": "1.62 MB",
     "driveFileId": "1eIw2NrBvH0IDN0pcFLsM1pqdvayhTbne",
     "folderUrl": "https://drive.google.com/drive/folders/1gjWkFhu5p0Nfa1fc5UxTOKw9KoNAlcNx",
@@ -2582,7 +2582,7 @@ const NOTES_DATA = [
     "subjectId": "AEP",
     "chapter": 2,
     "title": "AEP Units 1-2: Assignment Questions",
-    "fileName": "ASSIGNMENT 1u00262  QUESTIONS.pdf",
+    "fileName": "ASSIGNMENT 1&2 QUESTIONS.pdf",
     "fileSize": "112 KB",
     "driveFileId": "1n8sMxrBZslfRBLuR0p8sNEvPKh4WSPCD",
     "folderUrl": "https://drive.google.com/drive/folders/1dBqc_yoD7wcrHiK0GLZ0r10_MOwISG_b",
@@ -2648,7 +2648,7 @@ const NOTES_DATA = [
     "subjectId": "EGCAD",
     "chapter": 2,
     "title": "EG-CAD Unit 2: Points & Lines",
-    "fileName": "UNIT-II POINTS u0026 LINES.pdf",
+    "fileName": "UNIT-II POINTS & LINES.pdf",
     "fileSize": "51 KB",
     "driveFileId": "1ewztwOP2iQI2_feLtzOFmqaUSLCf2xyP",
     "folderUrl": "https://drive.google.com/drive/folders/15e4f175zjIsz4yHdzWVe0Mk7hv_Vappl",
@@ -369488,6 +369488,1741 @@ const QUESTIONS_DATABASE = [
       }
     ]
   }
+,
+{
+  "id": "PPS-A1-0001",
+  "subjectId": "PPS",
+  "chapter": 1,
+  "part": "A",
+  "marks": 2,
+  "years": [
+    2026
+  ],
+  "frequency": 1,
+  "questionNumber": "1",
+  "topicTag": "Unit 1",
+  "question": "Explain the conditional (ternary) operator with an example.",
+  "paperName": "B.Tech I Semester Supplementary Examinations, June/July 2026",
+  "driveFileId": "1suQAcIutjCAPUjixxO_TUrVDc86xJIJc",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Supplementary",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2026,
+      "month": 6,
+      "session": "June/July 2026 Supplementary",
+      "examType": "Supplementary",
+      "semester": "I",
+      "label": "June/July 2026 Supplementary",
+      "paperName": "B.Tech I Semester Supplementary Examinations, June/July 2026",
+      "driveFileId": "1suQAcIutjCAPUjixxO_TUrVDc86xJIJc",
+      "page": 1,
+      "qno": "1",
+      "marks": 2,
+      "part": "A"
+    }
+  ]
+},
+{
+  "id": "PPS-A2-0002",
+  "subjectId": "PPS",
+  "chapter": 2,
+  "part": "A",
+  "marks": 2,
+  "years": [
+    2026
+  ],
+  "frequency": 1,
+  "questionNumber": "2",
+  "topicTag": "Unit 2",
+  "question": "Write the syntax for declaring a two-dimensional array.",
+  "paperName": "B.Tech I Semester Supplementary Examinations, June/July 2026",
+  "driveFileId": "1suQAcIutjCAPUjixxO_TUrVDc86xJIJc",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Supplementary",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2026,
+      "month": 6,
+      "session": "June/July 2026 Supplementary",
+      "examType": "Supplementary",
+      "semester": "I",
+      "label": "June/July 2026 Supplementary",
+      "paperName": "B.Tech I Semester Supplementary Examinations, June/July 2026",
+      "driveFileId": "1suQAcIutjCAPUjixxO_TUrVDc86xJIJc",
+      "page": 1,
+      "qno": "2",
+      "marks": 2,
+      "part": "A"
+    }
+  ]
+},
+{
+  "id": "PPS-A3-0003",
+  "subjectId": "PPS",
+  "chapter": 1,
+  "part": "A",
+  "marks": 2,
+  "years": [
+    2026
+  ],
+  "frequency": 1,
+  "questionNumber": "3",
+  "topicTag": "Unit 1",
+  "question": "What is the scope of a variable? Define Global and Local scope.",
+  "paperName": "B.Tech I Semester Supplementary Examinations, June/July 2026",
+  "driveFileId": "1suQAcIutjCAPUjixxO_TUrVDc86xJIJc",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Supplementary",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2026,
+      "month": 6,
+      "session": "June/July 2026 Supplementary",
+      "examType": "Supplementary",
+      "semester": "I",
+      "label": "June/July 2026 Supplementary",
+      "paperName": "B.Tech I Semester Supplementary Examinations, June/July 2026",
+      "driveFileId": "1suQAcIutjCAPUjixxO_TUrVDc86xJIJc",
+      "page": 1,
+      "qno": "3",
+      "marks": 2,
+      "part": "A"
+    }
+  ]
+},
+{
+  "id": "PPS-A4-0004",
+  "subjectId": "PPS",
+  "chapter": 4,
+  "part": "A",
+  "marks": 2,
+  "years": [
+    2026
+  ],
+  "frequency": 1,
+  "questionNumber": "4",
+  "topicTag": "Unit 4",
+  "question": "What is a nested structure? Give an example.",
+  "paperName": "B.Tech I Semester Supplementary Examinations, June/July 2026",
+  "driveFileId": "1suQAcIutjCAPUjixxO_TUrVDc86xJIJc",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Supplementary",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2026,
+      "month": 6,
+      "session": "June/July 2026 Supplementary",
+      "examType": "Supplementary",
+      "semester": "I",
+      "label": "June/July 2026 Supplementary",
+      "paperName": "B.Tech I Semester Supplementary Examinations, June/July 2026",
+      "driveFileId": "1suQAcIutjCAPUjixxO_TUrVDc86xJIJc",
+      "page": 1,
+      "qno": "4",
+      "marks": 2,
+      "part": "A"
+    }
+  ]
+},
+{
+  "id": "PPS-A5-0005",
+  "subjectId": "PPS",
+  "chapter": 5,
+  "part": "A",
+  "marks": 2,
+  "years": [
+    2026
+  ],
+  "frequency": 1,
+  "questionNumber": "5",
+  "topicTag": "Unit 5",
+  "question": "Explain the purpose of fseek() and ftell() functions.",
+  "paperName": "B.Tech I Semester Supplementary Examinations, June/July 2026",
+  "driveFileId": "1suQAcIutjCAPUjixxO_TUrVDc86xJIJc",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Supplementary",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2026,
+      "month": 6,
+      "session": "June/July 2026 Supplementary",
+      "examType": "Supplementary",
+      "semester": "I",
+      "label": "June/July 2026 Supplementary",
+      "paperName": "B.Tech I Semester Supplementary Examinations, June/July 2026",
+      "driveFileId": "1suQAcIutjCAPUjixxO_TUrVDc86xJIJc",
+      "page": 1,
+      "qno": "5",
+      "marks": 2,
+      "part": "A"
+    }
+  ]
+},
+{
+  "id": "PPS-B2a-0006",
+  "subjectId": "PPS",
+  "chapter": 1,
+  "part": "B",
+  "marks": 10,
+  "years": [
+    2026
+  ],
+  "frequency": 1,
+  "questionNumber": "2.a",
+  "topicTag": "Unit 1",
+  "question": "Describe the structure of a C program and explain the compilation and execution process.",
+  "paperName": "B.Tech I Semester Supplementary Examinations, June/July 2026",
+  "driveFileId": "1suQAcIutjCAPUjixxO_TUrVDc86xJIJc",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Supplementary",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2026,
+      "month": 6,
+      "session": "June/July 2026 Supplementary",
+      "examType": "Supplementary",
+      "semester": "I",
+      "label": "June/July 2026 Supplementary",
+      "paperName": "B.Tech I Semester Supplementary Examinations, June/July 2026",
+      "driveFileId": "1suQAcIutjCAPUjixxO_TUrVDc86xJIJc",
+      "page": 1,
+      "qno": "2.a",
+      "marks": 10,
+      "part": "B"
+    }
+  ]
+},
+{
+  "id": "PPS-B2b-0007",
+  "subjectId": "PPS",
+  "chapter": 1,
+  "part": "B",
+  "marks": 10,
+  "years": [
+    2026
+  ],
+  "frequency": 1,
+  "questionNumber": "2.b",
+  "topicTag": "Unit 1",
+  "question": "Write a C program to find the sum of natural numbers from 1 to N using a for loop.",
+  "paperName": "B.Tech I Semester Supplementary Examinations, June/July 2026",
+  "driveFileId": "1suQAcIutjCAPUjixxO_TUrVDc86xJIJc",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Supplementary",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2026,
+      "month": 6,
+      "session": "June/July 2026 Supplementary",
+      "examType": "Supplementary",
+      "semester": "I",
+      "label": "June/July 2026 Supplementary",
+      "paperName": "B.Tech I Semester Supplementary Examinations, June/July 2026",
+      "driveFileId": "1suQAcIutjCAPUjixxO_TUrVDc86xJIJc",
+      "page": 1,
+      "qno": "2.b",
+      "marks": 10,
+      "part": "B"
+    }
+  ]
+},
+{
+  "id": "PPS-B3-0008",
+  "subjectId": "PPS",
+  "chapter": 2,
+  "part": "B",
+  "marks": 10,
+  "years": [
+    2026
+  ],
+  "frequency": 1,
+  "questionNumber": "3",
+  "topicTag": "Unit 2",
+  "question": "Write a C program to find the transpose of a given matrix.",
+  "paperName": "B.Tech I Semester Supplementary Examinations, June/July 2026",
+  "driveFileId": "1suQAcIutjCAPUjixxO_TUrVDc86xJIJc",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Supplementary",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2026,
+      "month": 6,
+      "session": "June/July 2026 Supplementary",
+      "examType": "Supplementary",
+      "semester": "I",
+      "label": "June/July 2026 Supplementary",
+      "paperName": "B.Tech I Semester Supplementary Examinations, June/July 2026",
+      "driveFileId": "1suQAcIutjCAPUjixxO_TUrVDc86xJIJc",
+      "page": 1,
+      "qno": "3",
+      "marks": 10,
+      "part": "B"
+    }
+  ]
+},
+{
+  "id": "PPS-B4a-0009",
+  "subjectId": "PPS",
+  "chapter": 2,
+  "part": "B",
+  "marks": 10,
+  "years": [
+    2026
+  ],
+  "frequency": 1,
+  "questionNumber": "4.a",
+  "topicTag": "Unit 2",
+  "question": "Write a C program to concatenate two strings without using the strlen() library function.",
+  "paperName": "B.Tech I Semester Supplementary Examinations, June/July 2026",
+  "driveFileId": "1suQAcIutjCAPUjixxO_TUrVDc86xJIJc",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Supplementary",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2026,
+      "month": 6,
+      "session": "June/July 2026 Supplementary",
+      "examType": "Supplementary",
+      "semester": "I",
+      "label": "June/July 2026 Supplementary",
+      "paperName": "B.Tech I Semester Supplementary Examinations, June/July 2026",
+      "driveFileId": "1suQAcIutjCAPUjixxO_TUrVDc86xJIJc",
+      "page": 1,
+      "qno": "4.a",
+      "marks": 10,
+      "part": "B"
+    }
+  ]
+},
+{
+  "id": "PPS-B4b-0010",
+  "subjectId": "PPS",
+  "chapter": 2,
+  "part": "B",
+  "marks": 10,
+  "years": [
+    2026
+  ],
+  "frequency": 1,
+  "questionNumber": "4.b",
+  "topicTag": "Unit 2",
+  "question": "Explain the following string library functions: strcmp() and strlen().",
+  "paperName": "B.Tech I Semester Supplementary Examinations, June/July 2026",
+  "driveFileId": "1suQAcIutjCAPUjixxO_TUrVDc86xJIJc",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Supplementary",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2026,
+      "month": 6,
+      "session": "June/July 2026 Supplementary",
+      "examType": "Supplementary",
+      "semester": "I",
+      "label": "June/July 2026 Supplementary",
+      "paperName": "B.Tech I Semester Supplementary Examinations, June/July 2026",
+      "driveFileId": "1suQAcIutjCAPUjixxO_TUrVDc86xJIJc",
+      "page": 1,
+      "qno": "4.b",
+      "marks": 10,
+      "part": "B"
+    }
+  ]
+},
+{
+  "id": "PPS-B5a-0011",
+  "subjectId": "PPS",
+  "chapter": 3,
+  "part": "B",
+  "marks": 10,
+  "years": [
+    2026
+  ],
+  "frequency": 1,
+  "questionNumber": "5.a",
+  "topicTag": "Unit 3",
+  "question": "What are storage classes in C? Explain auto and static storage classes.",
+  "paperName": "B.Tech I Semester Supplementary Examinations, June/July 2026",
+  "driveFileId": "1suQAcIutjCAPUjixxO_TUrVDc86xJIJc",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Supplementary",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2026,
+      "month": 6,
+      "session": "June/July 2026 Supplementary",
+      "examType": "Supplementary",
+      "semester": "I",
+      "label": "June/July 2026 Supplementary",
+      "paperName": "B.Tech I Semester Supplementary Examinations, June/July 2026",
+      "driveFileId": "1suQAcIutjCAPUjixxO_TUrVDc86xJIJc",
+      "page": 1,
+      "qno": "5.a",
+      "marks": 10,
+      "part": "B"
+    }
+  ]
+},
+{
+  "id": "PPS-B5b-0012",
+  "subjectId": "PPS",
+  "chapter": 3,
+  "part": "B",
+  "marks": 10,
+  "years": [
+    2026
+  ],
+  "frequency": 1,
+  "questionNumber": "5.b",
+  "topicTag": "Unit 3",
+  "question": "Write a C program to swap two numbers using pointers (Call by Reference).",
+  "paperName": "B.Tech I Semester Supplementary Examinations, June/July 2026",
+  "driveFileId": "1suQAcIutjCAPUjixxO_TUrVDc86xJIJc",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Supplementary",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2026,
+      "month": 6,
+      "session": "June/July 2026 Supplementary",
+      "examType": "Supplementary",
+      "semester": "I",
+      "label": "June/July 2026 Supplementary",
+      "paperName": "B.Tech I Semester Supplementary Examinations, June/July 2026",
+      "driveFileId": "1suQAcIutjCAPUjixxO_TUrVDc86xJIJc",
+      "page": 1,
+      "qno": "5.b",
+      "marks": 10,
+      "part": "B"
+    }
+  ]
+},
+{
+  "id": "PPS-B6a-0013",
+  "subjectId": "PPS",
+  "chapter": 3,
+  "part": "B",
+  "marks": 10,
+  "years": [
+    2026
+  ],
+  "frequency": 1,
+  "questionNumber": "6.a",
+  "topicTag": "Unit 3",
+  "question": "Write a modular C program to perform addition and subtraction of two numbers using functions.",
+  "paperName": "B.Tech I Semester Supplementary Examinations, June/July 2026",
+  "driveFileId": "1suQAcIutjCAPUjixxO_TUrVDc86xJIJc",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Supplementary",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2026,
+      "month": 6,
+      "session": "June/July 2026 Supplementary",
+      "examType": "Supplementary",
+      "semester": "I",
+      "label": "June/July 2026 Supplementary",
+      "paperName": "B.Tech I Semester Supplementary Examinations, June/July 2026",
+      "driveFileId": "1suQAcIutjCAPUjixxO_TUrVDc86xJIJc",
+      "page": 1,
+      "qno": "6.a",
+      "marks": 10,
+      "part": "B"
+    }
+  ]
+},
+{
+  "id": "PPS-B6b-0014",
+  "subjectId": "PPS",
+  "chapter": 4,
+  "part": "B",
+  "marks": 10,
+  "years": [
+    2026
+  ],
+  "frequency": 1,
+  "questionNumber": "6.b",
+  "topicTag": "Unit 4",
+  "question": "Write a recursive function to generate the Fibonacci series.",
+  "paperName": "B.Tech I Semester Supplementary Examinations, June/July 2026",
+  "driveFileId": "1suQAcIutjCAPUjixxO_TUrVDc86xJIJc",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Supplementary",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2026,
+      "month": 6,
+      "session": "June/July 2026 Supplementary",
+      "examType": "Supplementary",
+      "semester": "I",
+      "label": "June/July 2026 Supplementary",
+      "paperName": "B.Tech I Semester Supplementary Examinations, June/July 2026",
+      "driveFileId": "1suQAcIutjCAPUjixxO_TUrVDc86xJIJc",
+      "page": 1,
+      "qno": "6.b",
+      "marks": 10,
+      "part": "B"
+    }
+  ]
+},
+{
+  "id": "PPS-B7-0015",
+  "subjectId": "PPS",
+  "chapter": 5,
+  "part": "B",
+  "marks": 10,
+  "years": [
+    2026
+  ],
+  "frequency": 1,
+  "questionNumber": "7",
+  "topicTag": "Unit 5",
+  "question": "Write a C program to implement Binary Search.",
+  "paperName": "B.Tech I Semester Supplementary Examinations, June/July 2026",
+  "driveFileId": "1suQAcIutjCAPUjixxO_TUrVDc86xJIJc",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Supplementary",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2026,
+      "month": 6,
+      "session": "June/July 2026 Supplementary",
+      "examType": "Supplementary",
+      "semester": "I",
+      "label": "June/July 2026 Supplementary",
+      "paperName": "B.Tech I Semester Supplementary Examinations, June/July 2026",
+      "driveFileId": "1suQAcIutjCAPUjixxO_TUrVDc86xJIJc",
+      "page": 1,
+      "qno": "7",
+      "marks": 10,
+      "part": "B"
+    }
+  ]
+}
+,
+{
+  "id": "EC-A1-0001",
+  "subjectId": "EC",
+  "chapter": 1,
+  "part": "A",
+  "marks": 1,
+  "years": [
+    2025
+  ],
+  "frequency": 1,
+  "questionNumber": "1.a",
+  "topicTag": "Unit 1",
+  "question": "What is the role of coagulants in purification of potable water?",
+  "paperName": "B.Tech I Semester Regular/Supplementary Examinations, January/February 2025",
+  "driveFileId": "1g23qMHbHm-UHyjWYbOwGhzntmoQk8CHb",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Regular/Supplementary",
+  "regulation": "MR-22",
+  "appearances": [
+    {
+      "year": 2025,
+      "month": 1,
+      "session": "January/February 2025 Regular/Supplementary",
+      "examType": "Regular/Supplementary",
+      "semester": "I",
+      "label": "January/February 2025 Regular/Supplementary",
+      "paperName": "B.Tech I Semester Regular/Supplementary Examinations, January/February 2025",
+      "driveFileId": "1g23qMHbHm-UHyjWYbOwGhzntmoQk8CHb",
+      "page": 1,
+      "qno": "1.a",
+      "marks": 1,
+      "part": "A"
+    }
+  ]
+},
+{
+  "id": "EC-A2-0002",
+  "subjectId": "EC",
+  "chapter": 1,
+  "part": "A",
+  "marks": 1,
+  "years": [
+    2025
+  ],
+  "frequency": 1,
+  "questionNumber": "1.b",
+  "topicTag": "Unit 1",
+  "question": "How the excess chlorine is removed from drinking water.",
+  "paperName": "B.Tech I Semester Regular/Supplementary Examinations, January/February 2025",
+  "driveFileId": "1g23qMHbHm-UHyjWYbOwGhzntmoQk8CHb",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Regular/Supplementary",
+  "regulation": "MR-22",
+  "appearances": [
+    {
+      "year": 2025,
+      "month": 1,
+      "session": "January/February 2025 Regular/Supplementary",
+      "examType": "Regular/Supplementary",
+      "semester": "I",
+      "label": "January/February 2025 Regular/Supplementary",
+      "paperName": "B.Tech I Semester Regular/Supplementary Examinations, January/February 2025",
+      "driveFileId": "1g23qMHbHm-UHyjWYbOwGhzntmoQk8CHb",
+      "page": 1,
+      "qno": "1.b",
+      "marks": 1,
+      "part": "A"
+    }
+  ]
+},
+{
+  "id": "EC-A3-0003",
+  "subjectId": "EC",
+  "chapter": 2,
+  "part": "A",
+  "marks": 1,
+  "years": [
+    2025
+  ],
+  "frequency": 1,
+  "questionNumber": "1.c",
+  "topicTag": "Unit 2",
+  "question": "What are the applications of fuel cells?",
+  "paperName": "B.Tech I Semester Regular/Supplementary Examinations, January/February 2025",
+  "driveFileId": "1g23qMHbHm-UHyjWYbOwGhzntmoQk8CHb",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Regular/Supplementary",
+  "regulation": "MR-22",
+  "appearances": [
+    {
+      "year": 2025,
+      "month": 1,
+      "session": "January/February 2025 Regular/Supplementary",
+      "examType": "Regular/Supplementary",
+      "semester": "I",
+      "label": "January/February 2025 Regular/Supplementary",
+      "paperName": "B.Tech I Semester Regular/Supplementary Examinations, January/February 2025",
+      "driveFileId": "1g23qMHbHm-UHyjWYbOwGhzntmoQk8CHb",
+      "page": 1,
+      "qno": "1.c",
+      "marks": 1,
+      "part": "A"
+    }
+  ]
+},
+{
+  "id": "EC-A4-0004",
+  "subjectId": "EC",
+  "chapter": 3,
+  "part": "A",
+  "marks": 1,
+  "years": [
+    2025
+  ],
+  "frequency": 1,
+  "questionNumber": "1.d",
+  "topicTag": "Unit 3",
+  "question": "Define Plastic and Rubber.",
+  "paperName": "B.Tech I Semester Regular/Supplementary Examinations, January/February 2025",
+  "driveFileId": "1g23qMHbHm-UHyjWYbOwGhzntmoQk8CHb",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Regular/Supplementary",
+  "regulation": "MR-22",
+  "appearances": [
+    {
+      "year": 2025,
+      "month": 1,
+      "session": "January/February 2025 Regular/Supplementary",
+      "examType": "Regular/Supplementary",
+      "semester": "I",
+      "label": "January/February 2025 Regular/Supplementary",
+      "paperName": "B.Tech I Semester Regular/Supplementary Examinations, January/February 2025",
+      "driveFileId": "1g23qMHbHm-UHyjWYbOwGhzntmoQk8CHb",
+      "page": 1,
+      "qno": "1.d",
+      "marks": 1,
+      "part": "A"
+    }
+  ]
+},
+{
+  "id": "EC-A5-0005",
+  "subjectId": "EC",
+  "chapter": 2,
+  "part": "A",
+  "marks": 1,
+  "years": [
+    2025
+  ],
+  "frequency": 1,
+  "questionNumber": "1.e",
+  "topicTag": "Unit 2",
+  "question": "Define the Pilling-Bedworth rule.",
+  "paperName": "B.Tech I Semester Regular/Supplementary Examinations, January/February 2025",
+  "driveFileId": "1g23qMHbHm-UHyjWYbOwGhzntmoQk8CHb",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Regular/Supplementary",
+  "regulation": "MR-22",
+  "appearances": [
+    {
+      "year": 2025,
+      "month": 1,
+      "session": "January/February 2025 Regular/Supplementary",
+      "examType": "Regular/Supplementary",
+      "semester": "I",
+      "label": "January/February 2025 Regular/Supplementary",
+      "paperName": "B.Tech I Semester Regular/Supplementary Examinations, January/February 2025",
+      "driveFileId": "1g23qMHbHm-UHyjWYbOwGhzntmoQk8CHb",
+      "page": 1,
+      "qno": "1.e",
+      "marks": 1,
+      "part": "A"
+    }
+  ]
+},
+{
+  "id": "EC-B1-0006",
+  "subjectId": "EC",
+  "chapter": 1,
+  "part": "B",
+  "marks": 10,
+  "years": [
+    2025
+  ],
+  "frequency": 1,
+  "questionNumber": "2.a",
+  "topicTag": "Unit 1",
+  "question": "Calculate the temporary and permanent hardness of water containing the following salts per litre. Ca(HCO3)2 = 121.5 mg.",
+  "paperName": "B.Tech I Semester Regular/Supplementary Examinations, January/February 2025",
+  "driveFileId": "1g23qMHbHm-UHyjWYbOwGhzntmoQk8CHb",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Regular/Supplementary",
+  "regulation": "MR-22",
+  "appearances": [
+    {
+      "year": 2025,
+      "month": 1,
+      "session": "January/February 2025 Regular/Supplementary",
+      "examType": "Regular/Supplementary",
+      "semester": "I",
+      "label": "January/February 2025 Regular/Supplementary",
+      "paperName": "B.Tech I Semester Regular/Supplementary Examinations, January/February 2025",
+      "driveFileId": "1g23qMHbHm-UHyjWYbOwGhzntmoQk8CHb",
+      "page": 1,
+      "qno": "2.a",
+      "marks": 10,
+      "part": "B"
+    }
+  ]
+},
+{
+  "id": "EC-B2-0007",
+  "subjectId": "EC",
+  "chapter": 2,
+  "part": "B",
+  "marks": 10,
+  "years": [
+    2025
+  ],
+  "frequency": 1,
+  "questionNumber": "3.b",
+  "topicTag": "Unit 2",
+  "question": "Describe the mechanism of electrochemical corrosion by taking Rusting of Iron as an example.",
+  "paperName": "B.Tech I Semester Regular/Supplementary Examinations, January/February 2025",
+  "driveFileId": "1g23qMHbHm-UHyjWYbOwGhzntmoQk8CHb",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Regular/Supplementary",
+  "regulation": "MR-22",
+  "appearances": [
+    {
+      "year": 2025,
+      "month": 1,
+      "session": "January/February 2025 Regular/Supplementary",
+      "examType": "Regular/Supplementary",
+      "semester": "I",
+      "label": "January/February 2025 Regular/Supplementary",
+      "paperName": "B.Tech I Semester Regular/Supplementary Examinations, January/February 2025",
+      "driveFileId": "1g23qMHbHm-UHyjWYbOwGhzntmoQk8CHb",
+      "page": 1,
+      "qno": "3.b",
+      "marks": 10,
+      "part": "B"
+    }
+  ]
+},
+{
+  "id": "EC-B3-0008",
+  "subjectId": "EC",
+  "chapter": 1,
+  "part": "B",
+  "marks": 10,
+  "years": [
+    2025
+  ],
+  "frequency": 1,
+  "questionNumber": "3.c",
+  "topicTag": "Unit 1",
+  "question": "What is Internal treatment of boiler feed water? Explain calgon and phosphate conditioning.",
+  "paperName": "B.Tech I Semester Regular/Supplementary Examinations, January/February 2025",
+  "driveFileId": "1g23qMHbHm-UHyjWYbOwGhzntmoQk8CHb",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Regular/Supplementary",
+  "regulation": "MR-22",
+  "appearances": [
+    {
+      "year": 2025,
+      "month": 1,
+      "session": "January/February 2025 Regular/Supplementary",
+      "examType": "Regular/Supplementary",
+      "semester": "I",
+      "label": "January/February 2025 Regular/Supplementary",
+      "paperName": "B.Tech I Semester Regular/Supplementary Examinations, January/February 2025",
+      "driveFileId": "1g23qMHbHm-UHyjWYbOwGhzntmoQk8CHb",
+      "page": 1,
+      "qno": "3.c",
+      "marks": 10,
+      "part": "B"
+    }
+  ]
+},
+{
+  "id": "EC-B4-0009",
+  "subjectId": "EC",
+  "chapter": 2,
+  "part": "B",
+  "marks": 10,
+  "years": [
+    2025
+  ],
+  "frequency": 1,
+  "questionNumber": "3.d",
+  "topicTag": "Unit 2",
+  "question": "Explain about lithium-ion cell with its charging and discharging reactions. Mention its applications.",
+  "paperName": "B.Tech I Semester Regular/Supplementary Examinations, January/February 2025",
+  "driveFileId": "1g23qMHbHm-UHyjWYbOwGhzntmoQk8CHb",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Regular/Supplementary",
+  "regulation": "MR-22",
+  "appearances": [
+    {
+      "year": 2025,
+      "month": 1,
+      "session": "January/February 2025 Regular/Supplementary",
+      "examType": "Regular/Supplementary",
+      "semester": "I",
+      "label": "January/February 2025 Regular/Supplementary",
+      "paperName": "B.Tech I Semester Regular/Supplementary Examinations, January/February 2025",
+      "driveFileId": "1g23qMHbHm-UHyjWYbOwGhzntmoQk8CHb",
+      "page": 1,
+      "qno": "3.d",
+      "marks": 10,
+      "part": "B"
+    }
+  ]
+},
+{
+  "id": "EC-B5-0010",
+  "subjectId": "EC",
+  "chapter": 4,
+  "part": "B",
+  "marks": 10,
+  "years": [
+    2025
+  ],
+  "frequency": 1,
+  "questionNumber": "5.a",
+  "topicTag": "Unit 4",
+  "question": "Explain the Ultimate analysis of coal. How it is used to determine the quality of coal.",
+  "paperName": "B.Tech I Semester Regular/Supplementary Examinations, January/February 2025",
+  "driveFileId": "1g23qMHbHm-UHyjWYbOwGhzntmoQk8CHb",
+  "pageNumber": 2,
+  "semester": "I",
+  "examType": "Regular/Supplementary",
+  "regulation": "MR-22",
+  "appearances": [
+    {
+      "year": 2025,
+      "month": 1,
+      "session": "January/February 2025 Regular/Supplementary",
+      "examType": "Regular/Supplementary",
+      "semester": "I",
+      "label": "January/February 2025 Regular/Supplementary",
+      "paperName": "B.Tech I Semester Regular/Supplementary Examinations, January/February 2025",
+      "driveFileId": "1g23qMHbHm-UHyjWYbOwGhzntmoQk8CHb",
+      "page": 2,
+      "qno": "5.a",
+      "marks": 10,
+      "part": "B"
+    }
+  ]
+},
+{
+  "id": "EC-B6-0011",
+  "subjectId": "EC",
+  "chapter": 4,
+  "part": "B",
+  "marks": 10,
+  "years": [
+    2025
+  ],
+  "frequency": 1,
+  "questionNumber": "5.b",
+  "topicTag": "Unit 4",
+  "question": "What is cracking? Discuss the method of moving-bed catalytic cracking.",
+  "paperName": "B.Tech I Semester Regular/Supplementary Examinations, January/February 2025",
+  "driveFileId": "1g23qMHbHm-UHyjWYbOwGhzntmoQk8CHb",
+  "pageNumber": 2,
+  "semester": "I",
+  "examType": "Regular/Supplementary",
+  "regulation": "MR-22",
+  "appearances": [
+    {
+      "year": 2025,
+      "month": 1,
+      "session": "January/February 2025 Regular/Supplementary",
+      "examType": "Regular/Supplementary",
+      "semester": "I",
+      "label": "January/February 2025 Regular/Supplementary",
+      "paperName": "B.Tech I Semester Regular/Supplementary Examinations, January/February 2025",
+      "driveFileId": "1g23qMHbHm-UHyjWYbOwGhzntmoQk8CHb",
+      "page": 2,
+      "qno": "5.b",
+      "marks": 10,
+      "part": "B"
+    }
+  ]
+},
+{
+  "id": "EC-B7-0012",
+  "subjectId": "EC",
+  "chapter": 5,
+  "part": "B",
+  "marks": 10,
+  "years": [
+    2025
+  ],
+  "frequency": 1,
+  "questionNumber": "6.d",
+  "topicTag": "Unit 5",
+  "question": "Describe the process of Setting and hardening of Portland cement.",
+  "paperName": "B.Tech I Semester Regular/Supplementary Examinations, January/February 2025",
+  "driveFileId": "1g23qMHbHm-UHyjWYbOwGhzntmoQk8CHb",
+  "pageNumber": 2,
+  "semester": "I",
+  "examType": "Regular/Supplementary",
+  "regulation": "MR-22",
+  "appearances": [
+    {
+      "year": 2025,
+      "month": 1,
+      "session": "January/February 2025 Regular/Supplementary",
+      "examType": "Regular/Supplementary",
+      "semester": "I",
+      "label": "January/February 2025 Regular/Supplementary",
+      "paperName": "B.Tech I Semester Regular/Supplementary Examinations, January/February 2025",
+      "driveFileId": "1g23qMHbHm-UHyjWYbOwGhzntmoQk8CHb",
+      "page": 2,
+      "qno": "6.d",
+      "marks": 10,
+      "part": "B"
+    }
+  ]
+}
+,
+{
+  "id": "EDC-A1a-0001",
+  "subjectId": "EDC",
+  "chapter": 1,
+  "part": "A",
+  "marks": 2,
+  "years": [
+    2026
+  ],
+  "frequency": 1,
+  "questionNumber": "1.a",
+  "topicTag": "Unit 1",
+  "question": "Draw the output signal of a full wave rectifier with and without filters. Consider the input sinusoidal signal with 3 mV peak signal for 1 KHz frequency.",
+  "paperName": "B.Tech I Semester Regular Examinations, January 2026",
+  "driveFileId": "1VD6CwPJmoY87P451coK0vg5qiVRxANQt",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Regular",
+  "regulation": "MR-25",
+  "figureDependency": true,
+  "appearances": [
+    {
+      "year": 2026,
+      "month": 1,
+      "session": "January 2026 Regular",
+      "examType": "Regular",
+      "semester": "I",
+      "label": "January 2026 Regular",
+      "paperName": "B.Tech I Semester Regular Examinations, January 2026",
+      "driveFileId": "1VD6CwPJmoY87P451coK0vg5qiVRxANQt",
+      "page": 1,
+      "qno": "1.a",
+      "marks": 2,
+      "part": "A"
+    }
+  ]
+},
+{
+  "id": "EDC-A1b-0002",
+  "subjectId": "EDC",
+  "chapter": 1,
+  "part": "A",
+  "marks": 2,
+  "years": [
+    2026
+  ],
+  "frequency": 1,
+  "questionNumber": "1.b",
+  "topicTag": "Unit 1",
+  "question": "What is Barrier effect?",
+  "paperName": "B.Tech I Semester Regular Examinations, January 2026",
+  "driveFileId": "1VD6CwPJmoY87P451coK0vg5qiVRxANQt",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Regular",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2026,
+      "month": 1,
+      "session": "January 2026 Regular",
+      "examType": "Regular",
+      "semester": "I",
+      "label": "January 2026 Regular",
+      "paperName": "B.Tech I Semester Regular Examinations, January 2026",
+      "driveFileId": "1VD6CwPJmoY87P451coK0vg5qiVRxANQt",
+      "page": 1,
+      "qno": "1.b",
+      "marks": 2,
+      "part": "A"
+    }
+  ]
+},
+{
+  "id": "EDC-A1c-0003",
+  "subjectId": "EDC",
+  "chapter": 3,
+  "part": "A",
+  "marks": 2,
+  "years": [
+    2026
+  ],
+  "frequency": 1,
+  "questionNumber": "1.c",
+  "topicTag": "Unit 3",
+  "question": "List the different biasing techniques.",
+  "paperName": "B.Tech I Semester Regular Examinations, January 2026",
+  "driveFileId": "1VD6CwPJmoY87P451coK0vg5qiVRxANQt",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Regular",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2026,
+      "month": 1,
+      "session": "January 2026 Regular",
+      "examType": "Regular",
+      "semester": "I",
+      "label": "January 2026 Regular",
+      "paperName": "B.Tech I Semester Regular Examinations, January 2026",
+      "driveFileId": "1VD6CwPJmoY87P451coK0vg5qiVRxANQt",
+      "page": 1,
+      "qno": "1.c",
+      "marks": 2,
+      "part": "A"
+    }
+  ]
+},
+{
+  "id": "EDC-A1d-0004",
+  "subjectId": "EDC",
+  "chapter": 4,
+  "part": "A",
+  "marks": 2,
+  "years": [
+    2026
+  ],
+  "frequency": 1,
+  "questionNumber": "1.d",
+  "topicTag": "Unit 4",
+  "question": "What is the condition to consider the approximate model analysis of CE amplifier?",
+  "paperName": "B.Tech I Semester Regular Examinations, January 2026",
+  "driveFileId": "1VD6CwPJmoY87P451coK0vg5qiVRxANQt",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Regular",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2026,
+      "month": 1,
+      "session": "January 2026 Regular",
+      "examType": "Regular",
+      "semester": "I",
+      "label": "January 2026 Regular",
+      "paperName": "B.Tech I Semester Regular Examinations, January 2026",
+      "driveFileId": "1VD6CwPJmoY87P451coK0vg5qiVRxANQt",
+      "page": 1,
+      "qno": "1.d",
+      "marks": 2,
+      "part": "A"
+    }
+  ]
+},
+{
+  "id": "EDC-A1e-0005",
+  "subjectId": "EDC",
+  "chapter": 5,
+  "part": "A",
+  "marks": 2,
+  "years": [
+    2026
+  ],
+  "frequency": 1,
+  "questionNumber": "1.e",
+  "topicTag": "Unit 5",
+  "question": "What is a voltage-controlled device?",
+  "paperName": "B.Tech I Semester Regular Examinations, January 2026",
+  "driveFileId": "1VD6CwPJmoY87P451coK0vg5qiVRxANQt",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Regular",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2026,
+      "month": 1,
+      "session": "January 2026 Regular",
+      "examType": "Regular",
+      "semester": "I",
+      "label": "January 2026 Regular",
+      "paperName": "B.Tech I Semester Regular Examinations, January 2026",
+      "driveFileId": "1VD6CwPJmoY87P451coK0vg5qiVRxANQt",
+      "page": 1,
+      "qno": "1.e",
+      "marks": 2,
+      "part": "A"
+    }
+  ]
+},
+{
+  "id": "EDC-B2-0006",
+  "subjectId": "EDC",
+  "chapter": 1,
+  "part": "B",
+  "marks": 10,
+  "years": [
+    2026
+  ],
+  "frequency": 1,
+  "questionNumber": "2",
+  "topicTag": "Unit 1",
+  "question": "Explain the operation of positive clipper with relevant circuit diagram and waveforms.",
+  "paperName": "B.Tech I Semester Regular Examinations, January 2026",
+  "driveFileId": "1VD6CwPJmoY87P451coK0vg5qiVRxANQt",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Regular",
+  "regulation": "MR-25",
+  "figureDependency": true,
+  "appearances": [
+    {
+      "year": 2026,
+      "month": 1,
+      "session": "January 2026 Regular",
+      "examType": "Regular",
+      "semester": "I",
+      "label": "January 2026 Regular",
+      "paperName": "B.Tech I Semester Regular Examinations, January 2026",
+      "driveFileId": "1VD6CwPJmoY87P451coK0vg5qiVRxANQt",
+      "page": 1,
+      "qno": "2",
+      "marks": 10,
+      "part": "B"
+    }
+  ]
+},
+{
+  "id": "EDC-B2c-0007",
+  "subjectId": "EDC",
+  "chapter": 1,
+  "part": "B",
+  "marks": 10,
+  "years": [
+    2026
+  ],
+  "frequency": 1,
+  "questionNumber": "2.c",
+  "topicTag": "Unit 1",
+  "question": "Distinguish between transition and diffusion capacitance of the junction diode.",
+  "paperName": "B.Tech I Semester Regular Examinations, January 2026",
+  "driveFileId": "1VD6CwPJmoY87P451coK0vg5qiVRxANQt",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Regular",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2026,
+      "month": 1,
+      "session": "January 2026 Regular",
+      "examType": "Regular",
+      "semester": "I",
+      "label": "January 2026 Regular",
+      "paperName": "B.Tech I Semester Regular Examinations, January 2026",
+      "driveFileId": "1VD6CwPJmoY87P451coK0vg5qiVRxANQt",
+      "page": 1,
+      "qno": "2.c",
+      "marks": 10,
+      "part": "B"
+    }
+  ]
+},
+{
+  "id": "EDC-B2d-0008",
+  "subjectId": "EDC",
+  "chapter": 1,
+  "part": "B",
+  "marks": 10,
+  "years": [
+    2026
+  ],
+  "frequency": 1,
+  "questionNumber": "2.d",
+  "topicTag": "Unit 1",
+  "question": "Determine Vi, It, Iz, and I (current through resistor Rs) for the network given below. Consider Vs, Vi, Ry = 2200 ohms, R1 = 470 ohms.",
+  "paperName": "B.Tech I Semester Regular Examinations, January 2026",
+  "driveFileId": "1VD6CwPJmoY87P451coK0vg5qiVRxANQt",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Regular",
+  "regulation": "MR-25",
+  "figureDependency": true,
+  "appearances": [
+    {
+      "year": 2026,
+      "month": 1,
+      "session": "January 2026 Regular",
+      "examType": "Regular",
+      "semester": "I",
+      "label": "January 2026 Regular",
+      "paperName": "B.Tech I Semester Regular Examinations, January 2026",
+      "driveFileId": "1VD6CwPJmoY87P451coK0vg5qiVRxANQt",
+      "page": 1,
+      "qno": "2.d",
+      "marks": 10,
+      "part": "B"
+    }
+  ]
+},
+{
+  "id": "EDC-B3a-0009",
+  "subjectId": "EDC",
+  "chapter": 2,
+  "part": "B",
+  "marks": 10,
+  "years": [
+    2026
+  ],
+  "frequency": 1,
+  "questionNumber": "3.a",
+  "topicTag": "Unit 2",
+  "question": "Explain the input and output characteristic of the BJT in Common Emitter Configuration.",
+  "paperName": "B.Tech I Semester Regular Examinations, January 2026",
+  "driveFileId": "1VD6CwPJmoY87P451coK0vg5qiVRxANQt",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Regular",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2026,
+      "month": 1,
+      "session": "January 2026 Regular",
+      "examType": "Regular",
+      "semester": "I",
+      "label": "January 2026 Regular",
+      "paperName": "B.Tech I Semester Regular Examinations, January 2026",
+      "driveFileId": "1VD6CwPJmoY87P451coK0vg5qiVRxANQt",
+      "page": 1,
+      "qno": "3.a",
+      "marks": 10,
+      "part": "B"
+    }
+  ]
+},
+{
+  "id": "EDC-B3b-0010",
+  "subjectId": "EDC",
+  "chapter": 2,
+  "part": "B",
+  "marks": 10,
+  "years": [
+    2026
+  ],
+  "frequency": 1,
+  "questionNumber": "3.b",
+  "topicTag": "Unit 2",
+  "question": "Deduce the relation between alpha and beta.",
+  "paperName": "B.Tech I Semester Regular Examinations, January 2026",
+  "driveFileId": "1VD6CwPJmoY87P451coK0vg5qiVRxANQt",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Regular",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2026,
+      "month": 1,
+      "session": "January 2026 Regular",
+      "examType": "Regular",
+      "semester": "I",
+      "label": "January 2026 Regular",
+      "paperName": "B.Tech I Semester Regular Examinations, January 2026",
+      "driveFileId": "1VD6CwPJmoY87P451coK0vg5qiVRxANQt",
+      "page": 1,
+      "qno": "3.b",
+      "marks": 10,
+      "part": "B"
+    }
+  ]
+},
+{
+  "id": "EDC-B4b-0011",
+  "subjectId": "EDC",
+  "chapter": 3,
+  "part": "B",
+  "marks": 10,
+  "years": [
+    2026
+  ],
+  "frequency": 1,
+  "questionNumber": "4.b",
+  "topicTag": "Unit 3",
+  "question": "Determine the operating point of the transistor in CE Configuration using Fixed Bias technique with beta = 150, Vbe = 0.7 V, Vcc = 12 V, Rb = 3.3 K, Rc = 470 K.",
+  "paperName": "B.Tech I Semester Regular Examinations, January 2026",
+  "driveFileId": "1VD6CwPJmoY87P451coK0vg5qiVRxANQt",
+  "pageNumber": 1,
+  "semester": "I",
+  "examType": "Regular",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2026,
+      "month": 1,
+      "session": "January 2026 Regular",
+      "examType": "Regular",
+      "semester": "I",
+      "label": "January 2026 Regular",
+      "paperName": "B.Tech I Semester Regular Examinations, January 2026",
+      "driveFileId": "1VD6CwPJmoY87P451coK0vg5qiVRxANQt",
+      "page": 1,
+      "qno": "4.b",
+      "marks": 10,
+      "part": "B"
+    }
+  ]
+}
+,
+{
+  "id": "ENG-A1-0001",
+  "subjectId": "ENG",
+  "chapter": 1,
+  "part": "A",
+  "marks": 1,
+  "years": [
+    2025
+  ],
+  "frequency": 1,
+  "questionNumber": "1",
+  "topicTag": "Unit 1",
+  "question": "Of all the students, Riya is the _____. A) more intelligent  B) intelligent C) most intelligent D) intelligently",
+  "paperName": "B.Tech I Semester MID-TERM Examination I, Academic Year 2025-26",
+  "driveFileId": "1xG6YgyyzA79QTZ4nX14a5mqX6-uOwZ7w",
+  "pageNumber": 1,
+  "semester": "II",
+  "examType": "Mid-Term I",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2025,
+      "month": 10,
+      "session": "Academic Year 2025-26 MID-TERM I",
+      "examType": "Mid-Term I",
+      "semester": "I",
+      "label": "2025-26 MID-TERM I PART A",
+      "paperName": "B.Tech I Semester MID-TERM Examination I, Academic Year 2025-26",
+      "driveFileId": "1xG6YgyyzA79QTZ4nX14a5mqX6-uOwZ7w",
+      "page": 1,
+      "qno": "1",
+      "marks": 1,
+      "part": "A"
+    }
+  ]
+},
+{
+  "id": "ENG-A2-0002",
+  "subjectId": "ENG",
+  "chapter": 1,
+  "part": "A",
+  "marks": 1,
+  "years": [
+    2025
+  ],
+  "frequency": 1,
+  "questionNumber": "2",
+  "topicTag": "Unit 1",
+  "question": "Choose the correct synonym of 'benevolent'. A) Kind  B) Cruel C) Harsh D) Greedy",
+  "paperName": "B.Tech I Semester MID-TERM Examination I, Academic Year 2025-26",
+  "driveFileId": "1xG6YgyyzA79QTZ4nX14a5mqX6-uOwZ7w",
+  "pageNumber": 1,
+  "semester": "II",
+  "examType": "Mid-Term I",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2025,
+      "month": 10,
+      "session": "Academic Year 2025-26 MID-TERM I",
+      "examType": "Mid-Term I",
+      "semester": "I",
+      "label": "2025-26 MID-TERM I PART A",
+      "paperName": "B.Tech I Semester MID-TERM Examination I, Academic Year 2025-26",
+      "driveFileId": "1xG6YgyyzA79QTZ4nX14a5mqX6-uOwZ7w",
+      "page": 1,
+      "qno": "2",
+      "marks": 1,
+      "part": "A"
+    }
+  ]
+},
+{
+  "id": "ENG-A3-0003",
+  "subjectId": "ENG",
+  "chapter": 1,
+  "part": "A",
+  "marks": 1,
+  "years": [
+    2025
+  ],
+  "frequency": 1,
+  "questionNumber": "3",
+  "topicTag": "Unit 1",
+  "question": "Identify the correct sentence with reference to apostrophe: A) The cats toy is missing. B) The cat's toy is missing. C) The cats toys' is missing all. D) The cats toy's missing.",
+  "paperName": "B.Tech I Semester MID-TERM Examination I, Academic Year 2025-26",
+  "driveFileId": "1xG6YgyyzA79QTZ4nX14a5mqX6-uOwZ7w",
+  "pageNumber": 1,
+  "semester": "II",
+  "examType": "Mid-Term I",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2025,
+      "month": 10,
+      "session": "Academic Year 2025-26 MID-TERM I",
+      "examType": "Mid-Term I",
+      "semester": "I",
+      "label": "2025-26 MID-TERM I PART A",
+      "paperName": "B.Tech I Semester MID-TERM Examination I, Academic Year 2025-26",
+      "driveFileId": "1xG6YgyyzA79QTZ4nX14a5mqX6-uOwZ7w",
+      "page": 1,
+      "qno": "3",
+      "marks": 1,
+      "part": "A"
+    }
+  ]
+},
+{
+  "id": "ENG-A4-0004",
+  "subjectId": "ENG",
+  "chapter": 1,
+  "part": "A",
+  "marks": 1,
+  "years": [
+    2025
+  ],
+  "frequency": 1,
+  "questionNumber": "4",
+  "topicTag": "Unit 1",
+  "question": "Identify the correct sentence: A) She is a best dancer in the group. B) She is the best dancer in the group. C) She is an best dancer in the group. D) She is best dancer in the group.",
+  "paperName": "B.Tech I Semester MID-TERM Examination I, Academic Year 2025-26",
+  "driveFileId": "1xG6YgyyzA79QTZ4nX14a5mqX6-uOwZ7w",
+  "pageNumber": 1,
+  "semester": "II",
+  "examType": "Mid-Term I",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2025,
+      "month": 10,
+      "session": "Academic Year 2025-26 MID-TERM I",
+      "examType": "Mid-Term I",
+      "semester": "I",
+      "label": "2025-26 MID-TERM I PART A",
+      "paperName": "B.Tech I Semester MID-TERM Examination I, Academic Year 2025-26",
+      "driveFileId": "1xG6YgyyzA79QTZ4nX14a5mqX6-uOwZ7w",
+      "page": 1,
+      "qno": "4",
+      "marks": 1,
+      "part": "A"
+    }
+  ]
+},
+{
+  "id": "ENG-A5-0005",
+  "subjectId": "ENG",
+  "chapter": 2,
+  "part": "A",
+  "marks": 2,
+  "years": [
+    2025
+  ],
+  "frequency": 1,
+  "questionNumber": "5",
+  "topicTag": "Unit 2",
+  "question": "Which of the following best explains the societal concern related to emerging technologies mentioned in the passage? A) Technologies are always inexpensive and accessible to everyone B) Emerging technologies may raise ethical dilemmas, cybersecurity issues, and social inequalities C) Emerging technologies replace all traditional careers immediately D) Emerging technologies have no impact on society",
+  "paperName": "B.Tech I Semester MID-TERM Examination I, Academic Year 2025-26",
+  "driveFileId": "1xG6YgyyzA79QTZ4nX14a5mqX6-uOwZ7w",
+  "pageNumber": 1,
+  "semester": "II",
+  "examType": "Mid-Term I",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2025,
+      "month": 10,
+      "session": "Academic Year 2025-26 MID-TERM I",
+      "examType": "Mid-Term I",
+      "semester": "I",
+      "label": "2025-26 MID-TERM I PART A",
+      "paperName": "B.Tech I Semester MID-TERM Examination I, Academic Year 2025-26",
+      "driveFileId": "1xG6YgyyzA79QTZ4nX14a5mqX6-uOwZ7w",
+      "page": 1,
+      "qno": "5",
+      "marks": 2,
+      "part": "A"
+    }
+  ]
+},
+{
+  "id": "ENG-A6-0006",
+  "subjectId": "ENG",
+  "chapter": 2,
+  "part": "A",
+  "marks": 2,
+  "years": [
+    2025
+  ],
+  "frequency": 1,
+  "questionNumber": "6",
+  "topicTag": "Unit 2",
+  "question": "Identify the correct verb form to complete the sentence: \"Emerging technologies _____ to significantly alter industries, but their full potential is yet to be realized.\" A) aims  B) aim C) aiming D) aimed",
+  "paperName": "B.Tech I Semester MID-TERM Examination I, Academic Year 2025-26",
+  "driveFileId": "1xG6YgyyzA79QTZ4nX14a5mqX6-uOwZ7w",
+  "pageNumber": 1,
+  "semester": "II",
+  "examType": "Mid-Term I",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2025,
+      "month": 10,
+      "session": "Academic Year 2025-26 MID-TERM I",
+      "examType": "Mid-Term I",
+      "semester": "I",
+      "label": "2025-26 MID-TERM I PART A",
+      "paperName": "B.Tech I Semester MID-TERM Examination I, Academic Year 2025-26",
+      "driveFileId": "1xG6YgyyzA79QTZ4nX14a5mqX6-uOwZ7w",
+      "page": 1,
+      "qno": "6",
+      "marks": 2,
+      "part": "A"
+    }
+  ]
+},
+{
+  "id": "ENG-A7-0007",
+  "subjectId": "ENG",
+  "chapter": 2,
+  "part": "A",
+  "marks": 2,
+  "years": [
+    2025
+  ],
+  "frequency": 1,
+  "questionNumber": "7",
+  "topicTag": "Unit 2",
+  "question": "Which of the following is NOT mentioned as an application of IoT? A) Smart homes with app-controlled lighting. B) Fitness trackers monitoring health. C) Smart cities managing traffic. D) Quantum computers solving cryptography.",
+  "paperName": "B.Tech I Semester MID-TERM Examination I, Academic Year 2025-26",
+  "driveFileId": "1xG6YgyyzA79QTZ4nX14a5mqX6-uOwZ7w",
+  "pageNumber": 1,
+  "semester": "II",
+  "examType": "Mid-Term I",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2025,
+      "month": 10,
+      "session": "Academic Year 2025-26 MID-TERM I",
+      "examType": "Mid-Term I",
+      "semester": "I",
+      "label": "2025-26 MID-TERM I PART A",
+      "paperName": "B.Tech I Semester MID-TERM Examination I, Academic Year 2025-26",
+      "driveFileId": "1xG6YgyyzA79QTZ4nX14a5mqX6-uOwZ7w",
+      "page": 1,
+      "qno": "7",
+      "marks": 2,
+      "part": "A"
+    }
+  ]
+},
+{
+  "id": "ENG-A8-0008",
+  "subjectId": "ENG",
+  "chapter": 1,
+  "part": "A",
+  "marks": 2,
+  "years": [
+    2025
+  ],
+  "frequency": 1,
+  "questionNumber": "8",
+  "topicTag": "Unit 1",
+  "question": "Choose the correct meaning of the word 'lead' in the sentence: \"Engineers use lead times effectively to plan the deployment of new technologies.\" A) A metal element B) To guide or be in charge C) A period of time before an event D) To record data",
+  "paperName": "B.Tech I Semester MID-TERM Examination I, Academic Year 2025-26",
+  "driveFileId": "1xG6YgyyzA79QTZ4nX14a5mqX6-uOwZ7w",
+  "pageNumber": 1,
+  "semester": "II",
+  "examType": "Mid-Term I",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2025,
+      "month": 10,
+      "session": "Academic Year 2025-26 MID-TERM I",
+      "examType": "Mid-Term I",
+      "semester": "I",
+      "label": "2025-26 MID-TERM I PART A",
+      "paperName": "B.Tech I Semester MID-TERM Examination I, Academic Year 2025-26",
+      "driveFileId": "1xG6YgyyzA79QTZ4nX14a5mqX6-uOwZ7w",
+      "page": 1,
+      "qno": "8",
+      "marks": 2,
+      "part": "A"
+    }
+  ]
+},
+{
+  "id": "ENG-A9-0009",
+  "subjectId": "ENG",
+  "chapter": 3,
+  "part": "A",
+  "marks": 3,
+  "years": [
+    2025
+  ],
+  "frequency": 1,
+  "questionNumber": "9",
+  "topicTag": "Unit 3",
+  "question": "What is the central idea of W. H. Davies' poem 'Leisure'? A) Life should be filled with hard work and duties B) People often overlook the simple beauties of life due to busyness C) Nature is dangerous and should be avoided D) Only animals know how to enjoy life",
+  "paperName": "B.Tech I Semester MID-TERM Examination I, Academic Year 2025-26",
+  "driveFileId": "1xG6YgyyzA79QTZ4nX14a5mqX6-uOwZ7w",
+  "pageNumber": 1,
+  "semester": "II",
+  "examType": "Mid-Term I",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2025,
+      "month": 10,
+      "session": "Academic Year 2025-26 MID-TERM I",
+      "examType": "Mid-Term I",
+      "semester": "I",
+      "label": "2025-26 MID-TERM I PART A",
+      "paperName": "B.Tech I Semester MID-TERM Examination I, Academic Year 2025-26",
+      "driveFileId": "1xG6YgyyzA79QTZ4nX14a5mqX6-uOwZ7w",
+      "page": 1,
+      "qno": "9",
+      "marks": 3,
+      "part": "A"
+    }
+  ]
+},
+{
+  "id": "ENG-A10-0010",
+  "subjectId": "ENG",
+  "chapter": 3,
+  "part": "A",
+  "marks": 3,
+  "years": [
+    2025
+  ],
+  "frequency": 1,
+  "questionNumber": "10",
+  "topicTag": "Unit 3",
+  "question": "According to the poem 'Be Thankful', why should we be thankful for difficult times? A) They make life easier B) They give opportunities to grow and learn C) They are fun and entertaining D) They can be ignored",
+  "paperName": "B.Tech I Semester MID-TERM Examination I, Academic Year 2025-26",
+  "driveFileId": "1xG6YgyyzA79QTZ4nX14a5mqX6-uOwZ7w",
+  "pageNumber": 1,
+  "semester": "II",
+  "examType": "Mid-Term I",
+  "regulation": "MR-25",
+  "appearances": [
+    {
+      "year": 2025,
+      "month": 10,
+      "session": "Academic Year 2025-26 MID-TERM I",
+      "examType": "Mid-Term I",
+      "semester": "I",
+      "label": "2025-26 MID-TERM I PART A",
+      "paperName": "B.Tech I Semester MID-TERM Examination I, Academic Year 2025-26",
+      "driveFileId": "1xG6YgyyzA79QTZ4nX14a5mqX6-uOwZ7w",
+      "page": 1,
+      "qno": "10",
+      "marks": 3,
+      "part": "A"
+    }
+  ]
+}
 ];
 
 if (typeof window !== 'undefined') {
