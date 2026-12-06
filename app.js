@@ -556,20 +556,39 @@
     return success;
   }
 
+  // The clipboard must receive the full printed question exactly as shown, with
+  // no appended instructions and no character cap. Provider instructions live
+  // only in the in-built assistant prompt, never in the copied text.
+  function exactQuestionText(q) {
+    return String((q && q.question) || '').replace(/\r\n/g, '\n').trim();
+  }
+
   function buildAskWithAiPrompt(q) {
+    return exactQuestionText(q);
+  }
+
+  function buildProviderPrompt(q, provider) {
     const sub = SUBJECTS_DATA[q.subjectId] || state.currentSubject;
-    const subName = sub ? sub.title : (q.subjectId || 'Computer Science');
-    const subCode = sub ? sub.shortName : (q.subjectId || 'CSE');
-    const unit = q.chapter || 1;
-    const marks = Number(q.marks) || 2;
-    
-    const cleanQ = cleanHumanFriendlyQuestion(q.question || '');
-    const rawPrompt = [
-      'Question (' + marks + ' marks): ' + cleanQ,
-      'Subject: ' + subName + ' (' + subCode + '), Unit ' + unit,
-      'Write an exam answer suited to the marks. Show the steps when a calculation is needed.'
-    ].join('\n\n');
-    return rawPrompt.slice(0, 3500);
+    const subName = sub ? sub.title : (q.subjectId || 'Subject');
+    const subCode = sub ? (sub.code || sub.shortName || '') : (q.subjectId || '');
+    const unitName = sub && sub.chapters && sub.chapters[q.chapter]
+      ? sub.chapters[q.chapter]
+      : ('Unit ' + (q.chapter || 1));
+    const context = [
+      'Subject: ' + subName + (subCode ? ' (' + subCode + ')' : ''),
+      'Unit ' + (q.chapter || 1) + ': ' + unitName,
+      'Printed question number: ' + (q.questionNumber || 'not printed'),
+      'Marks: ' + marksLabel(q.marks),
+      q.paperName ? 'Paper: ' + q.paperName : ''
+    ].filter(Boolean).join('\n');
+
+    const instructions = {
+      chatgpt: 'Act as an MGIT examiner. Answer the printed question below for the marks shown.',
+      gemini: 'You are an MGIT examiner. Answer the printed question below for the marks shown.',
+      builtin: 'You are the in-built MGIT study assistant. Answer the printed question below for the marks shown. Structure the answer with definitions, steps, a diagram description or formula where useful, and the key points needed for full marks.'
+    };
+
+    return (instructions[provider] || instructions.builtin) + '\n\n' + context + '\n\nQuestion:\n' + exactQuestionText(q);
   }
 
   function openAskWithModal(q) {
@@ -582,27 +601,39 @@
     const copyButton = document.getElementById('askCopyFallbackBtn');
     const builtin = document.getElementById('askOptionBuiltin');
     const status = document.getElementById('askCopyStatus');
+    const chatgptSub = document.getElementById('chatgptSub');
+    const geminiSub = document.getElementById('geminiSub');
+
     promptField.value = promptText;
-    status.textContent = '';
-    chatgpt.href = 'https://chatgpt.com/?q=' + encodeURIComponent(promptText);
+    promptField.hidden = true;
+    status.textContent = 'Copying question…';
+    chatgpt.href = 'https://chatgpt.com/';
+    gemini.href = 'https://gemini.google.com/app';
+    if (chatgptSub) chatgptSub.textContent = 'Opens ChatGPT; the question is copied for you to paste';
+    if (geminiSub) geminiSub.textContent = 'Opens Gemini; the question is copied for you to paste';
     modal.showModal();
     lockModalScroll();
 
     async function copyPrompt() {
       try {
         await writeClipboardText(promptText);
-        status.textContent = 'Question copied. Paste it in your AI app.';
+        status.textContent = 'Question copied. Paste it into the AI you choose.';
+        promptField.hidden = true;
+        return true;
       } catch {
-        status.textContent = 'Select and copy the question below.';
+        status.textContent = 'Copy was blocked. Select the question below and copy it manually.';
         promptField.hidden = false;
         promptField.focus();
         promptField.select();
+        return false;
       }
     }
-    promptField.hidden = true;
+
     copyButton.onclick = copyPrompt;
-    // Keep navigation on the original click so mobile popup blockers allow it.
-    gemini.onclick = copyPrompt;
+    // Re-attempt the copy for users who kept the chooser open. Navigation is
+    // never cancelled, so external providers still open on the original click.
+    chatgpt.onclick = () => { copyPrompt(); };
+    gemini.onclick = () => { copyPrompt(); };
     builtin.onclick = () => {
       if (state.aiBusy) {
         status.textContent = 'An answer is already being generated. Try again when it finishes.';
@@ -614,8 +645,11 @@
       openGeminiModal();
       if (state.geminiChats.find(chat => chat.id === state.activeChatId)?.messages?.length) createNewGeminiChat();
       clearImagePreview();
-      handleGeminiQuery(promptText);
+      handleGeminiQuery(buildProviderPrompt(q, 'builtin'));
     };
+
+    // The chooser click is the user gesture that permits clipboard access.
+    copyPrompt();
   }
 
   const solutionsCache = {};
@@ -3037,16 +3071,12 @@ Do not provide meta-advice, revision hints, or disclaimers—write the actual wo
 
   function marksLabel(value) {
     const n = Number(value);
-    if (!Number.isFinite(n) || n <= 0) return '2 Marks';
-    if (n === 1) return '2 Marks';
-    return `${n} Marks`;
+    if (!Number.isFinite(n) || n <= 0) return 'Marks not printed';
+    return n === 1 ? '1 Mark' : `${n} Marks`;
   }
 
   function marksSummary(value) {
-    const n = Number(value);
-    if (!Number.isFinite(n) || n <= 0) return '2 Marks';
-    if (n === 1) return '2 Marks';
-    return `${n} Marks`;
+    return marksLabel(value);
   }
 
   function getPartMarksSummary(partAQuestions) {
@@ -3205,7 +3235,17 @@ Do not provide meta-advice, revision hints, or disclaimers—write the actual wo
       const partQuestions = byPartUnit[partKey];
       let unitsHtml = '';
       [1, 2, 3, 4, 5].forEach(u => {
-        const unitQuestions = (partQuestions[u] || []).slice().sort((a, b) => (a.questionNumber || '').localeCompare(b.questionNumber || ''));
+        const unitQuestions = (partQuestions[u] || []).slice().sort((a, b) => {
+          // Preserve the printed paper order instead of sorting labels such as
+          // "10" before "2" or interleaving papers by question number.
+          const pa = Number.isFinite(a.paperOrder) ? a.paperOrder : Number.MAX_SAFE_INTEGER;
+          const pb = Number.isFinite(b.paperOrder) ? b.paperOrder : Number.MAX_SAFE_INTEGER;
+          if (pa !== pb) return pa - pb;
+          const sa = Number.isFinite(a.sourceOrder) ? a.sourceOrder : Number.MAX_SAFE_INTEGER;
+          const sb = Number.isFinite(b.sourceOrder) ? b.sourceOrder : Number.MAX_SAFE_INTEGER;
+          if (sa !== sb) return sa - sb;
+          return String(a.questionNumber || '').localeCompare(String(b.questionNumber || ''), undefined, { numeric: true });
+        });
         const uOpen = est.units[partKey][u];
         let qHtml = '';
         if (unitQuestions.length > 0) {
@@ -3323,8 +3363,16 @@ Do not provide meta-advice, revision hints, or disclaimers—write the actual wo
       ? ('https://drive.google.com/file/d/' + q.driveFileId + '/view?usp=sharing')
       : (sub && sub.pyqsUrl ? sub.pyqsUrl : DRIVE_ROOT_URL);
     const qNum = q.questionNumber || 'Q';
-    const cleanText = cleanHumanFriendlyQuestion(q.question || '');
+    const cleanText = exactQuestionText(q);
     const qid = 'targetq-' + q.id;
+    const pageLabel = Number.isFinite(q.pageNumber) ? ('Page ' + q.pageNumber) : '';
+    const sourceTitle = 'Open original paper' + (q.paperName ? ' (' + q.paperName + ')' : '') + (pageLabel ? ', ' + pageLabel : '') + ' in Google Drive';
+    const figureChip = q.figure
+      ? `<span class="q-meta-chip figure-chip" title="${escapeHtml(q.figureNote || 'Printed figure required for this question')}"><i class="fa-regular fa-image"></i> ${escapeHtml(q.figure)}</span>`
+      : '';
+    const orChip = q.orGroup
+      ? `<span class="q-meta-chip or-chip">OR group ${escapeHtml(String(q.orGroup))}${q.orRole ? ' · ' + escapeHtml(String(q.orRole)) : ''}</span>`
+      : '';
     return `
       <div class="q-compact-item" id="${qid}" data-qid="${q.id}">
         <div class="q-compact-header" role="button" tabindex="0" aria-expanded="false" title="Click to view question options">
@@ -3338,10 +3386,14 @@ Do not provide meta-advice, revision hints, or disclaimers—write the actual wo
           <div class="q-compact-meta-row">
             <span class="q-meta-chip part-chip">Part ${q.part || 'A'} &middot; ${marksLabel(q.marks)}</span>
             <span class="q-meta-chip unit-chip">Unit ${q.chapter || 1}</span>
+            ${pageLabel ? `<span class="q-meta-chip page-chip"><i class="fa-regular fa-file-lines"></i> ${pageLabel}</span>` : ''}
+            ${figureChip}
+            ${orChip}
             ${q.paperName ? `<span class="q-meta-chip year-chip"><i class="fa-regular fa-calendar"></i> ${escapeHtml(q.paperName)}</span>` : ''}
           </div>
+          ${q.figureNote ? `<div class="q-figure-note"><i class="fa-regular fa-image" aria-hidden="true"></i> ${escapeHtml(q.figureNote)}</div>` : ''}
           <div class="q-compact-actions">
-            <a href="${escapeHtml(driveUrl)}" target="_blank" rel="noopener noreferrer" class="btn-q-drive" title="Open original paper ${escapeHtml(q.paperName || 'paper')} in Google Drive">
+            <a href="${escapeHtml(driveUrl)}" target="_blank" rel="noopener noreferrer" class="btn-q-drive" title="${escapeHtml(sourceTitle)}">
               <i class="fa-solid fa-file-pdf"></i> <span>View in Drive</span>
               <i class="fa-solid fa-arrow-up-right-from-square q-ext-icon"></i>
             </a>

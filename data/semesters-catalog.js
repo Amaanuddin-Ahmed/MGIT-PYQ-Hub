@@ -53,7 +53,7 @@
           notesActionUrl: 'https://drive.google.com/drive/folders/1boDk6AJOWmwxdzA_9R7-wB-VelDaIqFx',
           pyqsActionUrl: 'https://drive.google.com/drive/folders/1NEKsnx9Z2I7cbvnTkRmlAzOLLAES8Tae',
           indexedNotes: 9,
-          indexedPyqs: 1,
+          indexedPyqs: 74,
           notes: [],
           questions: []
         },
@@ -93,7 +93,7 @@
           notesActionUrl: 'https://drive.google.com/drive/folders/15k7osxmlsK60m_Krz48D4NN04gAHf0VX',
           pyqsActionUrl: 'https://drive.google.com/drive/folders/1P7lsriFs5WZohacW8SINJ3ZceLZJ6fqD',
           indexedNotes: 5,
-          indexedPyqs: 1,
+          indexedPyqs: 25,
           notes: [],
           questions: []
         },
@@ -113,7 +113,7 @@
           notesActionUrl: 'https://drive.google.com/drive/folders/1gjWkFhu5p0Nfa1fc5UxTOKw9KoNAlcNx',
           pyqsActionUrl: 'https://drive.google.com/drive/folders/1Qak8v8-wRgIcsRXglZyzS4fOl_QNLqVR',
           indexedNotes: 18,
-          indexedPyqs: 1,
+          indexedPyqs: 225,
           notes: [],
           questions: []
         }
@@ -202,7 +202,7 @@
           notesActionUrl: 'https://drive.google.com/drive/folders/15e4f175zjIsz4yHdzWVe0Mk7hv_Vappl',
           pyqsActionUrl: 'https://drive.google.com/drive/folders/1rzfPHmylh6j4UaC44J9spkqWsEeLzsxX',
           indexedNotes: 1,
-          indexedPyqs: 0,
+          indexedPyqs: 46,
           notes: [],
           questions: []
         },
@@ -222,7 +222,7 @@
           notesActionUrl: 'https://drive.google.com/drive/folders/1Z8xERLff6DMAuyi-ma1kvIyUEwtdebxx',
           pyqsActionUrl: 'https://drive.google.com/drive/folders/1zw_emXnvPjvDndW4eUj55c1g1c-rOM1h',
           indexedNotes: 0,
-          indexedPyqs: 1,
+          indexedPyqs: 74,
           notes: [],
           questions: []
         },
