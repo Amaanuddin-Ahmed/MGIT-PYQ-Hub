@@ -261,6 +261,18 @@ html:not([data-theme="dark"]) :is(.semester-cards-grid .semester-card-upcoming, 
   background: var(--library-lilac-glass);
   border-color: #d2c5e3;
 }
+html:not([data-theme="dark"]) .subjects-grid .subject-card:is([data-subject="s1-matrices"], [data-subject="s1-electronics"]) {
+  background: var(--library-lilac-glass);
+  border-color: #d2c5e3;
+}
+html:not([data-theme="dark"]) .subjects-grid .subject-card[data-subject="s1-chemistry"] {
+  background: linear-gradient(112deg, #f6fbf9, #eaf5ef 56%, #daeee4);
+  border-color: #c2dbcd;
+}
+html:not([data-theme="dark"]) .subjects-grid .subject-card[data-subject="s1-electrical"] {
+  background: linear-gradient(112deg, #fdf5f8, #faeaf0 56%, #f4dce7);
+  border-color: #e3c7d4;
+}
 @media (hover: hover) {
   html:not([data-theme="dark"]) :is(.subjects-grid .subject-card, .exam-cards-grid .exam-card, .mode-choices-grid .mode-choice-card):hover {
     border-color: var(--library-accent);
