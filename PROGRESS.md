@@ -20,6 +20,17 @@ Format: `DONE / PARTIAL / BLOCKED — task — one line`
 - PARTIAL — Content — 217 Unit 3 questions remain unclassified and are Semester-End-only; COA PYQ chapter tags predate MR-25; SE notes and additional ES/IE PYQs are still missing. See `docs/CONTENT_REVIEW.md`.
 - BLOCKED — Live AI — `GEMINI_API_KEY` is not set in Vercel; the old committed key must be rotated before the live assistant can answer.
 
+## Semester 1 & 2 (MGIT PYQ Hub Master Prompt) — Kilo Code implementation
+
+- DONE — Baseline: inspected repo, catalog, app.js data model, Semester 3 UI reference; confirmed network access to Drive and PyMuPDF availability; no tesseract OCR.
+- DONE — UI infrastructure: `renderTargetNotesDivision` (5 unit accordion rows, per-note "View in Drive"), `renderTargetPyqsDivision` (Part A / Part B → 5 units → question, with "View in Drive" + "Ask with AI" in required order), `getTargetSubjectEntry` resolver, `wireTargetPyqsQuestionActions`. Semester 3/4 path unchanged.
+- DONE — SUBJECTS_DATA entries (pyq-data.js): PPS CS101ES, EC CH101BS, EDC EC101ES, AEP PH201BS, ENG EN201HS, EGCAD ME201ES — official course codes, semester IDs, MR-25 unit names, Drive URLs matching the prompt.
+- DONE — NOTES_DATA published (pyq-data.js): PPS 18 (Units 1–5), EC 9 (Units 1–5), EDC 5 scanned (Units 1–5, filename-classified), AEP 9 (Units 1–3, PDF/DOCX), EGCAD 1 (Unit 2), ENG 0 (notes folder empty).
+- DONE — Catalog counts: `indexedNotes` updated (PPS 18, EC 9, EDC 5, AEP 9, EGCAD 1, ENG 0); `indexedPyqs` stays 0 for all six.
+- DONE — `data/pyq-runtime.js` regenerated; `scripts/verify-all.js` passes; `node -c app.js/sw.js` OK.
+- BLOCKED — PYQ extraction: no local OCR (tesseract absent), scanned PYQ PDFs cannot be faithfully transcribed, no external OCR/AI service used. All six PYQ sections render honest empty states. EC (5), EGCAD (7), ENG (2 PDFs) papers discovered but not processed.
+- NOT TESTED — question-level View-in-Drive source fidelity, Ask-with-AI clipboard/chooser against real questions, mobile/keyboard/back-refresh (no published PYQ data yet).
+
 ## Verification
 
 - DONE — `node docs/_qa/qa.js` — eight viewports (320, 360, 390, 412, 430, 768 portrait; 568×320 and 844×390 landscape): no horizontal overflow, 0 console errors, 0 page errors, toast and unit-picker checks pass.

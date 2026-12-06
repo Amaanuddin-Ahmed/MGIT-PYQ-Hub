@@ -299,6 +299,29 @@
     return false;
   }
 
+  function isTargetSubject(sub) {
+    if (!sub) return false;
+    return !!getTargetSubjectEntry(sub);
+  }
+
+  // Resolve the canonical SUBJECTS_DATA entry for a Semester 1/2 target subject,
+  // whether the passed object comes from the semester catalog (id like 's1-pps')
+  // or directly from SUBJECTS_DATA (id like 'PPS'). Match by notes/drive URL.
+  function getTargetSubjectEntry(sub) {
+    if (!sub || typeof SUBJECTS_DATA === 'undefined') return null;
+    if (SUBJECTS_DATA[sub.id] && SUBJECTS_DATA[sub.id].semesterId && (Number(SUBJECTS_DATA[sub.id].semesterId) === 1 || Number(SUBJECTS_DATA[sub.id].semesterId) === 2)) {
+      return SUBJECTS_DATA[sub.id];
+    }
+    const url = sub.notesUrl || sub.notesActionUrl || sub.driveUrl || '';
+    for (const k of Object.keys(SUBJECTS_DATA)) {
+      const s = SUBJECTS_DATA[k];
+      if ((s.semesterId === 1 || s.semesterId === 2) && (s.notesUrl === url || s.driveUrl === url || s.notesFolderId === sub.notesFolderId || s.pyqsFolderId === sub.pyqsFolderId)) {
+        return s;
+      }
+    }
+    return null;
+  }
+
   function getSubjectById(subjectId, semesterId) {
     if (!subjectId) return null;
     if (semesterId != null && typeof window.findSemesterSubject === 'function') {
@@ -1169,7 +1192,14 @@ Do not provide meta-advice, revision hints, or disclaimers—write the actual wo
       const subjectId = sub.id;
       updateTopDriveBtnLabel();
 
-      if (!isSem3Subject(sub)) {
+      if (isTargetSubject(sub)) {
+        state.questionDataSubject = null;
+        state.questionDataLoading = false;
+        state.filteredQuestions = [];
+        if (el.pyqsDivisionBox) el.pyqsDivisionBox.setAttribute('aria-busy', 'false');
+        if (el.toggleAllChaptersBtn) el.toggleAllChaptersBtn.style.display = 'none';
+        renderTargetPyqsDivision(sub);
+      } else if (!isSem3Subject(sub)) {
         state.questionDataSubject = null;
         state.questionDataLoading = false;
         state.filteredQuestions = [];
@@ -1917,6 +1947,10 @@ Do not provide meta-advice, revision hints, or disclaimers—write the actual wo
       state.expandedNotesUnits = {};
     }
 
+    if (isTargetSubject(sub)) {
+      renderTargetNotesDivision(sub);
+      return;
+    }
     if (!isSem3Subject(sub)) {
       const notesDriveUrl = sub.notesActionUrl || sub.notesUrl || sub.driveUrl || DRIVE_ROOT_URL;
       const driveBtnText = (sub.shortName && sub.shortName.length <= 16)
@@ -2982,6 +3016,327 @@ Do not provide meta-advice, revision hints, or disclaimers—write the actual wo
     if (marks.size === 0) return 'Long Answer Questions';
     const sorted = Array.from(marks).sort((a, b) => a - b);
     return 'Long Answer Questions (' + sorted.map(marksSummary).join(' / ') + ')';
+  }
+
+  // -------------------------------------------------------------
+  // Target Semester 1 & 2 subjects: Notes (5 unit accordion rows)
+  // -------------------------------------------------------------
+  function renderTargetNotesDivision(sub) {
+    if (!el.notesListContainer || !sub) return;
+    const entry = getTargetSubjectEntry(sub) || sub;
+    const subId = entry.id;
+    const chapters = entry.chapters || {};
+    const notesDriveUrl = entry.notesActionUrl || entry.notesUrl || entry.driveUrl || DRIVE_ROOT_URL;
+
+    // Track unit open/collapsed state
+    if (!state.expandedTargetNotesUnits) state.expandedTargetNotesUnits = {};
+    if (!state.expandedTargetNotesUnits[subId]) state.expandedTargetNotesUnits[subId] = { 1: false, 2: false, 3: false, 4: false, 5: false };
+
+    // Collect notes for this subject, grouped by unit
+    const notes = NOTES_DATA.filter(n => n.subjectId === subId);
+    const byUnit = { 1: [], 2: [], 3: [], 4: [], 5: [] };
+    notes.forEach(n => {
+      const ch = Number(n.chapter);
+      if (ch >= 1 && ch <= 5) byUnit[ch].push(n);
+    });
+
+    // Deterministic order: by unit, then title natural sort
+    const unitOrder = [1, 2, 3, 4, 5];
+    let html = '';
+    unitOrder.forEach(u => {
+      const isOpen = !!state.expandedTargetNotesUnits[subId][u];
+      const unitNotes = (byUnit[u] || []).slice().sort((a, b) => (a.title || '').localeCompare(b.title || ''));
+      const hasNotes = unitNotes.length > 0;
+
+      let listHtml = '';
+      if (hasNotes) {
+        listHtml = unitNotes.map(n => {
+          const driveUrl = n.driveFileId
+            ? 'https://drive.google.com/file/d/' + n.driveFileId + '/view?usp=sharing'
+            : (n.folderUrl || notesDriveUrl);
+          return `
+            <div class="note-item-card">
+              <div class="note-info">
+                <div class="note-title">${escapeHtml(n.title || 'Untitled Note')}</div>
+                ${n.description ? `<div class="note-desc">${escapeHtml(n.description)}</div>` : ''}
+                <div class="note-meta">${escapeHtml(n.fileName || '')} &middot; Unit ${u}</div>
+              </div>
+              <a href="${escapeHtml(driveUrl)}" target="_blank" rel="noopener noreferrer" class="note-open-btn" title="Open ${escapeHtml(n.title || 'note')} in Google Drive">
+                <i class="fa-brands fa-google-drive" aria-hidden="true"></i> <span>View in Drive</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </a>
+            </div>
+          `;
+        }).join('');
+      } else {
+        listHtml = `
+          <div class="empty-state-box" style="padding: 16px; margin: 8px 0; text-align: left; border-style: dashed;">
+            <div class="empty-state-title" style="font-size: 13px; color: var(--text-main);">No notes available for this unit yet.</div>
+            <div class="empty-state-sub" style="font-size: 12.5px; color: var(--text-muted);">Add verified notes through the Drive folder or contribute study material.</div>
+          </div>
+        `;
+      }
+
+      html += `
+        <div class="notes-unit-accordion-card" id="targetNotesUnit-${subId}-${u}">
+          <div class="chapter-accordion-header" role="button" tabindex="0" data-unit="${u}" aria-expanded="${isOpen}" aria-controls="targetNotesBody-${subId}-${u}">
+            <div class="ch-header-left">
+              <span class="ch-badge">Unit ${u}</span>
+              <span class="notes-unit-title">${escapeHtml(chapters[u] || 'Unit ' + u)}</span>
+            </div>
+            <div class="ch-header-right">
+              <span class="ch-count-badge">${unitNotes.length} Note${unitNotes.length === 1 ? '' : 's'}</span>
+              <i class="fa-solid fa-chevron-down ch-chevron"></i>
+            </div>
+          </div>
+          <div class="chapter-accordion-body" id="targetNotesBody-${subId}-${u}" style="display: ${isOpen ? 'block' : 'none'};">
+            ${listHtml}
+          </div>
+        </div>
+      `;
+    });
+
+    el.notesListContainer.innerHTML = html;
+
+    // Wire up accordion toggles
+    unitOrder.forEach(u => {
+      const card = document.getElementById('targetNotesUnit-' + subId + '-' + u);
+      if (!card) return;
+      const header = card.querySelector('.chapter-accordion-header');
+      const body = card.querySelector('.chapter-accordion-body');
+      const chevron = card.querySelector('.ch-chevron');
+      function setOpen(open) {
+        state.expandedTargetNotesUnits[subId][u] = open;
+        card.classList.toggle('open', open);
+        body.style.display = open ? 'block' : 'none';
+        header.setAttribute('aria-expanded', String(open));
+        if (chevron) chevron.style.transform = open ? 'rotate(180deg)' : '';
+      }
+      header.addEventListener('click', () => setOpen(!state.expandedTargetNotesUnits[subId][u]));
+      header.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          setOpen(!state.expandedTargetNotesUnits[subId][u]);
+        }
+      });
+    });
+  }
+
+  // -------------------------------------------------------------
+  // Target Semester 1 & 2 subjects: PYQs (Part A / Part B -> 5 units -> questions)
+  // -------------------------------------------------------------
+  function renderTargetPyqsDivision(sub) {
+    if (!el.chapterAccordionsContainer || !sub) return;
+    const entry = getTargetSubjectEntry(sub) || sub;
+    const subId = entry.id;
+    const chapters = entry.chapters || {};
+    const pyqsDriveUrl = entry.pyqsActionUrl || entry.pyqsUrl || entry.driveUrl || DRIVE_ROOT_URL;
+
+    if (el.viewSubjectDrivePapersBtn) {
+      el.viewSubjectDrivePapersBtn.href = pyqsDriveUrl;
+      el.viewSubjectDrivePapersBtn.title = 'Open all raw ' + sub.shortName + ' question paper PDFs in Google Drive';
+    }
+
+    // Track expansion state
+    if (!state.expandedTargetPyqs) state.expandedTargetPyqs = {};
+    if (!state.expandedTargetPyqs[subId]) {
+      state.expandedTargetPyqs[subId] = { partA: false, partB: false, units: { A: { 1: false, 2: false, 3: false, 4: false, 5: false }, B: { 1: false, 2: false, 3: false, 4: false, 5: false } }, questions: {} };
+    }
+    const est = state.expandedTargetPyqs[subId];
+
+    // Questions for this subject, split by part and unit
+    const allQuestions = QUESTIONS_DATABASE.filter(q => q.subjectId === subId);
+    const byPartUnit = { A: { 1: [], 2: [], 3: [], 4: [], 5: [] }, B: { 1: [], 2: [], 3: [], 4: [], 5: [] } };
+    allQuestions.forEach(q => {
+      const part = (q.part || 'A').toUpperCase();
+      const ch = Number(q.chapter || 1);
+      if (part === 'A' || part === 'B') {
+        if (ch >= 1 && ch <= 5 && byPartUnit[part][ch]) byPartUnit[part][ch].push(q);
+      }
+    });
+
+    function renderPart(partLabel, partKey) {
+      const isOpen = !!est[partKey];
+      const partQuestions = byPartUnit[partKey];
+      let unitsHtml = '';
+      [1, 2, 3, 4, 5].forEach(u => {
+        const unitQuestions = (partQuestions[u] || []).slice().sort((a, b) => (a.questionNumber || '').localeCompare(b.questionNumber || ''));
+        const uOpen = est.units[partKey][u];
+        let qHtml = '';
+        if (unitQuestions.length > 0) {
+          qHtml = unitQuestions.map(q => renderTargetQuestionCard(q, sub)).join('');
+        } else {
+          qHtml = `
+            <div class="empty-state-box" style="padding: 14px; margin: 6px 0; text-align: left; border-style: dashed;">
+              <div class="empty-state-title" style="font-size: 13px; color: var(--text-main);">No previous-year questions available for this unit in Part ${partLabel} yet.</div>
+              <div class="empty-state-sub" style="font-size: 12.5px; color: var(--text-muted);">Open the original paper in Drive to verify questions, or contribute a paper.</div>
+            </div>
+          `;
+        }
+        unitsHtml += `
+          <div class="notes-unit-accordion-card" id="targetPyqsUnit-${subId}-${partKey}-${u}">
+            <div class="chapter-accordion-header" role="button" tabindex="0" data-unit="${u}" data-part="${partKey}" aria-expanded="${uOpen}" aria-controls="targetPyqsBody-${subId}-${partKey}-${u}">
+              <div class="ch-header-left">
+                <span class="ch-badge">Unit ${u}</span>
+                <span class="notes-unit-title">${escapeHtml(chapters[u] || 'Unit ' + u)}</span>
+              </div>
+              <div class="ch-header-right">
+                <span class="ch-count-badge">${unitQuestions.length} Question${unitQuestions.length === 1 ? '' : 's'}</span>
+                <i class="fa-solid fa-chevron-down ch-chevron"></i>
+              </div>
+            </div>
+            <div class="chapter-accordion-body" id="targetPyqsBody-${subId}-${partKey}-${u}" style="display: ${uOpen ? 'block' : 'none'};">
+              ${qHtml}
+            </div>
+          </div>
+        `;
+      });
+
+      return `
+        <div class="notes-unit-accordion-card" id="targetPyqsPart-${subId}-${partKey}" style="margin-bottom: 18px; border: 1px solid var(--border-subtle); border-radius: var(--radius-md); overflow: hidden;">
+          <div class="chapter-accordion-header" role="button" tabindex="0" data-part="${partKey}" aria-expanded="${isOpen}" aria-controls="targetPyqsPartBody-${subId}-${partKey}" style="background: var(--muted); font-weight: 700;">
+            <div class="ch-header-left">
+              <span class="ch-badge" style="background: var(--accent); color: #fff;">Part ${partLabel}</span>
+              <span class="notes-unit-title">Previous Year Questions — Part ${partLabel}</span>
+            </div>
+            <div class="ch-header-right">
+              <span class="ch-count-badge">${Object.values(partQuestions).reduce((a, b) => a + b.length, 0)} Question${Object.values(partQuestions).reduce((a, b) => a + b.length, 0) === 1 ? '' : 's'}</span>
+              <i class="fa-solid fa-chevron-down ch-chevron"></i>
+            </div>
+          </div>
+          <div class="chapter-accordion-body" id="targetPyqsPartBody-${subId}-${partKey}" style="display: ${isOpen ? 'block' : 'none'};">
+            ${unitsHtml}
+          </div>
+        </div>
+      `;
+    }
+
+    el.chapterAccordionsContainer.innerHTML = `
+      <div style="display: flex; gap: 10px; flex-direction: column;">
+        ${renderPart('A', 'A')}
+        ${renderPart('B', 'B')}
+      </div>
+    `;
+
+    // Wire up part toggles
+    ['A', 'B'].forEach(partKey => {
+      const card = document.getElementById('targetPyqsPart-' + subId + '-' + partKey);
+      if (!card) return;
+      const header = card.querySelector('.chapter-accordion-header');
+      const body = card.querySelector('.chapter-accordion-body');
+      const chevron = card.querySelector('.ch-chevron');
+      function setPartOpen(open) {
+        est[partKey] = open;
+        card.classList.toggle('open', open);
+        body.style.display = open ? 'block' : 'none';
+        header.setAttribute('aria-expanded', String(open));
+        if (chevron) chevron.style.transform = open ? 'rotate(180deg)' : '';
+      }
+      header.addEventListener('click', () => setPartOpen(!est[partKey]));
+      header.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          setPartOpen(!est[partKey]);
+        }
+      });
+    });
+
+    // Wire up unit toggles
+    ['A', 'B'].forEach(partKey => {
+      [1, 2, 3, 4, 5].forEach(u => {
+        const card = document.getElementById('targetPyqsUnit-' + subId + '-' + partKey + '-' + u);
+        if (!card) return;
+        const header = card.querySelector('.chapter-accordion-header');
+        const body = card.querySelector('.chapter-accordion-body');
+        const chevron = card.querySelector('.ch-chevron');
+        function setUnitOpen(open) {
+          est.units[partKey][u] = open;
+          card.classList.toggle('open', open);
+          body.style.display = open ? 'block' : 'none';
+          header.setAttribute('aria-expanded', String(open));
+          if (chevron) chevron.style.transform = open ? 'rotate(180deg)' : '';
+        }
+        header.addEventListener('click', () => setUnitOpen(!est.units[partKey][u]));
+        header.addEventListener('keydown', (e) => {
+          if (e.key === 'Enter' || e.key === ' ') {
+            e.preventDefault();
+            setUnitOpen(!est.units[partKey][u]);
+          }
+        });
+      });
+    });
+    wireTargetPyqsQuestionActions();
+  }
+
+  // Map of target question id -> question object, used to resolve the Ask with AI
+  // and View in Drive source for target-subject question cards rendered from HTML strings.
+  const targetQuestionsById = Object.create(null);
+
+  function renderTargetQuestionCard(q, sub) {
+    targetQuestionsById[q.id] = q;
+    const driveUrl = q.driveFileId
+      ? ('https://drive.google.com/file/d/' + q.driveFileId + '/view?usp=sharing')
+      : (sub && sub.pyqsUrl ? sub.pyqsUrl : DRIVE_ROOT_URL);
+    const qNum = q.questionNumber || 'Q';
+    const cleanText = cleanHumanFriendlyQuestion(q.question || '');
+    const qid = 'targetq-' + q.id;
+    return `
+      <div class="q-compact-item" id="${qid}" data-qid="${q.id}">
+        <div class="q-compact-header" role="button" tabindex="0" aria-expanded="false" title="Click to view question options">
+          <span class="q-compact-num">${escapeHtml(qNum)}</span>
+          <div class="q-compact-text">${escapeHtml(cleanText)}</div>
+          <div class="q-compact-toggle">
+            <i class="fa-solid fa-chevron-down q-compact-chevron" aria-hidden="true"></i>
+          </div>
+        </div>
+        <div class="q-compact-drawer" style="display: none;">
+          <div class="q-compact-meta-row">
+            <span class="q-meta-chip part-chip">Part ${q.part || 'A'} &middot; ${marksLabel(q.marks)}</span>
+            <span class="q-meta-chip unit-chip">Unit ${q.chapter || 1}</span>
+            ${q.paperName ? `<span class="q-meta-chip year-chip"><i class="fa-regular fa-calendar"></i> ${escapeHtml(q.paperName)}</span>` : ''}
+          </div>
+          <div class="q-compact-actions">
+            <a href="${escapeHtml(driveUrl)}" target="_blank" rel="noopener noreferrer" class="btn-q-drive" title="Open original paper ${escapeHtml(q.paperName || 'paper')} in Google Drive">
+              <i class="fa-solid fa-file-pdf"></i> <span>View in Drive</span>
+              <i class="fa-solid fa-arrow-up-right-from-square q-ext-icon"></i>
+            </a>
+            <button type="button" class="btn-q-ask" title="Ask with AI for this question">
+              <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i> <span>Ask with AI</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    `;
+  }
+
+  function wireTargetPyqsQuestionActions() {
+    if (!el.chapterAccordionsContainer) return;
+    el.chapterAccordionsContainer.querySelectorAll('.btn-q-ask').forEach(btn => {
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const row = btn.closest('.q-compact-item');
+        const qid = row ? row.getAttribute('data-qid') : null;
+        const q = qid ? targetQuestionsById[qid] : null;
+        if (q) openAskWithModal(q);
+      });
+    });
+    el.chapterAccordionsContainer.querySelectorAll('.q-compact-header').forEach(header => {
+      const row = header.closest('.q-compact-item');
+      if (!row) return;
+      const drawer = row.querySelector('.q-compact-drawer');
+      const chevron = row.querySelector('.q-compact-chevron');
+      function toggleDrawer() {
+        const isOpen = drawer.style.display !== 'none';
+        drawer.style.display = isOpen ? 'none' : 'block';
+        row.classList.toggle('is-open', !isOpen);
+        header.setAttribute('aria-expanded', String(!isOpen));
+        if (chevron) chevron.style.transform = !isOpen ? 'rotate(180deg)' : '';
+      }
+      header.addEventListener('click', toggleDrawer);
+      header.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggleDrawer(); }
+      });
+    });
   }
 
   function renderEmptySemesterPyqs(sub) {
