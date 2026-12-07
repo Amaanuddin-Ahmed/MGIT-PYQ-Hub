@@ -574,12 +574,21 @@
     const unitName = sub && sub.chapters && sub.chapters[q.chapter]
       ? sub.chapters[q.chapter]
       : ('Unit ' + (q.chapter || 1));
+    const partLabel = q.part === 'ALL' || q.part === 'UNSPLIT'
+      ? 'Single section (no Part A/B split)'
+      : ('Part ' + (q.part || 'A'));
     const context = [
       'Subject: ' + subName + (subCode ? ' (' + subCode + ')' : ''),
       'Unit ' + (q.chapter || 1) + ': ' + unitName,
+      'Section: ' + partLabel,
       'Printed question number: ' + (q.questionNumber || 'not printed'),
       'Marks: ' + marksLabel(q.marks),
-      q.paperName ? 'Paper: ' + q.paperName : ''
+      q.paperName ? 'Paper: ' + q.paperName : '',
+      q.branch ? 'Printed branch: ' + q.branch : '',
+      q.choiceInstruction ? 'Paper instruction: ' + q.choiceInstruction : '',
+      (q.figure || q.figureNote)
+        ? 'Diagram/figure reference: ' + [q.figure, q.figureNote].filter(Boolean).join(' — ') + ' (Note: this assistant sees only text unless you attach a diagram photo with +.)'
+        : ''
     ].filter(Boolean).join('\n');
 
     const instructions = {
@@ -589,6 +598,14 @@
     };
 
     return (instructions[provider] || instructions.builtin) + '\n\n' + context + '\n\nQuestion:\n' + exactQuestionText(q);
+  }
+
+  let askModalGeneration = 0;
+
+  function resizeGeminiComposer() {
+    if (!el.geminiQueryInput || el.geminiQueryInput.tagName !== 'TEXTAREA') return;
+    el.geminiQueryInput.style.height = 'auto';
+    el.geminiQueryInput.style.height = Math.min(150, Math.max(32, el.geminiQueryInput.scrollHeight)) + 'px';
   }
 
   function openAskWithModal(q) {
@@ -603,25 +620,33 @@
     const status = document.getElementById('askCopyStatus');
     const chatgptSub = document.getElementById('chatgptSub');
     const geminiSub = document.getElementById('geminiSub');
+    const myGen = ++askModalGeneration;
 
     promptField.value = promptText;
     promptField.hidden = true;
     status.textContent = 'Copying question…';
     chatgpt.href = 'https://chatgpt.com/';
     gemini.href = 'https://gemini.google.com/app';
-    if (chatgptSub) chatgptSub.textContent = 'Opens ChatGPT; the question is copied for you to paste';
-    if (geminiSub) geminiSub.textContent = 'Opens Gemini; the question is copied for you to paste';
+    if (chatgptSub) chatgptSub.textContent = 'Copying question to paste into ChatGPT…';
+    if (geminiSub) geminiSub.textContent = 'Copying question to paste into Gemini…';
     modal.showModal();
     lockModalScroll();
 
     async function copyPrompt() {
+      if (myGen !== askModalGeneration) return false;
       try {
         await writeClipboardText(promptText);
+        if (myGen !== askModalGeneration) return false;
         status.textContent = 'Question copied. Paste it into the AI you choose.';
+        if (chatgptSub) chatgptSub.textContent = 'Question copied — open ChatGPT and paste';
+        if (geminiSub) geminiSub.textContent = 'Question copied — open Gemini and paste';
         promptField.hidden = true;
         return true;
       } catch {
-        status.textContent = 'Copy was blocked. Select the question below and copy it manually.';
+        if (myGen !== askModalGeneration) return false;
+        status.textContent = 'Copy was blocked. Copy the selected text below manually before opening an AI.';
+        if (chatgptSub) chatgptSub.textContent = 'Copy blocked — copy the text above first, then open ChatGPT';
+        if (geminiSub) geminiSub.textContent = 'Copy blocked — copy the text above first, then open Gemini';
         promptField.hidden = false;
         promptField.focus();
         promptField.select();
@@ -645,7 +670,15 @@
       openGeminiModal();
       if (state.geminiChats.find(chat => chat.id === state.activeChatId)?.messages?.length) createNewGeminiChat();
       clearImagePreview();
-      handleGeminiQuery(buildProviderPrompt(q, 'builtin'));
+      if (el.geminiQueryInput) {
+        el.geminiQueryInput.value = buildProviderPrompt(q, 'builtin');
+        resizeGeminiComposer();
+        el.geminiQueryInput.focus();
+        if (typeof el.geminiQueryInput.setSelectionRange === 'function') {
+          const end = el.geminiQueryInput.value.length;
+          el.geminiQueryInput.setSelectionRange(end, end);
+        }
+      }
     };
 
     // The chooser click is the user gesture that permits clipboard access.
@@ -3215,51 +3248,87 @@ Do not provide meta-advice, revision hints, or disclaimers—write the actual wo
     // Track expansion state
     if (!state.expandedTargetPyqs) state.expandedTargetPyqs = {};
     if (!state.expandedTargetPyqs[subId]) {
-      state.expandedTargetPyqs[subId] = { partA: false, partB: false, units: { A: { 1: false, 2: false, 3: false, 4: false, 5: false }, B: { 1: false, 2: false, 3: false, 4: false, 5: false } }, questions: {} };
+      state.expandedTargetPyqs[subId] = {
+        A: false,
+        B: false,
+        ALL: false,
+        units: {
+          A: { 1: false, 2: false, 3: false, 4: false, 5: false },
+          B: { 1: false, 2: false, 3: false, 4: false, 5: false },
+          ALL: { 1: false, 2: false, 3: false, 4: false, 5: false }
+        },
+        questions: {}
+      };
     }
     const est = state.expandedTargetPyqs[subId];
+    if (!est.units.ALL) est.units.ALL = { 1: false, 2: false, 3: false, 4: false, 5: false };
 
-    // Questions for this subject, split by part and unit
+    // Questions for this subject, split by printed section (A, B, or unsplit ALL) and unit
     const allQuestions = QUESTIONS_DATABASE.filter(q => q.subjectId === subId);
-    const byPartUnit = { A: { 1: [], 2: [], 3: [], 4: [], 5: [] }, B: { 1: [], 2: [], 3: [], 4: [], 5: [] } };
+    const byPartUnit = {
+      A: { 1: [], 2: [], 3: [], 4: [], 5: [] },
+      B: { 1: [], 2: [], 3: [], 4: [], 5: [] },
+      ALL: { 1: [], 2: [], 3: [], 4: [], 5: [] }
+    };
     allQuestions.forEach(q => {
-      const part = (q.part || 'A').toUpperCase();
+      const rawPart = String(q.part || 'A').trim().toUpperCase();
+      const part = (rawPart === 'ALL' || rawPart === 'UNSPLIT' || rawPart === 'NONE') ? 'ALL' : rawPart;
       const ch = Number(q.chapter || 1);
-      if (part === 'A' || part === 'B') {
-        if (ch >= 1 && ch <= 5 && byPartUnit[part][ch]) byPartUnit[part][ch].push(q);
+      if (byPartUnit[part] && ch >= 1 && ch <= 5 && byPartUnit[part][ch]) {
+        byPartUnit[part][ch].push(q);
       }
     });
 
-    function renderPart(partLabel, partKey) {
+    function sortUnitQuestions(list) {
+      return (list || []).slice().sort((a, b) => {
+        // Preserve the printed paper order instead of sorting labels such as
+        // "10" before "2" or interleaving papers by question number.
+        const pa = Number.isFinite(a.paperOrder) ? a.paperOrder : Number.MAX_SAFE_INTEGER;
+        const pb = Number.isFinite(b.paperOrder) ? b.paperOrder : Number.MAX_SAFE_INTEGER;
+        if (pa !== pb) return pa - pb;
+        const sa = Number.isFinite(a.sourceOrder) ? a.sourceOrder : Number.MAX_SAFE_INTEGER;
+        const sb = Number.isFinite(b.sourceOrder) ? b.sourceOrder : Number.MAX_SAFE_INTEGER;
+        if (sa !== sb) return sa - sb;
+        return String(a.questionNumber || '').localeCompare(String(b.questionNumber || ''), undefined, { numeric: true });
+      });
+    }
+
+    const sortedUnitMap = Object.create(null);
+
+    function renderUnitQuestionsHtml(unitQuestions, partLabel) {
+      if (unitQuestions.length > 0) {
+        return unitQuestions.map(q => renderTargetQuestionCard(q, sub)).join('');
+      }
+      const sectionDesc = partLabel === 'Unsplit Papers'
+        ? 'unsplit question papers'
+        : ('Part ' + partLabel);
+      return `
+        <div class="empty-state-box" style="padding: 14px; margin: 6px 0; text-align: left; border-style: dashed;">
+          <div class="empty-state-title" style="font-size: 13px; color: var(--text-main);">No previous-year questions available for this unit in ${escapeHtml(sectionDesc)} yet.</div>
+          <div class="empty-state-sub" style="font-size: 12.5px; color: var(--text-muted);">Open the original paper in Drive to verify questions, or contribute a paper.</div>
+        </div>
+      `;
+    }
+
+    function ensureUnitRendered(partKey, u, body, partLabel) {
+      if (!body || body.dataset.rendered === '1') return;
+      const unitQuestions = sortedUnitMap[partKey + '-' + u] || [];
+      body.innerHTML = renderUnitQuestionsHtml(unitQuestions, partLabel);
+      body.dataset.rendered = '1';
+      wireTargetPyqsQuestionActions(body);
+    }
+
+    function renderPart(partBadge, partHeading, partKey, partLabelForEmpty) {
       const isOpen = !!est[partKey];
       const partQuestions = byPartUnit[partKey];
+      const totalCount = Object.values(partQuestions).reduce((a, b) => a + b.length, 0);
       let unitsHtml = '';
       [1, 2, 3, 4, 5].forEach(u => {
-        const unitQuestions = (partQuestions[u] || []).slice().sort((a, b) => {
-          // Preserve the printed paper order instead of sorting labels such as
-          // "10" before "2" or interleaving papers by question number.
-          const pa = Number.isFinite(a.paperOrder) ? a.paperOrder : Number.MAX_SAFE_INTEGER;
-          const pb = Number.isFinite(b.paperOrder) ? b.paperOrder : Number.MAX_SAFE_INTEGER;
-          if (pa !== pb) return pa - pb;
-          const sa = Number.isFinite(a.sourceOrder) ? a.sourceOrder : Number.MAX_SAFE_INTEGER;
-          const sb = Number.isFinite(b.sourceOrder) ? b.sourceOrder : Number.MAX_SAFE_INTEGER;
-          if (sa !== sb) return sa - sb;
-          return String(a.questionNumber || '').localeCompare(String(b.questionNumber || ''), undefined, { numeric: true });
-        });
-        const uOpen = est.units[partKey][u];
-        let qHtml = '';
-        if (unitQuestions.length > 0) {
-          qHtml = unitQuestions.map(q => renderTargetQuestionCard(q, sub)).join('');
-        } else {
-          qHtml = `
-            <div class="empty-state-box" style="padding: 14px; margin: 6px 0; text-align: left; border-style: dashed;">
-              <div class="empty-state-title" style="font-size: 13px; color: var(--text-main);">No previous-year questions available for this unit in Part ${partLabel} yet.</div>
-              <div class="empty-state-sub" style="font-size: 12.5px; color: var(--text-muted);">Open the original paper in Drive to verify questions, or contribute a paper.</div>
-            </div>
-          `;
-        }
+        const unitQuestions = sortUnitQuestions(partQuestions[u]);
+        sortedUnitMap[partKey + '-' + u] = unitQuestions;
+        const uOpen = !!est.units[partKey][u];
         unitsHtml += `
-          <div class="notes-unit-accordion-card" id="targetPyqsUnit-${subId}-${partKey}-${u}">
+          <div class="notes-unit-accordion-card${uOpen ? ' open' : ''}" id="targetPyqsUnit-${subId}-${partKey}-${u}">
             <div class="chapter-accordion-header" role="button" tabindex="0" data-unit="${u}" data-part="${partKey}" aria-expanded="${uOpen}" aria-controls="targetPyqsBody-${subId}-${partKey}-${u}">
               <div class="ch-header-left">
                 <span class="ch-badge">Unit ${u}</span>
@@ -3267,26 +3336,26 @@ Do not provide meta-advice, revision hints, or disclaimers—write the actual wo
               </div>
               <div class="ch-header-right">
                 <span class="ch-count-badge">${unitQuestions.length} Question${unitQuestions.length === 1 ? '' : 's'}</span>
-                <i class="fa-solid fa-chevron-down ch-chevron"></i>
+                <i class="fa-solid fa-chevron-down ch-chevron" style="${uOpen ? 'transform: rotate(180deg);' : ''}"></i>
               </div>
             </div>
-            <div class="chapter-accordion-body" id="targetPyqsBody-${subId}-${partKey}-${u}" style="display: ${uOpen ? 'block' : 'none'};">
-              ${qHtml}
+            <div class="chapter-accordion-body" id="targetPyqsBody-${subId}-${partKey}-${u}" data-rendered="${uOpen ? '1' : '0'}" style="display: ${uOpen ? 'block' : 'none'};">
+              ${uOpen ? renderUnitQuestionsHtml(unitQuestions, partLabelForEmpty) : ''}
             </div>
           </div>
         `;
       });
 
       return `
-        <div class="notes-unit-accordion-card" id="targetPyqsPart-${subId}-${partKey}" style="margin-bottom: 18px; border: 1px solid var(--border-subtle); border-radius: var(--radius-md); overflow: hidden;">
-          <div class="chapter-accordion-header" role="button" tabindex="0" data-part="${partKey}" aria-expanded="${isOpen}" aria-controls="targetPyqsPartBody-${subId}-${partKey}" style="background: var(--muted); font-weight: 700;">
+        <div class="notes-unit-accordion-card pyq-part-card${isOpen ? ' open' : ''}" id="targetPyqsPart-${subId}-${partKey}">
+          <div class="chapter-accordion-header pyq-part-header" role="button" tabindex="0" data-part="${partKey}" aria-expanded="${isOpen}" aria-controls="targetPyqsPartBody-${subId}-${partKey}">
             <div class="ch-header-left">
-              <span class="ch-badge" style="background: var(--accent); color: #fff;">Part ${partLabel}</span>
-              <span class="notes-unit-title">Previous Year Questions — Part ${partLabel}</span>
+              <span class="ch-badge pyq-part-badge">${escapeHtml(partBadge)}</span>
+              <span class="notes-unit-title">${escapeHtml(partHeading)}</span>
             </div>
             <div class="ch-header-right">
-              <span class="ch-count-badge">${Object.values(partQuestions).reduce((a, b) => a + b.length, 0)} Question${Object.values(partQuestions).reduce((a, b) => a + b.length, 0) === 1 ? '' : 's'}</span>
-              <i class="fa-solid fa-chevron-down ch-chevron"></i>
+              <span class="ch-count-badge">${totalCount} Question${totalCount === 1 ? '' : 's'}</span>
+              <i class="fa-solid fa-chevron-down ch-chevron" style="${isOpen ? 'transform: rotate(180deg);' : ''}"></i>
             </div>
           </div>
           <div class="chapter-accordion-body" id="targetPyqsPartBody-${subId}-${partKey}" style="display: ${isOpen ? 'block' : 'none'};">
@@ -3296,15 +3365,29 @@ Do not provide meta-advice, revision hints, or disclaimers—write the actual wo
       `;
     }
 
+    const activeParts = [
+      { badge: 'Part A', heading: 'Previous Year Questions — Part A', key: 'A', emptyLabel: 'A' },
+      { badge: 'Part B', heading: 'Previous Year Questions — Part B', key: 'B', emptyLabel: 'B' }
+    ];
+    const unsplitCount = Object.values(byPartUnit.ALL).reduce((a, b) => a + b.length, 0);
+    if (unsplitCount > 0) {
+      activeParts.push({
+        badge: 'All Qs',
+        heading: 'Previous Year Questions — Single-Section Papers (No Part A/B)',
+        key: 'ALL',
+        emptyLabel: 'Unsplit Papers'
+      });
+    }
+
     el.chapterAccordionsContainer.innerHTML = `
       <div style="display: flex; gap: 10px; flex-direction: column;">
-        ${renderPart('A', 'A')}
-        ${renderPart('B', 'B')}
+        ${activeParts.map(p => renderPart(p.badge, p.heading, p.key, p.emptyLabel)).join('')}
       </div>
     `;
 
     // Wire up part toggles
-    ['A', 'B'].forEach(partKey => {
+    activeParts.forEach(partInfo => {
+      const partKey = partInfo.key;
       const card = document.getElementById('targetPyqsPart-' + subId + '-' + partKey);
       if (!card) return;
       const header = card.querySelector('.chapter-accordion-header');
@@ -3324,25 +3407,27 @@ Do not provide meta-advice, revision hints, or disclaimers—write the actual wo
           setPartOpen(!est[partKey]);
         }
       });
-    });
 
-    // Wire up unit toggles
-    ['A', 'B'].forEach(partKey => {
+      // Wire up unit toggles lazily inside each section
       [1, 2, 3, 4, 5].forEach(u => {
-        const card = document.getElementById('targetPyqsUnit-' + subId + '-' + partKey + '-' + u);
-        if (!card) return;
-        const header = card.querySelector('.chapter-accordion-header');
-        const body = card.querySelector('.chapter-accordion-body');
-        const chevron = card.querySelector('.ch-chevron');
-        function setUnitOpen(open) {
-          est.units[partKey][u] = open;
-          card.classList.toggle('open', open);
-          body.style.display = open ? 'block' : 'none';
-          header.setAttribute('aria-expanded', String(open));
-          if (chevron) chevron.style.transform = open ? 'rotate(180deg)' : '';
+        const unitCard = document.getElementById('targetPyqsUnit-' + subId + '-' + partKey + '-' + u);
+        if (!unitCard) return;
+        const unitHeader = unitCard.querySelector('.chapter-accordion-header');
+        const unitBody = unitCard.querySelector('.chapter-accordion-body');
+        const unitChevron = unitCard.querySelector('.ch-chevron');
+        if (est.units[partKey][u]) {
+          wireTargetPyqsQuestionActions(unitBody);
         }
-        header.addEventListener('click', () => setUnitOpen(!est.units[partKey][u]));
-        header.addEventListener('keydown', (e) => {
+        function setUnitOpen(open) {
+          if (open) ensureUnitRendered(partKey, u, unitBody, partInfo.emptyLabel);
+          est.units[partKey][u] = open;
+          unitCard.classList.toggle('open', open);
+          unitBody.style.display = open ? 'block' : 'none';
+          unitHeader.setAttribute('aria-expanded', String(open));
+          if (unitChevron) unitChevron.style.transform = open ? 'rotate(180deg)' : '';
+        }
+        unitHeader.addEventListener('click', () => setUnitOpen(!est.units[partKey][u]));
+        unitHeader.addEventListener('keydown', (e) => {
           if (e.key === 'Enter' || e.key === ' ') {
             e.preventDefault();
             setUnitOpen(!est.units[partKey][u]);
@@ -3350,7 +3435,6 @@ Do not provide meta-advice, revision hints, or disclaimers—write the actual wo
         });
       });
     });
-    wireTargetPyqsQuestionActions();
   }
 
   // Map of target question id -> question object, used to resolve the Ask with AI
@@ -3367,12 +3451,36 @@ Do not provide meta-advice, revision hints, or disclaimers—write the actual wo
     const qid = 'targetq-' + q.id;
     const pageLabel = Number.isFinite(q.pageNumber) ? ('Page ' + q.pageNumber) : '';
     const sourceTitle = 'Open original paper' + (q.paperName ? ' (' + q.paperName + ')' : '') + (pageLabel ? ', ' + pageLabel : '') + ' in Google Drive';
+    const rawPart = String(q.part || 'A').trim().toUpperCase();
+    const partText = (rawPart === 'ALL' || rawPart === 'UNSPLIT' || rawPart === 'NONE')
+      ? ('Single Section · ' + marksLabel(q.marks))
+      : ('Part ' + rawPart + ' · ' + marksLabel(q.marks));
     const figureChip = q.figure
       ? `<span class="q-meta-chip figure-chip" title="${escapeHtml(q.figureNote || 'Printed figure required for this question')}"><i class="fa-regular fa-image"></i> ${escapeHtml(q.figure)}</span>`
       : '';
     const orChip = q.orGroup
       ? `<span class="q-meta-chip or-chip">OR group ${escapeHtml(String(q.orGroup))}${q.orRole ? ' · ' + escapeHtml(String(q.orRole)) : ''}</span>`
       : '';
+    const choiceChip = q.choiceInstruction
+      ? `<span class="q-meta-chip choice-chip"><i class="fa-regular fa-circle-check"></i> ${escapeHtml(q.choiceInstruction)}</span>`
+      : '';
+    const provenanceBits = [];
+    if (q.branch && !/^computer science(?: and engineering)?$/i.test(String(q.branch).trim())) {
+      provenanceBits.push(q.branch);
+    }
+    if (q.regulation && q.regulation !== 'MR-25') {
+      provenanceBits.push(q.regulation);
+    }
+    const targetSem = sub && sub.semesterId ? Number(sub.semesterId) : null;
+    const semMap = { I: 1, II: 2, III: 3, IV: 4 };
+    const sourceSemNum = q.semester ? (semMap[String(q.semester).trim().toUpperCase()] || Number(q.semester)) : null;
+    if (targetSem && sourceSemNum && sourceSemNum !== targetSem) {
+      provenanceBits.push('Sem ' + q.semester);
+    }
+    const provenanceChip = provenanceBits.length
+      ? `<span class="q-meta-chip provenance-chip" title="Historical source context"><i class="fa-solid fa-tag"></i> ${escapeHtml(provenanceBits.join(' · '))}</span>`
+      : '';
+    const noteText = q.figureNote || q.locationHint || '';
     return `
       <div class="q-compact-item" id="${qid}" data-qid="${q.id}">
         <div class="q-compact-header" role="button" tabindex="0" aria-expanded="false" title="Click to view question options">
@@ -3384,14 +3492,16 @@ Do not provide meta-advice, revision hints, or disclaimers—write the actual wo
         </div>
         <div class="q-compact-drawer" style="display: none;">
           <div class="q-compact-meta-row">
-            <span class="q-meta-chip part-chip">Part ${q.part || 'A'} &middot; ${marksLabel(q.marks)}</span>
+            <span class="q-meta-chip part-chip">${escapeHtml(partText)}</span>
             <span class="q-meta-chip unit-chip">Unit ${q.chapter || 1}</span>
             ${pageLabel ? `<span class="q-meta-chip page-chip"><i class="fa-regular fa-file-lines"></i> ${pageLabel}</span>` : ''}
+            ${choiceChip}
+            ${provenanceChip}
             ${figureChip}
             ${orChip}
             ${q.paperName ? `<span class="q-meta-chip year-chip"><i class="fa-regular fa-calendar"></i> ${escapeHtml(q.paperName)}</span>` : ''}
           </div>
-          ${q.figureNote ? `<div class="q-figure-note"><i class="fa-regular fa-image" aria-hidden="true"></i> ${escapeHtml(q.figureNote)}</div>` : ''}
+          ${noteText ? `<div class="q-figure-note"><i class="fa-regular fa-image" aria-hidden="true"></i> ${escapeHtml(noteText)}</div>` : ''}
           <div class="q-compact-actions">
             <a href="${escapeHtml(driveUrl)}" target="_blank" rel="noopener noreferrer" class="btn-q-drive" title="${escapeHtml(sourceTitle)}">
               <i class="fa-solid fa-file-pdf"></i> <span>View in Drive</span>
@@ -3406,9 +3516,12 @@ Do not provide meta-advice, revision hints, or disclaimers—write the actual wo
     `;
   }
 
-  function wireTargetPyqsQuestionActions() {
-    if (!el.chapterAccordionsContainer) return;
-    el.chapterAccordionsContainer.querySelectorAll('.btn-q-ask').forEach(btn => {
+  function wireTargetPyqsQuestionActions(scopeContainer) {
+    const root = scopeContainer || el.chapterAccordionsContainer;
+    if (!root) return;
+    root.querySelectorAll('.btn-q-ask').forEach(btn => {
+      if (btn.dataset.wired === '1') return;
+      btn.dataset.wired = '1';
       btn.addEventListener('click', (e) => {
         e.stopPropagation();
         const row = btn.closest('.q-compact-item');
@@ -3417,7 +3530,9 @@ Do not provide meta-advice, revision hints, or disclaimers—write the actual wo
         if (q) openAskWithModal(q);
       });
     });
-    el.chapterAccordionsContainer.querySelectorAll('.q-compact-header').forEach(header => {
+    root.querySelectorAll('.q-compact-header').forEach(header => {
+      if (header.dataset.wired === '1') return;
+      header.dataset.wired = '1';
       const row = header.closest('.q-compact-item');
       if (!row) return;
       const drawer = row.querySelector('.q-compact-drawer');
@@ -4529,7 +4644,10 @@ Do not provide meta-advice, revision hints, or disclaimers—write the actual wo
     });
 
     // Clear input & image preview
-    if (el.geminiQueryInput) el.geminiQueryInput.value = '';
+    if (el.geminiQueryInput) {
+      el.geminiQueryInput.value = '';
+      resizeGeminiComposer();
+    }
     clearImagePreview();
     el.geminiChatOutput.scrollTop = el.geminiChatOutput.scrollHeight;
 
@@ -5404,6 +5522,17 @@ function formatGeminiResponse(rawText) {
         handleGeminiQuery(el.geminiQueryInput.value);
       });
     }
+    if (el.geminiQueryInput && el.geminiQueryInput.tagName === 'TEXTAREA') {
+      el.geminiQueryInput.addEventListener('input', resizeGeminiComposer);
+      el.geminiQueryInput.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' && !e.shiftKey) {
+          e.preventDefault();
+          if (el.geminiQueryForm) {
+            el.geminiQueryForm.requestSubmit ? el.geminiQueryForm.requestSubmit() : handleGeminiQuery(el.geminiQueryInput.value);
+          }
+        }
+      });
+    }
 
     // Gemini Prompt Cards are bound dynamically inside renderGeminiSuggestions()
 
@@ -5555,7 +5684,7 @@ function formatGeminiResponse(rawText) {
       targetKey: 'primarySemesterGrid',
       badge: 'Step 2 of 6',
       title: 'Choose Your Semester',
-      desc: 'Start with Semester 1 or Semester 3 to browse subjects, notes, and past papers. Semester 3 also includes Mid-1, Mid-2, and Semester End study tools.',
+      desc: 'Pick Semester 1, Semester 2, or Semester 3 to browse subjects, notes, and past papers. Semester 3 also includes Mid-1, Mid-2, and Semester End study tools.',
       isLast: false,
       scrollAction: () => {
         const target = el.primarySemesterGrid;
@@ -5566,8 +5695,8 @@ function formatGeminiResponse(rawText) {
     {
       targetKey: 'upcomingSemesterGrid',
       badge: 'Step 3 of 6',
-      title: 'Upcoming Semesters',
-      desc: 'Semester 2 and Semester 4 are clickable too — explore their subjects and open verified Drive folders anytime.',
+      title: 'Upcoming Semester',
+      desc: 'Semester 4 is clickable too — explore its subjects and open verified Drive folders anytime.',
       isLast: false,
       scrollAction: () => {
         const target = el.upcomingSemesterGrid;
@@ -5609,16 +5738,64 @@ function formatGeminiResponse(rawText) {
     startOnboardingTour();
   }
 
+  let tourPreviousFocus = null;
+
+  function setTourBackgroundInert(isInert) {
+    const targets = [
+      document.querySelector('.site-header'),
+      document.getElementById('studyResources'),
+      document.getElementById('floatingGeminiBtn')
+    ];
+    targets.forEach(node => {
+      if (!node) return;
+      if (isInert) node.setAttribute('inert', '');
+      else node.removeAttribute('inert');
+    });
+  }
+
+  function handleTourFocusTrap(e) {
+    if (!state.tourActive || e.key !== 'Tab' || !el.tourTooltip) return;
+    const focusables = Array.from(el.tourTooltip.querySelectorAll('button:not([disabled]), [href], [tabindex]:not([tabindex="-1"])'))
+      .filter(node => node.offsetParent !== null);
+    if (!focusables.length) {
+      e.preventDefault();
+      el.tourTooltip.focus();
+      return;
+    }
+    const first = focusables[0];
+    const last = focusables[focusables.length - 1];
+    if (!el.tourTooltip.contains(document.activeElement)) {
+      e.preventDefault();
+      (e.shiftKey ? last : first).focus();
+      return;
+    }
+    if (e.shiftKey && document.activeElement === first) {
+      e.preventDefault();
+      last.focus();
+    } else if (!e.shiftKey && document.activeElement === last) {
+      e.preventDefault();
+      first.focus();
+    }
+  }
+
   function startOnboardingTour() {
     if (!el.tourOverlay || !el.tourSpotlight || !el.tourTooltip) return;
+    tourPreviousFocus = document.activeElement;
     state.tourActive = true;
     state.currentTourStep = 0;
     document.body.classList.add('tour-active');
+    setTourBackgroundInert(true);
     el.tourOverlay.style.display = 'block';
     el.tourSpotlight.style.display = 'block';
     el.tourTooltip.style.display = 'block';
     window.addEventListener('scroll', handleTourReposition, { passive: true });
+    document.addEventListener('keydown', handleTourFocusTrap, true);
     renderTourStep(0);
+    if (el.tourNextBtn && typeof el.tourNextBtn.focus === 'function') {
+      el.tourNextBtn.focus();
+    } else {
+      el.tourTooltip.focus();
+    }
   }
   window.startOnboardingTour = startOnboardingTour;
 
@@ -5754,12 +5931,21 @@ function formatGeminiResponse(rawText) {
     state.tourTimers.forEach(clearTimeout);
     state.tourTimers = [];
     document.body.classList.remove('tour-active');
+    setTourBackgroundInert(false);
     if (el.tourOverlay) el.tourOverlay.style.display = 'none';
     if (el.tourSpotlight) el.tourSpotlight.style.display = 'none';
     if (el.tourTooltip) el.tourTooltip.style.display = 'none';
     window.removeEventListener('scroll', handleTourReposition);
+    document.removeEventListener('keydown', handleTourFocusTrap, true);
     safeStorageSet(localStorage, TOUR_STORAGE_KEY, 'true');
     safeStorageSet(sessionStorage, TOUR_STORAGE_KEY, 'true');
+    const restoreTarget = (tourPreviousFocus && document.body.contains(tourPreviousFocus) && tourPreviousFocus !== document.body)
+      ? tourPreviousFocus
+      : (el.brandHomeBtn || el.topDriveBtn);
+    tourPreviousFocus = null;
+    if (restoreTarget && typeof restoreTarget.focus === 'function') {
+      try { restoreTarget.focus(); } catch (_) {}
+    }
   }
 
   // -------------------------------------------------------------

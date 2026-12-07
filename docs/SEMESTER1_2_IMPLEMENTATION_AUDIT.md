@@ -1,7 +1,9 @@
 # MGIT PYQ Hub — Semester 1 & 2 Implementation Audit
 ## Coverage Ledger for PPS, Engineering Chemistry, EDC, AEP, English, EG-CAD
 
-**Date:** 2026-12-06
+> **Historical Note (Updated 2026-12-07):** The "OCR blocker / zero PYQs" section below reflects the initial 2026-12-06 setup snapshot before full source transcription and repair. The active first-year repository now indexes **584 verified question occurrences** (`PPS: 225`, `EC: 214`, `EDC: 25`, `ENG: 74`, `AEP: 0` [verified empty folder], `EGCAD: 46`) across the public Drive archives, enforced by `node scripts/test-first-year.js`.
+
+**Date:** 2026-12-06 (Annotated 2026-12-07)
 **Agent mode:** Kilo Code (Mode B — independent verification & targeted implementation)
 **Repository:** `CSE-III-sem` (MGIT PYQ Hub, MR-25 CSE)
 **Branch:** `main` (working tree had no prior uncommitted changes)

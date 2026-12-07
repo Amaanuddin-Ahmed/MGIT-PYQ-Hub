@@ -32,9 +32,25 @@ module.exports = [
       '2|A|0.5|1|1|Choose the correct synonym of \'benevolent\'. A) Kind B) Cruel C) Harsh D) Greedy',
       "3|A|0.5|1|1|Identify the correct sentence with reference to apostrophe: A) The cats toy is missing. B) The cat's toy is missing. C) The cats toys' is missing all. D) The cats toy's missing.",
       '4|A|0.5|1|1|Identify the correct sentence: A) She is a best dancer in the group. B) She is the best dancer in the group. C) She is an best dancer in the group. D) She is best dancer in the group.',
-      '5|A|0.5|2|1|Which of the following best explains the societal concern related to emerging technologies mentioned in the passage? A) Technologies are always inexpensive and accessible to everyone B) Emerging technologies may raise ethical dilemmas, cybersecurity issues, and social inequalities C) Emerging technologies replace all traditional careers immediately D) Emerging technologies have no impact on society',
+      {
+        qno: '5',
+        part: 'A',
+        marks: 0.5,
+        chapter: 2,
+        page: 1,
+        locationHint: 'Source paper omits the referenced Emerging Technologies passage (see Unit 2 textbook).',
+        question: 'Which of the following best explains the societal concern related to emerging technologies mentioned in the passage? A) Technologies are always inexpensive and accessible to everyone B) Emerging technologies may raise ethical dilemmas, cybersecurity issues, and social inequalities C) Emerging technologies replace all traditional careers immediately D) Emerging technologies have no impact on society'
+      },
       '6|A|0.5|2|1|Identify the correct verb form to complete the sentence: "Emerging technologies _____to significantly alter industries, but their full potential is yet to be realized." A) aims B) aim C) aiming D) aimed',
-      '7|A|0.5|2|1|Which of the following is NOT mentioned as an application of IoT? A) Smart homes with app-controlled lighting. B) Fitness trackers monitoring health. C) Smart cities managing traffic. D) Quantum computers solving cryptography.',
+      {
+        qno: '7',
+        part: 'A',
+        marks: 0.5,
+        chapter: 2,
+        page: 1,
+        locationHint: 'Source paper omits the referenced IoT passage (see Unit 2 textbook).',
+        question: 'Which of the following is NOT mentioned as an application of IoT? A) Smart homes with app-controlled lighting. B) Fitness trackers monitoring health. C) Smart cities managing traffic. D) Quantum computers solving cryptography.'
+      },
       '8|A|0.5|2|1|Choose the correct meaning of the word "lead" in the sentence: "Engineers use lead times effectively to plan the deployment of new technologies." A) A metal element B) To guide or be in charge C) A period of time before an event D) To record data',
       "9|A|0.5|3|1|What is the central idea of W. H. Davies' poem 'Leisure'? A) Life should be filled with hard work and duties B) People often overlook the simple beauties of life due to busyness C) Nature is dangerous and should be avoided D) Only animals know how to enjoy life",
       '10|A|0.5|3|1|According to the poem, Be Thankful, why should we be thankful for difficult times? A) They make life easier B) They give opportunities to grow and learn C) They are fun and entertaining D) They can be ignored',

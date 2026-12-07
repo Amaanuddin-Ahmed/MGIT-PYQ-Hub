@@ -18,11 +18,11 @@ const path = require('path');
 const vm = require('vm');
 
 const root = path.join(__dirname, '..');
-const { expand, formatRecords, TARGET_IDS, BEGIN_MARKER, END_MARKER } = require('./apply-first-year-questions.js');
+const { expand, formatRecords, splitQuestionRow, TARGET_IDS, BEGIN_MARKER, END_MARKER } = require('./apply-first-year-questions.js');
 const { SUBJECTS_DATA, NOTES_DATA, QUESTIONS_DATABASE } = require(path.join(root, 'pyq-data.js'));
 
-const EXPECTED = { PPS: 225, EC: 74, EDC: 25, ENG: 74, AEP: 0, EGCAD: 46 };
-const TOTAL_FIRST_YEAR = 444;
+const EXPECTED = { PPS: 225, EC: 214, EDC: 25, ENG: 74, AEP: 0, EGCAD: 46 };
+const TOTAL_FIRST_YEAR = 584;
 const SUBJECT_TO_CATALOG_KEY = {
   PPS: 's1-pps',
   EC: 's1-chemistry',
@@ -96,7 +96,7 @@ function run() {
     assert(!ids.has(q.id), 'duplicate question id ' + q.id);
     ids.add(q.id);
     assert(q.chapter >= 1 && q.chapter <= 5, q.id + ': invalid unit ' + q.chapter);
-    assert(q.part === 'A' || q.part === 'B', q.id + ': invalid part ' + q.part);
+    assert(q.part === 'A' || q.part === 'B' || q.part === 'ALL', q.id + ': invalid part ' + q.part);
     assert(Number.isFinite(q.marks) && q.marks > 0, q.id + ': invalid marks ' + q.marks);
     assert(q.question && String(q.question).trim(), q.id + ': empty question text');
   });
@@ -206,6 +206,44 @@ function run() {
   });
   assert(byId.get('PPS-2024-JA-SUP-1-j'), 'PPS 2024 Jul/Aug is missing printed question 1.j');
   assert(byId.get('PPS-2023-AS-SUP-1-a').examType === 'Supplementary', 'PPS Aug/Sep 2023 must be labelled Supplementary');
+
+  // 10. Source-audit regressions: Chemistry compilation p10, EDC Q5(b), EGCAD unsplit & grouped sitting, pipe safety.
+  const ecNov4b = byId.get('EC-2023-NOV-MID1B-4-b');
+  assert(ecNov4b, 'missing November 2023 Mid-I Chemistry Q4(b)');
+  assert(ecNov4b.driveFileId === '1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy', 'EC Nov 2023 Q4(b) must link to compilation PDF');
+  assert(ecNov4b.pageNumber === 10, 'EC Nov 2023 Q4(b) must cite page 10');
+  assert(
+    ['14.6 mg/L', '44.4 mg/L', '36 mg/L', '19.0 mg/L', '30 mg/L', 'ppm', '°Clarke'].every((s) => ecNov4b.question.includes(s)),
+    'EC Nov 2023 Q4(b) must contain all five salts and units'
+  );
+  assert(byId.get('EC-2024-MID1-4-b').pageNumber === 11, 'EC Nov 2024 Q4(b) must remain on page 11');
+
+  const edc5b = byId.get('EDC-2026-JAN-REG-5-b');
+  assert(edc5b, 'missing EDC Q5(b)');
+  assert(
+    ['hib = 22Ω', 'hfb = -0.98', 'hob = 0.49μA/V', 'hrb = 2.9 x10^-4'].every((s) => edc5b.question.includes(s)),
+    'EDC Q5(b) parameters do not match printed scan'
+  );
+  assert(/lower printed page/i.test(edc5b.locationHint || ''), 'EDC Q5(b) must carry lower-page hint');
+
+  const egAug1a = byId.get('EGCAD-2023-AUGSEP-REG-1-a');
+  assert(egAug1a && egAug1a.part === 'ALL', 'EG-CAD Aug/Sep 2023 must be unsplit (part ALL)');
+  assert(!egAug1a.orGroup, 'EG-CAD Aug/Sep 2023 must not fabricate OR groups');
+  assert(/five questions/i.test(egAug1a.choiceInstruction || ''), 'EG-CAD Aug/Sep 2023 must retain choice instruction');
+
+  const egJf5a = byId.get('EGCAD-2024-JF-SUP-1-5-a');
+  const egJf5b = byId.get('EGCAD-2024-JF-SUP-2-5-b');
+  assert(egJf5a && egJf5b && egJf5a.paperName === egJf5b.paperName, 'Jan/Feb 2024 EG-CAD must group under one sitting');
+  assert(egJf5a.driveFileId !== egJf5b.driveFileId, 'Jan/Feb 2024 Q5(a) and Q5(b) must retain their separate page PDFs');
+
+  // Pipe-delimited parser fixture (escaped literal pipes & multiline text)
+  const pipeParsed = splitQuestionRow('9|A|2|1|1|Evaluate (a \\| b) and (a \\|\\| b)\nwith truth table', 'FIXTURE', 0);
+  assert(pipeParsed.question === 'Evaluate (a | b) and (a || b)\nwith truth table', 'splitQuestionRow mishandled escaped pipe/newline');
+
+  // Home semester grouping: Sem 1-3 primary, Sem 4 upcoming
+  const semById = Object.fromEntries(catalog.map((s) => [s.id, s]));
+  assert(semById[2].homeGroup === 'primary', 'Semester 2 must be in primary homeGroup');
+  assert(semById[4].homeGroup === 'upcoming', 'Semester 4 must remain in upcoming homeGroup');
 
   console.log(
     '✓ first-year data: ' + flat.length + ' records across ' + Object.keys(first.paperMeta).length +

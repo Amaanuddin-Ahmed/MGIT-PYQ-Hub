@@ -3,19 +3,27 @@
 /*
  * Engineering Chemistry (CH101BS) - Semester I.
  *
- * Sources are the five files in the public Chemistry PYQ folder. The Aug-2023
- * descriptive paper (Drive id 171HVzOUHejmi1V7cSb8khdhwD_iQsJOu) is printed
- * for Semester-II, non-CSE branches, so it is deliberately not transcribed here.
+ * Sources cover all five files in the public Chemistry PYQ folder:
+ *   1. `1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy` (EC model question paper-MID-1.pdf, 11 pages):
+ *      - Pages 1-3: 14/06/2023 Mid-I (Sem II, CE/ME/MCT/MME/EEE/ECE, MR-22) Part B (p1) & Part A (p2-3)
+ *      - Pages 4-6: 02/01/2023 Mid-I (Sem I, CSE/CSM/CSD/CSBS/IT, MR-22) Part A (p4-5) & Part B (p6)
+ *      - Pages 7-8: 16/04/2024 Mid-I (Sem II, CE/ME/ECE/EEE/MCT/MME, MR-22) Part A (p7) & Part B (p8)
+ *      - Pages 9-10: 15/11/2023 Mid-I (Sem I, CSE-1-3/CSB/IT/CSM/CSD, MR-22) Part A (p9) & Part B (p10)
+ *      - Page 11: 12/11/2024 Mid-I (Sem I, CSE-1-5/CSB/IT/CSM/CSD, MR-22) Part B (p11)
+ *   2. `1fU20Pj8cCTr7LqMkGzThRSjsS8ISbAxJ` (17/01/2024 Mid-II, Sem I CSE, 1 page)
+ *   3. `1g23qMHbHm-UHyjWYbOwGhzntmoQk8CHb` (Jan/Feb 2025 End Exam, Sem I CSE, 2 pages)
+ *   4. `1D5eZhtMT1IqcAvfW8aIq_xuGYwA6g1le` (02/03/2023 Mid-II Objective, Sem I CSE, 2 pages)
+ *   5. `171HVzOUHejmi1V7cSb8khdhwD_iQsJOu` (16/08/2023 Mid-II Part B, Sem II Non-CSE, 1 page)
  *
- * Unit placement follows the MR-25 Chemistry unit titles in SUBJECTS_DATA:
+ * Every eligible question maps to the MR-25 CH101BS theory units:
  *   1 Water and its Treatment
  *   2 Electrochemistry, Batteries and Corrosion
  *   3 Polymers
  *   4 Energy Sources
  *   5 Engineering Materials
  *
- * Marks and wording below were read from the page renders. Part A objective
- * questions in the 02/03/2023 paper carry 0.5 marks each (20 questions, max 10).
+ * Non-CSE and Semester-II MR-22 MGIT papers retain their printed branch,
+ * semester and regulation provenance metadata for syllabus-mapped practice.
  */
 
 module.exports = [
@@ -30,6 +38,7 @@ module.exports = [
     semester: 'I',
     regulation: 'MR-22',
     branch: 'CSE-1-5, CSB, IT, CSM and CSD',
+    choiceInstruction: 'Answer any FOUR full questions (4 × 5M = 20 Marks)',
     driveFileId: '1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy',
     questions: [
       '1.a|B|3|1|11|Explain the disinfection process of potable water by chlorination with special emphasis on break point chlorination.',
@@ -47,6 +56,434 @@ module.exports = [
     ]
   },
   {
+    id: 'EC-2023-NOV-MID1A',
+    paperName: 'B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN',
+    label: 'Mid-I Nov 2023 Part A Objective (CSE-1-3, CSB, IT, CSM, CSD)',
+    session: 'Mid-Term I Nov 2023',
+    year: 2023,
+    month: 11,
+    examType: 'Mid-Term I',
+    semester: 'I',
+    regulation: 'MR-22',
+    branch: 'CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD',
+    choiceInstruction: 'Answer All Questions (20 × 0.5M = 10 Marks)',
+    driveFileId: '1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy',
+    questions: [
+      '1|A|0.5|1|9|The hardness of water is expressed in terms of equivalents of\n(a) CaCl2  (b) MgSO4  (c) Ca(HCO3)2  (d) CaCO3',
+      '2|A|0.5|1|9|The process of reverse osmosis is also known as ___________\n(a) Hyper-filtration  (b) Double-filtration  (c) Double-osmosis  (d) Hyper-osmosis',
+      '3|A|0.5|1|9|Which of the phosphate used for phosphate conditioning\n(a) Ca3(PO4)2  (b) Mg3(PO4)2  (c) Na3PO4  (d) Al2(PO4)3',
+      '4|A|0.5|1|9|Caustic emnbrittlement is caused due to the presence of\n(a) CO2  (b) Na2CO3  (c) CaCO3  (d) All',
+      '5|A|0.5|2|9|Corrosion of Steel screws in a brass marine hardware is an example of\n(a) Soil corrosion  (b) stress corrosion  (c) Galvanic corrosion  (d) pitting corrosion',
+      '6|A|0.5|2|9|In Li-ion battery, Lithium-intercalated graphite is used as\n(a) Cathode  (b) Anode  (c) Electrolyte  (d) Exchanger',
+      '7|A|0.5|2|9|During corrosion of iron in aqueous solution\n(a) Corrosion occurs at cathode  (b) Corrosion occurs at anode  (c) Corrosion product deposited at anode  (d) b & c',
+      '8|A|0.5|2|9|Electrolyte in Methanol-oxygen fuel cell is\n(a) KOH  (b) ethylene  (c) LiBF4  (d) Propylene carbonate',
+      '9|A|0.5|3|9|Functionality of acetylene and ethylene are\n(a) 2 & 4  (b) 4 & 2  (c) 2 & 2  (d) 1 & 2',
+      '10|A|0.5|3|9|Bakelite is an example of\n(a) Plastic  (b) Elastomer  (c) Fibre  (d) a & c',
+      '11|A|0.5|1|9|___________ ion get released from the cation exchange column',
+      '12|A|0.5|1|9|A sample of water contains 11.1 mg/l of CaCl2. its hardness of CaCO3 Equivalent is ___________',
+      '13|A|0.5|1|9|Chlorine, when treated with water produce ___________, which acts as disinfectant',
+      '14|A|0.5|1|9|Boiler corrosion is caused due to the presence of dissolved CO2 & O2 ... (True / False)',
+      '15|A|0.5|2|9|___________ are the cells do not store energy',
+      '16|A|0.5|2|9|Fuel and oxidizer are continuously replaced in a fuel cell ...........(True / False)',
+      '17|A|0.5|2|9|The corrosion that results in the formation of pin holes, pits and cavities in the metal is ___________',
+      '18|A|0.5|2|9|In galvanic corrosion, the metal possessing ___________ oxidation potential value will undergo corrosion',
+      '19|A|0.5|3|9|A plastic resin which becomes soft on heating and rigid on cooling is called ___________',
+      '20|A|0.5|3|9|The polymers with alternative arrangement of functional groups are called ___________'
+    ]
+  },
+  {
+    id: 'EC-2023-NOV-MID1B',
+    paperName: 'B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 15/11/2023',
+    label: 'Mid-I Nov 2023 Part B (CSE-1-3, CSB, IT, CSM, CSD)',
+    session: 'Mid-Term I Nov 2023',
+    year: 2023,
+    month: 11,
+    examType: 'Mid-Term I',
+    semester: 'I',
+    regulation: 'MR-22',
+    branch: 'CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD',
+    choiceInstruction: 'Answer any FOUR full questions (4 × 5M = 20 Marks)',
+    driveFileId: '1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy',
+    questions: [
+      '1.a|B|3|1|10|Discuss the disinfection of water by chlorination and explain the breakpoint chlorination.',
+      '1.b|B|2|2|10|What are fuel cells? How is a fuel cell different from a battery?',
+      '2.a|B|3|1|10|Write a short note on (i) Caustic embrittlement and (ii) Boiler corrosion.',
+      '2.b|B|2|2|10|Describe the construction and working of Zinc-air battery and write its applications.',
+      '3.a|B|3|2|10|What is cathodic protection method? Explain the sacrificial anodic protection method with a suitable example.',
+      '3.b|B|2|1|10|Discuss calgon conditioning and colloidal conditioning.',
+      '4.a|B|3|2|10|Interpret the mechanism of electrochemical corrosion with absorption of oxygen. Draw a neat diagram.',
+      '4.b|B|2|1|10|A sample of water on analysis has been found to contain the following salts. Mg(HCO3)2 = 14.6 mg/L; Mg(NO3)2 = 44.4 mg/L; MgSO4 = 36 mg/L; MgCl2 = 19.0 mg/L and Ca(HCO3)2 = 30 mg/L. Calculate the temporary and permanent hardness in ppm and °Clarke.',
+      '5.a|B|3|3|10|Classify the polymers based on tacticity with suitable examples.',
+      '5.b|B|2|1|10|What are ion-exchange resins? How are the exhausted ion-exchange resins regenerated?',
+      '6.a|B|3|3|10|Differentiate between thermoplastic and thermosetting polymers.',
+      '6.b|B|2|2|10|Justify that the corrosion occurs faster if cathodic area is large and anodic area is small.'
+    ]
+  },
+  {
+    id: 'EC-2023-JAN-MID1A',
+    paperName: 'B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN',
+    label: 'Mid-I Jan 2023 Part A Objective (CSE, CSM, CSD, CSBS, IT)',
+    session: 'Mid-Term I Jan 2023',
+    year: 2023,
+    month: 1,
+    examType: 'Mid-Term I',
+    semester: 'I',
+    regulation: 'MR-22',
+    branch: 'CSE, CSM, CSD, CSBS & IT',
+    choiceInstruction: 'Answer All Questions (20 × 0.5M = 10 Marks)',
+    driveFileId: '1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy',
+    questions: [
+      '1|A|0.5|1|4|Exhausted anion exchange resin can be regenerated by -----------\n(a) dil. HCl  (b) dil. NaCl  (c) dil. NaOH  (d) NH4OH',
+      '2|A|0.5|1|4|1 degree Clarke = 1 part of CaCO3 per _____________ parts of water.\n(a) 10,000  (b) 30,000  (c) 50,000  (d) 70,000',
+      '3|A|0.5|1|4|Chemical name of Calgon is\n(a) sodium metaphosphate  (b) sodium hexametaphosphate  (c) sodium silicate  (d) calcium phosphate',
+      '4|A|0.5|1|4|Which step is NOT involved in the domestic/potable water treatment?\n(a) Screening  (b) Sedimentation  (c) Disinfection  (d) Demineralization',
+      '5|A|0.5|2|4|Which one of the following method is related to metallic coating\n(a) Using inhibitors  (b) proper designing  (c) Electroplating  (d) Paints',
+      '6|A|0.5|2|4|A fuel cell is used to convert chemical energy into\n(a) Mechanical energy  (b) Solar energy  (c) Electrical energy  (d) Potential energy',
+      '7|A|0.5|2|4|Which of the following material is used as cathode in Lithium-ion battery?\n(a) Lithium  (b) LiCoO2  (c) Graphite  (d) TiS2',
+      '8|A|0.5|2|4|During galvanic corrosion the more reactive metal acts as\n(a) anode  (b) cathode  (c) anode as well as cathode  (d) corroding metal',
+      '9|A|0.5|3|4|Which of the following is related to orientation of substituent groups on the asymmetric carbons of the polymer chain?\n(a) Syndiotactic  (b) Homochain  (c) Cross-linked  (d) Copolymer',
+      '10|A|0.5|3|4|Which one of the following polymers is formed by addition polymerization?\n(a) Bakelite  (b) Dacron  (c) Polyethylene  (d) Nylon',
+      '11|A|0.5|1|4|The powerful disinfectant in the disinfection process by chlorination is........',
+      '12|A|0.5|1|4|The sample of water contains 22.2 mg of CaCl2. Its hardness in CaCO3 equivalence is ________.',
+      {
+        qno: '13',
+        part: 'A',
+        marks: 0.5,
+        chapter: 1,
+        page: 4,
+        question: [
+          'Match the following:',
+          'List-I:',
+          '  (i) Calgon   (ii) Reverse osmosis   (iii) Sedimentation   (iv) CO2',
+          'List-II:',
+          '  (A) Potable water treatment   (B) Boiler corrosion   (C) Complexation   (D) Hyper filtration',
+          'The correct answer is (i) (ii) (iii) (iv):',
+          '  (a) (B) (C) (D) (A)',
+          '  (b) (A) (C) (B) (D)',
+          '  (c) (D) (C) (A) (B)',
+          '  (d) (C) (D) (A) (B)'
+        ].join('\n')
+      },
+      {
+        qno: '14',
+        part: 'A',
+        marks: 0.5,
+        chapter: 1,
+        page: 5,
+        question: [
+          'Match the following:',
+          'List-I:',
+          '  (i) Non-carbonate hardness   (ii) Ion exchangers   (iii) Blowdown operation   (iv) Coagulant',
+          'List-II:',
+          '  (A) Potable water treatment   (B) Scale formation   (C) Demineralization   (D) chlorides and sulfates',
+          'The correct answer is (i) (ii) (iii) (iv):',
+          '  (a) (B) (C) (D) (A)',
+          '  (b) (A) (C) (B) (D)',
+          '  (c) (D) (C) (B) (A)',
+          '  (d) (C) (D) (A) (B)'
+        ].join('\n')
+      },
+      '15|A|0.5|2|5|Solar battery exploits solar energy by conversion to electrical energy directly using ________.',
+      '16|A|0.5|2|5|Chemical Composition of Rust is ________________.',
+      {
+        qno: '17',
+        part: 'A',
+        marks: 0.5,
+        chapter: 2,
+        page: 5,
+        question: [
+          'Match the following:',
+          'List-I:',
+          '  (i) Li-ion battery   (ii) CH3OH-O2 fuel cell   (iii) Solid oxide fuel cell   (iv) Zinc-Air battery',
+          'List-II:',
+          '  (A) Ceramic   (B) KOH   (C) Ethylene carbonate   (D) Sulfuric acid',
+          'The correct answer is (i) (ii) (iii) (iv):',
+          '  (a) (B) (C) (D) (A)',
+          '  (b) (C) (D) (A) (B)',
+          '  (c) (D) (B) (A) (C)',
+          '  (d) (C) (A) (B) (D)'
+        ].join('\n')
+      },
+      {
+        qno: '18',
+        part: 'A',
+        marks: 0.5,
+        chapter: 2,
+        page: 5,
+        question: [
+          'Match the following:',
+          'List-I:',
+          '  (i) Sacrificial anodic method   (ii) Galvanic Corrosion   (iii) Concentration cell corrosion   (iv) Electroplating',
+          'List-II:',
+          '  (A) A metal partly immersed in a neutral solution   (B) Metallic coating   (C) Protection of underground cables/ pipelines   (D) A steel screw in brass marine hardware',
+          'The correct answer is (i) (ii) (iii) (iv):',
+          '  (a) (B) (C) (D) (A)',
+          '  (b) (A) (C) (B) (D)',
+          '  (c) (C) (D) (A) (B)',
+          '  (d) (C) (A) (B) (D)'
+        ].join('\n')
+      },
+      '19|A|0.5|3|5|The functionality of ethylene is ________.',
+      {
+        qno: '20',
+        part: 'A',
+        marks: 0.5,
+        chapter: 3,
+        page: 5,
+        question: [
+          'Match the following:',
+          'List-I:',
+          '  (i) Condensation polymerization   (ii) Natural Polymer   (iii) Homopolymer   (iv) Degree of polymerization',
+          'List-II:',
+          '  (A) Protein   (B) Number of monomeric units   (C) Formation of byproduct   (D) PVC',
+          'The correct answer is (i) (ii) (iii) (iv):',
+          '  (a) (B) (C) (D) (A)',
+          '  (b) (A) (C) (B) (D)',
+          '  (c) (D) (B) (A) (C)',
+          '  (d) (C) (A) (D) (B)'
+        ].join('\n')
+      }
+    ]
+  },
+  {
+    id: 'EC-2023-JAN-MID1B',
+    paperName: 'B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 02/01/2023 AN',
+    label: 'Mid-I Jan 2023 Part B (CSE, CSM, CSD, CSBS, IT)',
+    session: 'Mid-Term I Jan 2023',
+    year: 2023,
+    month: 1,
+    examType: 'Mid-Term I',
+    semester: 'I',
+    regulation: 'MR-22',
+    branch: 'CSE, CSM, CSD, CSBS & IT',
+    choiceInstruction: 'Answer any FOUR full questions (4 × 5M = 20 Marks)',
+    driveFileId: '1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy',
+    questions: [
+      '1.a|B|3|1|6|Explain how brackish water can be desalinated by reverse osmosis method? Enlist the advantages and limitations.',
+      '1.b|B|2|2|6|What is cathodic protection? explain sacrificial anodic protection method and mention its applications',
+      '2.a|B|3|1|6|What is break-point chlorination? Explain it with breakpoint chlorination curve.',
+      '2.b|B|2|2|6|What is fuel cell. Illustrate construction and working principle of Methanol-O2 fuel cell.',
+      '3.a|B|2|1|6|How do Calgon and Phosphate conditioning prevent scale formation in boilers?',
+      '3.b|B|3|2|6|Define electrochemical corrosion. Explain the electrochemical corrosion by taking rusting of iron as an example.',
+      '4.a|B|3|2|6|What are solar cells? Explain the principle involved in the generation of electric current by it.',
+      '4.b|B|2|1|6|Calculate the temporary and permanent hardness of water sample containing the following salts 16.2 mg/L of Ca(HCO3)2, 11.1 mg/L of CaCl2, 60mg/L of MgSO4 and 19 mg/L of MgCl2.',
+      '5.a|B|3|3|6|Define the following terms i) Homopolymer ii) Copolymer iii) Functionality',
+      '5.b|B|2|1|6|Explain the regeneration of exhausted ion exchangers?',
+      '6.a|B|3|3|6|Differentiate between thermoplastic and thermosetting resins. Give two examples for each.',
+      '6.b|B|2|2|6|i) How does a fuel cell differ from a battery?\nii) The corrosion occurs faster if a steel pipe is connected to copper plumbing. Give the reason.'
+    ]
+  },
+  {
+    id: 'EC-2024-APR-MID1A',
+    paperName: 'B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN',
+    label: 'Mid-I Apr 2024 Part A Objective (CE, ME, ECE, EEE, MCT, MME)',
+    session: 'Mid-Term I Apr 2024',
+    year: 2024,
+    month: 4,
+    examType: 'Mid-Term I',
+    semester: 'II',
+    regulation: 'MR-22',
+    branch: 'CE, ME, ECE, EEE, MCT & MME',
+    choiceInstruction: 'Answer All Questions (20 × 0.5M = 10 Marks)',
+    driveFileId: '1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy',
+    questions: [
+      '1|A|0.5|1|7|Temporary hardness of water is due to the presence of\n(a) CaCl2  (b) MgSO4  (c) Ca(HCO3)2  (d) CaSO4',
+      '2|A|0.5|1|7|Calgon conditioning prevents scale formation because ---\n(a) Ca salts will form soluble complex  (b) Ca salts are removed from water  (c) Ca salts will form precipitate  (d) None of the above',
+      '3|A|0.5|1|7|Which method removes ionic, non-ionic, colloidal and high molecular weight organic matter\n(a) Ion exchange  (b) Reverse osmosis  (c) Zeolite  (d) Municipal water treatment',
+      '4|A|0.5|1|7|Boiler corrosion is caused due to\n(a) CO2  (b) MgCl2  (c) NaOH  (d) All',
+      '5|A|0.5|2|7|Rusting of iron in the moistured air is an example of\n(a) Dry corrosion  (b) stress corrosion  (c) Galvanic corrosion  (d) Electrochemical corrosion',
+      '6|A|0.5|2|7|In Li-ion battery, polyethylene is used as\n(a) Cathode  (b) Anode  (c) Electrolyte  (d) Separator',
+      '7|A|0.5|2|7|Which of the following is a feature of corrosion\n(a) Spontaneous  (b) Metal undergoes oxidation  (c) Chemical or electrochemical  (d) All the above',
+      '8|A|0.5|2|7|The product of Zinc-air battery is\n(a) Zn(OH)2  (b) ZnO  (c) Zn-MnO2  (d) None of the above',
+      '9|A|0.5|3|7|Functionality of ethylene and Phenol are\n(a) 2 & 1  (b) 2 & 3  (c) 2 & 2  (d) 1 & 2',
+      '10|A|0.5|3|7|Polyethylene is an example of\n(a) Plastic  (b) Elastomer  (c) Fibre  (d) Natural Rubber',
+      '11|A|0.5|1|7|Removal of salt from water is known as ______________',
+      '12|A|0.5|1|7|Sodium hexametaphosphate is called as ______________',
+      '13|A|0.5|1|7|Chlorine in water produces ______________, which acts as disinfectant',
+      '14|A|0.5|1|7|Caustic embrittlement is caused due to the presence of dissolved NaOH ... (True / False)',
+      '15|A|0.5|2|7|The Voltage of Li-Ion battery is about ______________',
+      '16|A|0.5|2|7|The battery which is to be activated before its use is called ______________',
+      '17|A|0.5|2|7|The fuel cell that operates around 1000°C is ______________',
+      '18|A|0.5|2|7|In Li-ion battery, LiCoO2 is used as Anode. (True / False)',
+      '19|A|0.5|3|7|Cotton and jute are the examples of ______________ polymers',
+      '20|A|0.5|3|7|The arrangement of functional groups on the same side of asymmetric carbons is called ______________ polymer'
+    ]
+  },
+  {
+    id: 'EC-2024-APR-MID1B',
+    paperName: 'B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 16/04/2024 AN',
+    label: 'Mid-I Apr 2024 Part B (ECE, EEE, CE, ME, MCT, MME)',
+    session: 'Mid-Term I Apr 2024',
+    year: 2024,
+    month: 4,
+    examType: 'Mid-Term I',
+    semester: 'II',
+    regulation: 'MR-22',
+    branch: 'ECE, EEE, CE, ME, MCT & MME',
+    choiceInstruction: 'Answer any FOUR full questions (4 × 5M = 20 Marks)',
+    driveFileId: '1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy',
+    questions: [
+      '1.a|B|3|1|8|Describe the demineralization process of softening of hard water.',
+      '1.b|B|2|2|8|Explain the mechanism of electrochemical corrosion by evolution of hydrogen.',
+      '2.a|B|2|1|8|How are Phosphate and Calgon conditionings used to remove scale forming substances from water?',
+      '2.b|B|3|2|8|What is fuel cell. Illustrate construction and working principle of Methanol-O2 fuel cell.',
+      '3.a|B|3|1|8|How scales are formed? What are their disadvantages?',
+      '3.b|B|2|2|8|Define corrosion. Explain the oxidation corrosion.',
+      '4.a|B|3|2|8|Explain working principle of Li-ion battery. What are the chemical reactions involved in it.',
+      '4.b|B|2|1|8|Calculate the temporary and permanent hardness of water sample containing the following salts. 16.2 mg/L of Ca(HCO3)2, 22 mg/L of CaCl2, 12.0 mg/L of MgSO4 and 13.6 mg/L of CaSO4.',
+      '5.a|B|3|3|8|Define the following terms i) Functionality ii) Copolymer iii) Homopolymer with an examples.',
+      '5.b|B|2|1|8|Explain the disinfection of water by chlorination method.',
+      '6.a|B|3|3|8|Differentiate between addition and condensation polymers. Give two examples for each.',
+      '6.b|B|2|2|8|i) How does a fuel cell differ from a battery?\nii) How solar cells are advantageous compared to traditional fuels?'
+    ]
+  },
+  {
+    id: 'EC-2023-JUN-MID1B',
+    paperName: 'B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 14/06/2023',
+    label: 'Mid-I Jun 2023 Part B (CE, ME, MCT, MME, EEE, ECE)',
+    session: 'Mid-Term I Jun 2023',
+    year: 2023,
+    month: 6,
+    examType: 'Mid-Term I',
+    semester: 'II',
+    regulation: 'MR-22',
+    branch: 'CE, ME, MCT, MME, EEE & ECE',
+    choiceInstruction: 'Answer any FOUR full questions (4 × 5M = 20 Marks)',
+    driveFileId: '1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy',
+    questions: [
+      '1.a|B|3|1|1|Describe the Ion Exchange process of softening of water with a neat Diagram.',
+      '1.b|B|2|2|1|Explain the construction and working of Lithium-ion battery. How this battery is more advanced than all the batteries?',
+      '2.a|B|3|1|1|What are scale and sludge? Discuss the consequences of their formation in boilers and mention their preventions.',
+      '2.b|B|2|2|1|What are Solar cells? Describe the construction and function of solar cell. Give the importance at present scenario.',
+      '3.a|B|2|1|1|Discuss the principle and working of reverse osmosis. Enlist the advantages and limitations',
+      '3.b|B|3|2|1|Describe the mechanism involved in Electrochemical Corrosion by evolution of Hydrogen.',
+      '4.a|B|3|2|1|Write the principle of cathodic protection and discuss sacrificial anodic method along with its advantages',
+      '4.b|B|2|1|1|Calculate the temporary and permanent hardness of water when the following dissolved salts are present per litre: Ca(HCO3)2 = 162mg, Mg(HCO3)2 = 73 mg, CaCl2 = 222 mg, MgCl2 = 9.5 mg, CaSO4 = 13.6mg and NaCl = 100 mg.',
+      '5.a|B|3|3|1|Write the classification of polymers with suitable examples',
+      '5.b|B|2|1|1|Explain the various steps involved in the treatment of potable water.',
+      '6.a|B|3|3|1|Differentiate between Thermoplastics and Thermoset Resins.',
+      '6.b|B|2|2|1|What are fuel cells? Give the construction and working of Methanol-O2 fuel cell'
+    ]
+  },
+  {
+    id: 'EC-2023-JUN-MID1A',
+    paperName: 'B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023',
+    label: 'Mid-I Jun 2023 Part A Objective (CE, ME, MCT, MME, EEE, ECE)',
+    session: 'Mid-Term I Jun 2023',
+    year: 2023,
+    month: 6,
+    examType: 'Mid-Term I',
+    semester: 'II',
+    regulation: 'MR-22',
+    branch: 'CE, ME, MCT, MME, EEE & ECE',
+    choiceInstruction: 'Answer All Questions (20 × 0.5M = 10 Marks)',
+    driveFileId: '1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy',
+    questions: [
+      '1|A|0.5|1|2|Exhausted Cationic exchange resin can be regenerated by --------------\n(a) dil. HCl  (b) dil. NaCl  (c) dil. NaOH  (d) NH4OH',
+      '2|A|0.5|1|2|Chemical name of Calgon is\n(a) sodium meta phosphate  (b) sodium hexa meta phosphate  (c) sodium silicate  (d) calcium phosphate',
+      '3|A|0.5|1|2|Which of the following is not a boiler trouble\n(a) Priming  (b) Foaming  (c) Galvanization  (d) Caustic embrittlement',
+      '4|A|0.5|1|2|Which of the following method is not a treatment of boiler feed water\n(a) Calgon method  (b) Phosphate method  (c) Ion exchange method  (d) Demineralization',
+      '5|A|0.5|2|2|The electrolyte used in Lithium-ion battery is\n(a) KOH  (b) SOCl2  (c) LiBF4  (d) Polyethylene',
+      '6|A|0.5|2|2|Which of the following material is used as cathode in Zn-Air battery?\n(a) Zn  (b) Graphite  (c) Pt  (d) ZrO',
+      '7|A|0.5|2|2|According to the Electrochemical corrosion, corrosion takes place.\n(a) At Anode  (b) At Cathode  (c) Near to cathode  (d) Exactly between anode and cathode',
+      '8|A|0.5|2|2|Which of the following is not an example of Wet corrosion?\n(a) Galvanic corrosion  (b) Oxidation corrosion  (c) Pitting corrosion  (d) Stress corrosion',
+      '9|A|0.5|3|2|Which of the following is not a Natural polymer\n(a) Starch  (b) Nylon  (c) Silk  (d) Cis polyisoprene',
+      '10|A|0.5|3|2|Which one of the following polymer is an example of thermosetting plastic\n(a) PVC  (b) BUNA-N  (c) Polyethylene  (d) Bakelite',
+      '11|A|0.5|1|2|Acceptable pH range for drinking water is ......................',
+      {
+        qno: '12',
+        part: 'A',
+        marks: 0.5,
+        chapter: 1,
+        page: 2,
+        question: [
+          'Match the following:',
+          'List-I:',
+          '  (i) Scale   (ii) Caustic embrittlement   (iii) Boiler corrosion   (iv) Sludge',
+          'List-II:',
+          '  (A) NaOH   (B) MgCl2   (C) CaSO4   (D) CO2',
+          'The correct answer is (i) (ii) (iii) (iv):',
+          '  (a) (B) (C) (D) (A)',
+          '  (b) (C) (D) (A) (B)',
+          '  (c) (D) (B) (A) (C)',
+          '  (d) (C) (A) (D) (B)'
+        ].join('\n')
+      },
+      '13|A|0.5|1|3|1°Fr = 1 part of CaCO3 equivalent hardness in 10^5 parts of water .....True/False',
+      '14|A|0.5|1|3|..................is powerful disinfectant in chlorination of municipal water treatment method.',
+      '15|A|0.5|2|3|Solid oxide fuel cells operate at the temperature around 1000°C....True/False',
+      {
+        qno: '16',
+        part: 'A',
+        marks: 0.5,
+        chapter: 2,
+        page: 3,
+        question: [
+          'Match the following:',
+          'List-I:',
+          '  (i) Li-ion battery   (ii) CH3OH-O2 fuel cell   (iii) Solid oxide fuel cell   (iv) Zinc-Air battery',
+          'List-II:',
+          '  (A) Ceramic   (B) KOH   (C) LiPF6   (D) Sulfuric acid',
+          'The correct answer is (i) (ii) (iii) (iv):',
+          '  (a) (B) (C) (D) (A)',
+          '  (b) (C) (D) (A) (B)',
+          '  (c) (D) (B) (A) (C)',
+          '  (d) (C) (A) (B) (D)'
+        ].join('\n')
+      },
+      '17|A|0.5|2|3|Water line corrosion is not an example of Differential aeration corrosion.........True/False',
+      {
+        qno: '18',
+        part: 'A',
+        marks: 0.5,
+        chapter: 2,
+        page: 3,
+        question: [
+          'Match the following:',
+          'List-I:',
+          '  (i) Sacrificial anodic method   (ii) Galvanic Corrosion   (iii) Concentration cell corrosion   (iv) Pitting',
+          'List-II:',
+          '  (A) A metal partly immersed in a neutral solution   (B) Localized and accelerated corrosion   (C) Protection of underground cables/ pipelines   (D) A steel screw in brass marine hardware',
+          'The correct answer is (i) (ii) (iii) (iv):',
+          '  (a) (B) (C) (D) (A)',
+          '  (b) (A) (C) (B) (D)',
+          '  (c) (C) (D) (A) (B)',
+          '  (d) (C) (A) (B) (D)'
+        ].join('\n')
+      },
+      '19|A|0.5|3|3|The functionality of Vinyl chloride is.....................',
+      '20|A|0.5|3|3|Polyethylene and Teflon are an example of homopolymers..........................True/False'
+    ]
+  },
+  {
+    id: 'EC-2023-AUG-MID2B',
+    paperName: 'B.Tech. II Semester Mid-Term Examination II (Part B Descriptive), 16/08/2023 FN',
+    label: 'Mid-II Aug 2023 Part B (CE, ME, MCT, MME, EEE, ECE)',
+    session: 'Mid-Term II Aug 2023',
+    year: 2023,
+    month: 8,
+    examType: 'Mid-Term II',
+    semester: 'II',
+    regulation: 'MR-22',
+    branch: 'CE, ME, MCT, MME, EEE & ECE',
+    choiceInstruction: 'Answer any FOUR full questions (4 × 5M = 20 Marks)',
+    driveFileId: '171HVzOUHejmi1V7cSb8khdhwD_iQsJOu',
+    questions: [
+      '1.a|B|3|3|1|Illustrate the preparation, properties, and applications of Bakelite.',
+      '1.b|B|2|4|1|Distinguish between petrol knock and diesel knock.',
+      '2.a|B|3|3|1|Justify that biodegradable polymers are ecofriendly. How is polylactic acid prepared? Mention its applications.',
+      '2.b|B|2|5|1|What is a lubricant? Give the characteristic features of a good lubricant.',
+      '3.a|B|3|4|1|How do you determine carbon and hydrogen content of coal by ultimate analysis? Give its significance.',
+      '3.b|B|2|5|1|Mention important properties of refractories and give its applications.',
+      '4.a|B|3|4|1|Describe Fischer Tropsch\'s method for synthesizing petrol.',
+      '4.b|B|2|5|1|Give the composition of Portland cement.',
+      '5.a|B|3|5|1|Describe the process of setting and hardening of cement along with chemical reactions.',
+      '5.b|B|2|4|1|What is catalytic cracking? List out its advantages.',
+      '6.a|B|3|5|1|What are smart materials? Give the engineering applications of shape memory polymers.',
+      '6.b|B|2|4|1|Calculate gross and net calorific value of a coal sample having the following compositions using Dulong\'s formula:\nC = 75%; H = 5.2%; O = 12.1%; N = 3.2%; S = 4.5%.\nLatent Heat of Steam is 587 cal/g.'
+    ]
+  },
+  {
     id: 'EC-2024-MID2',
     paperName: 'B.Tech. I Semester Mid-Term Examination II, 17/01/2024',
     label: 'Mid-II 2023-24 (CSE-1, CSE-2, CSE-3, CSB, IT, CSM, CSD)',
@@ -57,6 +494,7 @@ module.exports = [
     semester: 'I',
     regulation: 'MR-22',
     branch: 'CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD',
+    choiceInstruction: 'Answer any FOUR full questions (4 × 5M = 20 Marks)',
     driveFileId: '1fU20Pj8cCTr7LqMkGzThRSjsS8ISbAxJ',
     questions: [
       '1.a|B|3|3|1|Illustrate the preparation, properties, and applications of Butyl rubber.',
@@ -111,7 +549,7 @@ module.exports = [
       '4.d|B|5|3|1|Differentiate between chain and step polymerisation.|4|B',
       '5.a|B|5|4|2|Explain the Ultimate analysis of coal. How it is used to determine the quality of coal.|5|A',
       '5.b|B|5|4|2|What is cracking? Discuss the method of moving-bed catalytic cracking.|5|A',
-      '5.c|B|5|4|2|Describe the preparation of synthetic petrol by Fischer-Tropsch\'s process with a neat diagram.|5|B',
+      "5.c|B|5|4|2|Describe the preparation of synthetic petrol by Fischer-Tropsch's process with a neat diagram.|5|B",
       '5.d|B|5|4|2|Explain the proximate analysis of coal with its significance.|5|B',
       '6.a|B|5|5|2|What are refractory materials and give their classification. Write the characteristics of a good refractory.|6|A',
       '6.b|B|5|3|2|Discuss the engineering applications of Poly-L- Lactic acid.|6|A',
@@ -130,6 +568,7 @@ module.exports = [
     semester: 'I',
     regulation: 'MR-22',
     branch: 'CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD',
+    choiceInstruction: 'Answer All Questions (20 × 0.5M = 10 Marks)',
     driveFileId: '1D5eZhtMT1IqcAvfW8aIq_xuGYwA6g1le',
     questions: [
       '1|A|0.5|3|1|Thiokol is the trade name of (a) Buna-S Rubber (b) Polysulfide Rubber (c) Neoprene (d) Chloroprene',
@@ -144,16 +583,68 @@ module.exports = [
       '10|A|0.5|5|1|The material which undergoes large reversible changes in its shape as a consequence of external stimuli is called (a) Conducting material (b) Biodegradable material (c) Shape memory material (d) Refractory material',
       '11|A|0.5|3|1|A p-doped conducting polymer is obtained by treating an intrinsically conducting polymer with a …………….',
       '12|A|0.5|3|1|Nylon-6:6 is a copolymer of hexamethylenediamine and adipic acid. True / False',
-      "13|A|0.5|4|2|Match the following List-I List-II (i) Natural Gas (A) Highest rank of coal (ii) TEL (B) Methane (iii) Kjeldahl's Method (C) Octane Number (iv) Anthracite (D) Nitrogen content in coal The correct answer is (i) (ii) (iii) (iv) (a) (B) (C) (D) (A) (b) (A) (C) (B) (D) (c) (D) (C) (B) (A) (d) (C) (D) (A) (B)",
-      '14|A|0.5|4|2|Match the following List-I List-II (i) Refining (A) Transesterification reaction (ii) Catalytic Cracking (B) Separation of fractions of Crude oil (iii) Cottrell\'s Process (C) Heavy oil to gasoline (iv) Biodiesel (D) Removal of water from Crude oil The correct answer is (i) (ii) (iii) (iv) (a) (D) (B) (C) (A) (b) (A) (C) (B) (D) (c) (D) (C) (B) (A) (d) (B) (C) (D) (A)',
+      {
+        qno: '13',
+        part: 'A',
+        marks: 0.5,
+        chapter: 4,
+        page: 2,
+        question: [
+          'Match the following:',
+          'List-I:',
+          '  (i) Natural Gas   (ii) TEL   (iii) Kjeldahl\'s Method   (iv) Anthracite',
+          'List-II:',
+          '  (A) Highest rank of coal   (B) Methane   (C) Octane Number   (D) Nitrogen content in coal',
+          'The correct answer is (i) (ii) (iii) (iv):',
+          '  (a) (B) (C) (D) (A)',
+          '  (b) (A) (C) (B) (D)',
+          '  (c) (D) (C) (B) (A)',
+          '  (d) (C) (D) (A) (B)'
+        ].join('\n')
+      },
+      {
+        qno: '14',
+        part: 'A',
+        marks: 0.5,
+        chapter: 4,
+        page: 2,
+        question: [
+          'Match the following:',
+          'List-I:',
+          '  (i) Refining   (ii) Catalytic Cracking   (iii) Cottrell\'s Process   (iv) Biodiesel',
+          'List-II:',
+          '  (A) Transesterification reaction   (B) Separation of fractions of Crude oil   (C) Heavy oil to gasoline   (D) Removal of water from Crude oil',
+          'The correct answer is (i) (ii) (iii) (iv):',
+          '  (a) (D) (B) (C) (A)',
+          '  (b) (A) (C) (B) (D)',
+          '  (c) (D) (C) (B) (A)',
+          '  (d) (B) (C) (D) (A)'
+        ].join('\n')
+      },
       '15|A|0.5|4|2|The fraction obtained at the boiling range of 320-400 °C during fractional distillation of crude oil is called………………',
       '16|A|0.5|4|2|The higher the percentage of oxygen, the better is the quality of coal. True / False',
-      '17|A|0.5|5|2|Match the following List-I List-II (i) Acidic Refractory (A) Lime and Silica (ii) Shape memory material (B) Poly (N-isopropyl acrylamide) (iii) Portland Cement (C) Poly L-Lactic acid (iv) Thermo-responsive material (D) Alumina The correct answer is (i) (ii) (iii) (iv) (a) (D) (B) (C) (A) (b) (A) (C) (B) (D) (c) (D) (C) (A) (B) (d) (B) (C) (D) (A)',
+      {
+        qno: '17',
+        part: 'A',
+        marks: 0.5,
+        chapter: 5,
+        page: 2,
+        question: [
+          'Match the following:',
+          'List-I:',
+          '  (i) Acidic Refractory   (ii) Shape memory material   (iii) Portland Cement   (iv) Thermo-responsive material',
+          'List-II:',
+          '  (A) Lime and Silica   (B) Poly (N-isopropyl acrylamide)   (C) Poly L-Lactic acid   (D) Alumina',
+          'The correct answer is (i) (ii) (iii) (iv):',
+          '  (a) (D) (B) (C) (A)',
+          '  (b) (A) (C) (B) (D)',
+          '  (c) (D) (C) (A) (B)',
+          '  (d) (B) (C) (D) (A)'
+        ].join('\n')
+      },
       '18|A|0.5|5|2|The material which can withstand high temperatures without softening or suffering any deformation in shape is called ………………………….',
       '19|A|0.5|5|2|………… …………..is added to Portland cement to retard its initial setting.',
       '20|A|0.5|5|2|A good lubricant should possess a flash point and fire point higher than the operating temperature to avoid any fire hazards. True / False'
     ]
   }
 ];
-
-

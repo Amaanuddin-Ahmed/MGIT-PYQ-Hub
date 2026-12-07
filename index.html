@@ -226,12 +226,6 @@
 
       <h3 class="library-section-heading">Choose your exam</h3>
       <div class="exam-cards-grid" id="examCardsGrid">
-        <button type="button" class="exam-card" data-exam-id="sem" aria-label="Semester End, all five units">
-          <span class="exam-card-icon-wrap exam-icon-sem"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></span>
-          <span class="exam-card-name">Semester End</span>
-          <span class="exam-card-meta">All five units</span>
-          <span class="exam-open-arrow" aria-hidden="true">&nearr;</span>
-        </button>
         <button type="button" class="exam-card" data-exam-id="mid1" aria-label="Mid-1, units 1 and 2 and the first half of unit 3">
           <span class="exam-card-icon-wrap exam-icon-mid1"><i class="fa-solid fa-book-open" aria-hidden="true"></i></span>
           <span class="exam-card-name">Mid-1</span>
@@ -242,6 +236,12 @@
           <span class="exam-card-icon-wrap exam-icon-mid2"><i class="fa-solid fa-bookmark" aria-hidden="true"></i></span>
           <span class="exam-card-name">Mid-2</span>
           <span class="exam-card-meta">Second half of Unit 3 and Units 4&ndash;5</span>
+          <span class="exam-open-arrow" aria-hidden="true">&nearr;</span>
+        </button>
+        <button type="button" class="exam-card" data-exam-id="sem" aria-label="Semester End, all five units">
+          <span class="exam-card-icon-wrap exam-icon-sem"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></span>
+          <span class="exam-card-name">Semester End</span>
+          <span class="exam-card-meta">All five units</span>
           <span class="exam-open-arrow" aria-hidden="true">&nearr;</span>
         </button>
       </div>
@@ -989,7 +989,7 @@
               </button>
 
               <div class="gemini-input-field-wrap">
-                <input type="text" id="geminiQueryInput" name="study-question" placeholder="Ask a study question&hellip;" class="gemini-text-field" required autocomplete="off" autocorrect="off" aria-label="Ask the AI Study Assistant">
+                <textarea id="geminiQueryInput" name="study-question" rows="1" placeholder="Ask a study question&hellip;" class="gemini-text-field" required autocomplete="off" autocorrect="off" aria-label="Ask the AI Study Assistant"></textarea>
               </div>
 
               <button type="submit" class="gemini-submit-btn" id="geminiSendBtn" title="Send question" aria-label="Send question">
@@ -1337,7 +1337,7 @@
   <!-- Interactive Onboarding Spotlight Tour -->
   <div id="tourOverlay" class="tour-overlay" style="display: none;"></div>
   <div id="tourSpotlight" class="tour-spotlight" style="display: none;"></div>
-  <div id="tourTooltip" class="tour-tooltip" style="display: none;" role="dialog" aria-modal="true" aria-labelledby="tourTitle" aria-live="polite">
+  <div id="tourTooltip" class="tour-tooltip" style="display: none;" role="dialog" aria-modal="true" aria-labelledby="tourTitle" aria-live="polite" tabindex="-1">
     <div class="tour-tooltip-header">
       <span class="tour-step-badge" id="tourStepBadge">Step 1 of 6</span>
       <button type="button" class="tour-close-btn" id="tourSkipBtn" title="Skip tour" aria-label="Skip tour">&times;</button>

@@ -139,7 +139,10 @@ html[data-theme="dark"] .library-hero {
 .library-section-heading, .subjects-section .section-title { color: var(--library-ink); font-size: clamp(1.35rem, 2.4vw, 1.8rem); line-height: 1.2; font-weight: 700; letter-spacing: -.045em; }
 .library-section-heading { margin: 28px 0 15px; }
 .exam-cards-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: none; gap: 14px; }
-.semester-cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.semester-cards-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+@media (max-width: 820px) {
+  .semester-cards-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 .semester-upcoming-pill {
   display: inline-flex;
   align-items: center;

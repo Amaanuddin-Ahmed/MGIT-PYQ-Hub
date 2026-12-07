@@ -2476,6 +2476,10 @@ body.modal-scroll-locked {
   color: #0f172a;
   outline: none;
   padding: 6px 4px;
+  resize: none;
+  line-height: 1.45;
+  max-height: 150px;
+  overflow-y: auto;
 }
 
 .gemini-submit-btn {
@@ -4450,6 +4454,24 @@ body.modal-scroll-locked {
   border-radius: 6px;
   letter-spacing: 0.5px;
   flex-shrink: 0;
+}
+
+.pyq-part-card {
+  margin-bottom: 18px;
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+}
+
+.pyq-part-header {
+  background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 100%);
+  font-weight: 700;
+}
+
+.ch-badge.pyq-part-badge {
+  background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+  border: 1px solid rgba(30, 58, 138, 0.25);
+  color: #ffffff;
 }
 
 .ch-titles {
@@ -11001,6 +11023,7 @@ body.notes-reader-open {
   letter-spacing: -0.01em;
   flex: 1;
   word-break: break-word;
+  white-space: pre-line;
 }
 
 .q-compact-toggle {
@@ -11098,6 +11121,18 @@ body.notes-reader-open {
   background: #f5f3ff;
   border-color: #ddd6fe;
   color: #5b21b6;
+}
+
+.q-meta-chip.choice-chip {
+  background: #ecfdf5;
+  border-color: #a7f3d0;
+  color: #065f46;
+}
+
+.q-meta-chip.provenance-chip {
+  background: #f1f5f9;
+  border-color: #cbd5e1;
+  color: #334155;
 }
 
 .q-figure-note {

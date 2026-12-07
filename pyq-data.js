@@ -217,7 +217,7 @@ const SUBJECTS_DATA = {
     "driveUrl": "https://drive.google.com/drive/folders/1JRFIEewTDOdtcXM7QZc-mvK-GCG-W1gM",
     "notesUrl": "https://drive.google.com/drive/folders/1boDk6AJOWmwxdzA_9R7-wB-VelDaIqFx",
     "pyqsUrl": "https://drive.google.com/drive/folders/1NEKsnx9Z2I7cbvnTkRmlAzOLLAES8Tae",
-    "paperCount": 4,
+    "paperCount": 13,
     "notesCount": 9,
     "semesterId": 1,
     "chapters": {
@@ -227,7 +227,7 @@ const SUBJECTS_DATA = {
       "4": "Energy Sources",
       "5": "Engineering Materials"
     },
-    "questionCount": 74
+    "questionCount": 214
   },
   "EDC": {
     "id": "EDC",
@@ -379269,10 +379269,12 @@ const QUESTIONS_DATABASE = [
         "marks": 3,
         "part": "B",
         "branch": "CSE-1-5, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
       }
     ],
-    "branch": "CSE-1-5, CSB, IT, CSM and CSD"
+    "branch": "CSE-1-5, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
   },
 {
     "id": "EC-2024-MID1-1-b",
@@ -379310,10 +379312,12 @@ const QUESTIONS_DATABASE = [
         "marks": 2,
         "part": "B",
         "branch": "CSE-1-5, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
       }
     ],
-    "branch": "CSE-1-5, CSB, IT, CSM and CSD"
+    "branch": "CSE-1-5, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
   },
 {
     "id": "EC-2024-MID1-2-a",
@@ -379351,10 +379355,12 @@ const QUESTIONS_DATABASE = [
         "marks": 3,
         "part": "B",
         "branch": "CSE-1-5, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
       }
     ],
-    "branch": "CSE-1-5, CSB, IT, CSM and CSD"
+    "branch": "CSE-1-5, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
   },
 {
     "id": "EC-2024-MID1-2-b",
@@ -379392,10 +379398,12 @@ const QUESTIONS_DATABASE = [
         "marks": 2,
         "part": "B",
         "branch": "CSE-1-5, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
       }
     ],
-    "branch": "CSE-1-5, CSB, IT, CSM and CSD"
+    "branch": "CSE-1-5, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
   },
 {
     "id": "EC-2024-MID1-3-a",
@@ -379433,10 +379441,12 @@ const QUESTIONS_DATABASE = [
         "marks": 3,
         "part": "B",
         "branch": "CSE-1-5, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
       }
     ],
-    "branch": "CSE-1-5, CSB, IT, CSM and CSD"
+    "branch": "CSE-1-5, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
   },
 {
     "id": "EC-2024-MID1-3-b",
@@ -379474,10 +379484,12 @@ const QUESTIONS_DATABASE = [
         "marks": 2,
         "part": "B",
         "branch": "CSE-1-5, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
       }
     ],
-    "branch": "CSE-1-5, CSB, IT, CSM and CSD"
+    "branch": "CSE-1-5, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
   },
 {
     "id": "EC-2024-MID1-4-a",
@@ -379515,10 +379527,12 @@ const QUESTIONS_DATABASE = [
         "marks": 3,
         "part": "B",
         "branch": "CSE-1-5, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
       }
     ],
-    "branch": "CSE-1-5, CSB, IT, CSM and CSD"
+    "branch": "CSE-1-5, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
   },
 {
     "id": "EC-2024-MID1-4-b",
@@ -379556,10 +379570,12 @@ const QUESTIONS_DATABASE = [
         "marks": 2,
         "part": "B",
         "branch": "CSE-1-5, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
       }
     ],
-    "branch": "CSE-1-5, CSB, IT, CSM and CSD"
+    "branch": "CSE-1-5, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
   },
 {
     "id": "EC-2024-MID1-5-a",
@@ -379597,10 +379613,12 @@ const QUESTIONS_DATABASE = [
         "marks": 3,
         "part": "B",
         "branch": "CSE-1-5, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
       }
     ],
-    "branch": "CSE-1-5, CSB, IT, CSM and CSD"
+    "branch": "CSE-1-5, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
   },
 {
     "id": "EC-2024-MID1-5-b",
@@ -379638,10 +379656,12 @@ const QUESTIONS_DATABASE = [
         "marks": 2,
         "part": "B",
         "branch": "CSE-1-5, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
       }
     ],
-    "branch": "CSE-1-5, CSB, IT, CSM and CSD"
+    "branch": "CSE-1-5, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
   },
 {
     "id": "EC-2024-MID1-6-a",
@@ -379679,10 +379699,12 @@ const QUESTIONS_DATABASE = [
         "marks": 3,
         "part": "B",
         "branch": "CSE-1-5, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
       }
     ],
-    "branch": "CSE-1-5, CSB, IT, CSM and CSD"
+    "branch": "CSE-1-5, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
   },
 {
     "id": "EC-2024-MID1-6-b",
@@ -379720,10 +379742,6032 @@ const QUESTIONS_DATABASE = [
         "marks": 2,
         "part": "B",
         "branch": "CSE-1-5, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
       }
     ],
-    "branch": "CSE-1-5, CSB, IT, CSM and CSD"
+    "branch": "CSE-1-5, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1A-1",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "1",
+    "topicTag": "Unit 1",
+    "question": "The hardness of water is expressed in terms of equivalents of\n(a) CaCl2  (b) MgSO4  (c) Ca(HCO3)2  (d) CaCO3",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 9,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 2,
+    "sourceOrder": 1,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part A Objective (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 9,
+        "qno": "1",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1A-2",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "2",
+    "topicTag": "Unit 1",
+    "question": "The process of reverse osmosis is also known as ___________\n(a) Hyper-filtration  (b) Double-filtration  (c) Double-osmosis  (d) Hyper-osmosis",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 9,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 2,
+    "sourceOrder": 2,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part A Objective (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 9,
+        "qno": "2",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1A-3",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "3",
+    "topicTag": "Unit 1",
+    "question": "Which of the phosphate used for phosphate conditioning\n(a) Ca3(PO4)2  (b) Mg3(PO4)2  (c) Na3PO4  (d) Al2(PO4)3",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 9,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 2,
+    "sourceOrder": 3,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part A Objective (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 9,
+        "qno": "3",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1A-4",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "4",
+    "topicTag": "Unit 1",
+    "question": "Caustic emnbrittlement is caused due to the presence of\n(a) CO2  (b) Na2CO3  (c) CaCO3  (d) All",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 9,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 2,
+    "sourceOrder": 4,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part A Objective (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 9,
+        "qno": "4",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1A-5",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "5",
+    "topicTag": "Unit 2",
+    "question": "Corrosion of Steel screws in a brass marine hardware is an example of\n(a) Soil corrosion  (b) stress corrosion  (c) Galvanic corrosion  (d) pitting corrosion",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 9,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 2,
+    "sourceOrder": 5,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part A Objective (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 9,
+        "qno": "5",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1A-6",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "6",
+    "topicTag": "Unit 2",
+    "question": "In Li-ion battery, Lithium-intercalated graphite is used as\n(a) Cathode  (b) Anode  (c) Electrolyte  (d) Exchanger",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 9,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 2,
+    "sourceOrder": 6,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part A Objective (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 9,
+        "qno": "6",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1A-7",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "7",
+    "topicTag": "Unit 2",
+    "question": "During corrosion of iron in aqueous solution\n(a) Corrosion occurs at cathode  (b) Corrosion occurs at anode  (c) Corrosion product deposited at anode  (d) b & c",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 9,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 2,
+    "sourceOrder": 7,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part A Objective (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 9,
+        "qno": "7",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1A-8",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "8",
+    "topicTag": "Unit 2",
+    "question": "Electrolyte in Methanol-oxygen fuel cell is\n(a) KOH  (b) ethylene  (c) LiBF4  (d) Propylene carbonate",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 9,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 2,
+    "sourceOrder": 8,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part A Objective (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 9,
+        "qno": "8",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1A-9",
+    "subjectId": "EC",
+    "chapter": 3,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "9",
+    "topicTag": "Unit 3",
+    "question": "Functionality of acetylene and ethylene are\n(a) 2 & 4  (b) 4 & 2  (c) 2 & 2  (d) 1 & 2",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 9,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 2,
+    "sourceOrder": 9,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part A Objective (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 9,
+        "qno": "9",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1A-10",
+    "subjectId": "EC",
+    "chapter": 3,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "10",
+    "topicTag": "Unit 3",
+    "question": "Bakelite is an example of\n(a) Plastic  (b) Elastomer  (c) Fibre  (d) a & c",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 9,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 2,
+    "sourceOrder": 10,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part A Objective (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 9,
+        "qno": "10",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1A-11",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "11",
+    "topicTag": "Unit 1",
+    "question": "___________ ion get released from the cation exchange column",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 9,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 2,
+    "sourceOrder": 11,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part A Objective (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 9,
+        "qno": "11",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1A-12",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "12",
+    "topicTag": "Unit 1",
+    "question": "A sample of water contains 11.1 mg/l of CaCl2. its hardness of CaCO3 Equivalent is ___________",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 9,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 2,
+    "sourceOrder": 12,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part A Objective (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 9,
+        "qno": "12",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1A-13",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "13",
+    "topicTag": "Unit 1",
+    "question": "Chlorine, when treated with water produce ___________, which acts as disinfectant",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 9,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 2,
+    "sourceOrder": 13,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part A Objective (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 9,
+        "qno": "13",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1A-14",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "14",
+    "topicTag": "Unit 1",
+    "question": "Boiler corrosion is caused due to the presence of dissolved CO2 & O2 ... (True / False)",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 9,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 2,
+    "sourceOrder": 14,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part A Objective (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 9,
+        "qno": "14",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1A-15",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "15",
+    "topicTag": "Unit 2",
+    "question": "___________ are the cells do not store energy",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 9,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 2,
+    "sourceOrder": 15,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part A Objective (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 9,
+        "qno": "15",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1A-16",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "16",
+    "topicTag": "Unit 2",
+    "question": "Fuel and oxidizer are continuously replaced in a fuel cell ...........(True / False)",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 9,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 2,
+    "sourceOrder": 16,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part A Objective (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 9,
+        "qno": "16",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1A-17",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "17",
+    "topicTag": "Unit 2",
+    "question": "The corrosion that results in the formation of pin holes, pits and cavities in the metal is ___________",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 9,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 2,
+    "sourceOrder": 17,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part A Objective (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 9,
+        "qno": "17",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1A-18",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "18",
+    "topicTag": "Unit 2",
+    "question": "In galvanic corrosion, the metal possessing ___________ oxidation potential value will undergo corrosion",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 9,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 2,
+    "sourceOrder": 18,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part A Objective (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 9,
+        "qno": "18",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1A-19",
+    "subjectId": "EC",
+    "chapter": 3,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "19",
+    "topicTag": "Unit 3",
+    "question": "A plastic resin which becomes soft on heating and rigid on cooling is called ___________",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 9,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 2,
+    "sourceOrder": 19,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part A Objective (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 9,
+        "qno": "19",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1A-20",
+    "subjectId": "EC",
+    "chapter": 3,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "20",
+    "topicTag": "Unit 3",
+    "question": "The polymers with alternative arrangement of functional groups are called ___________",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 9,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 2,
+    "sourceOrder": 20,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part A Objective (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 15/11/2023 FN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 9,
+        "qno": "20",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1B-1-a",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "B",
+    "marks": 3,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "1.a",
+    "topicTag": "Unit 1",
+    "question": "Discuss the disinfection of water by chlorination and explain the breakpoint chlorination.",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 15/11/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 10,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 3,
+    "sourceOrder": 1,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part B (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 15/11/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 10,
+        "qno": "1.a",
+        "marks": 3,
+        "part": "B",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1B-1-b",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "B",
+    "marks": 2,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "1.b",
+    "topicTag": "Unit 2",
+    "question": "What are fuel cells? How is a fuel cell different from a battery?",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 15/11/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 10,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 3,
+    "sourceOrder": 2,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part B (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 15/11/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 10,
+        "qno": "1.b",
+        "marks": 2,
+        "part": "B",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1B-2-a",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "B",
+    "marks": 3,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "2.a",
+    "topicTag": "Unit 1",
+    "question": "Write a short note on (i) Caustic embrittlement and (ii) Boiler corrosion.",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 15/11/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 10,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 3,
+    "sourceOrder": 3,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part B (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 15/11/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 10,
+        "qno": "2.a",
+        "marks": 3,
+        "part": "B",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1B-2-b",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "B",
+    "marks": 2,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "2.b",
+    "topicTag": "Unit 2",
+    "question": "Describe the construction and working of Zinc-air battery and write its applications.",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 15/11/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 10,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 3,
+    "sourceOrder": 4,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part B (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 15/11/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 10,
+        "qno": "2.b",
+        "marks": 2,
+        "part": "B",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1B-3-a",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "B",
+    "marks": 3,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "3.a",
+    "topicTag": "Unit 2",
+    "question": "What is cathodic protection method? Explain the sacrificial anodic protection method with a suitable example.",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 15/11/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 10,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 3,
+    "sourceOrder": 5,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part B (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 15/11/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 10,
+        "qno": "3.a",
+        "marks": 3,
+        "part": "B",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1B-3-b",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "B",
+    "marks": 2,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "3.b",
+    "topicTag": "Unit 1",
+    "question": "Discuss calgon conditioning and colloidal conditioning.",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 15/11/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 10,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 3,
+    "sourceOrder": 6,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part B (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 15/11/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 10,
+        "qno": "3.b",
+        "marks": 2,
+        "part": "B",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1B-4-a",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "B",
+    "marks": 3,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "4.a",
+    "topicTag": "Unit 2",
+    "question": "Interpret the mechanism of electrochemical corrosion with absorption of oxygen. Draw a neat diagram.",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 15/11/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 10,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 3,
+    "sourceOrder": 7,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part B (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 15/11/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 10,
+        "qno": "4.a",
+        "marks": 3,
+        "part": "B",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1B-4-b",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "B",
+    "marks": 2,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "4.b",
+    "topicTag": "Unit 1",
+    "question": "A sample of water on analysis has been found to contain the following salts. Mg(HCO3)2 = 14.6 mg/L; Mg(NO3)2 = 44.4 mg/L; MgSO4 = 36 mg/L; MgCl2 = 19.0 mg/L and Ca(HCO3)2 = 30 mg/L. Calculate the temporary and permanent hardness in ppm and °Clarke.",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 15/11/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 10,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 3,
+    "sourceOrder": 8,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part B (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 15/11/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 10,
+        "qno": "4.b",
+        "marks": 2,
+        "part": "B",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1B-5-a",
+    "subjectId": "EC",
+    "chapter": 3,
+    "part": "B",
+    "marks": 3,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "5.a",
+    "topicTag": "Unit 3",
+    "question": "Classify the polymers based on tacticity with suitable examples.",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 15/11/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 10,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 3,
+    "sourceOrder": 9,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part B (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 15/11/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 10,
+        "qno": "5.a",
+        "marks": 3,
+        "part": "B",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1B-5-b",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "B",
+    "marks": 2,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "5.b",
+    "topicTag": "Unit 1",
+    "question": "What are ion-exchange resins? How are the exhausted ion-exchange resins regenerated?",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 15/11/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 10,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 3,
+    "sourceOrder": 10,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part B (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 15/11/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 10,
+        "qno": "5.b",
+        "marks": 2,
+        "part": "B",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1B-6-a",
+    "subjectId": "EC",
+    "chapter": 3,
+    "part": "B",
+    "marks": 3,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "6.a",
+    "topicTag": "Unit 3",
+    "question": "Differentiate between thermoplastic and thermosetting polymers.",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 15/11/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 10,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 3,
+    "sourceOrder": 11,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part B (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 15/11/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 10,
+        "qno": "6.a",
+        "marks": 3,
+        "part": "B",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-NOV-MID1B-6-b",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "B",
+    "marks": 2,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "6.b",
+    "topicTag": "Unit 2",
+    "question": "Justify that the corrosion occurs faster if cathodic area is large and anodic area is small.",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 15/11/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 10,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 3,
+    "sourceOrder": 12,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 11,
+        "session": "Mid-Term I Nov 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Nov 2023 Part B (CSE-1-3, CSB, IT, CSM, CSD)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 15/11/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 10,
+        "qno": "6.b",
+        "marks": 2,
+        "part": "B",
+        "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1A-1",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "1",
+    "topicTag": "Unit 1",
+    "question": "Exhausted anion exchange resin can be regenerated by -----------\n(a) dil. HCl  (b) dil. NaCl  (c) dil. NaOH  (d) NH4OH",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 4,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 4,
+    "sourceOrder": 1,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part A Objective (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 4,
+        "qno": "1",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1A-2",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "2",
+    "topicTag": "Unit 1",
+    "question": "1 degree Clarke = 1 part of CaCO3 per _____________ parts of water.\n(a) 10,000  (b) 30,000  (c) 50,000  (d) 70,000",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 4,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 4,
+    "sourceOrder": 2,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part A Objective (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 4,
+        "qno": "2",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1A-3",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "3",
+    "topicTag": "Unit 1",
+    "question": "Chemical name of Calgon is\n(a) sodium metaphosphate  (b) sodium hexametaphosphate  (c) sodium silicate  (d) calcium phosphate",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 4,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 4,
+    "sourceOrder": 3,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part A Objective (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 4,
+        "qno": "3",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1A-4",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "4",
+    "topicTag": "Unit 1",
+    "question": "Which step is NOT involved in the domestic/potable water treatment?\n(a) Screening  (b) Sedimentation  (c) Disinfection  (d) Demineralization",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 4,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 4,
+    "sourceOrder": 4,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part A Objective (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 4,
+        "qno": "4",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1A-5",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "5",
+    "topicTag": "Unit 2",
+    "question": "Which one of the following method is related to metallic coating\n(a) Using inhibitors  (b) proper designing  (c) Electroplating  (d) Paints",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 4,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 4,
+    "sourceOrder": 5,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part A Objective (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 4,
+        "qno": "5",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1A-6",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "6",
+    "topicTag": "Unit 2",
+    "question": "A fuel cell is used to convert chemical energy into\n(a) Mechanical energy  (b) Solar energy  (c) Electrical energy  (d) Potential energy",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 4,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 4,
+    "sourceOrder": 6,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part A Objective (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 4,
+        "qno": "6",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1A-7",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "7",
+    "topicTag": "Unit 2",
+    "question": "Which of the following material is used as cathode in Lithium-ion battery?\n(a) Lithium  (b) LiCoO2  (c) Graphite  (d) TiS2",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 4,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 4,
+    "sourceOrder": 7,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part A Objective (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 4,
+        "qno": "7",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1A-8",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "8",
+    "topicTag": "Unit 2",
+    "question": "During galvanic corrosion the more reactive metal acts as\n(a) anode  (b) cathode  (c) anode as well as cathode  (d) corroding metal",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 4,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 4,
+    "sourceOrder": 8,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part A Objective (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 4,
+        "qno": "8",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1A-9",
+    "subjectId": "EC",
+    "chapter": 3,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "9",
+    "topicTag": "Unit 3",
+    "question": "Which of the following is related to orientation of substituent groups on the asymmetric carbons of the polymer chain?\n(a) Syndiotactic  (b) Homochain  (c) Cross-linked  (d) Copolymer",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 4,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 4,
+    "sourceOrder": 9,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part A Objective (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 4,
+        "qno": "9",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1A-10",
+    "subjectId": "EC",
+    "chapter": 3,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "10",
+    "topicTag": "Unit 3",
+    "question": "Which one of the following polymers is formed by addition polymerization?\n(a) Bakelite  (b) Dacron  (c) Polyethylene  (d) Nylon",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 4,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 4,
+    "sourceOrder": 10,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part A Objective (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 4,
+        "qno": "10",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1A-11",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "11",
+    "topicTag": "Unit 1",
+    "question": "The powerful disinfectant in the disinfection process by chlorination is........",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 4,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 4,
+    "sourceOrder": 11,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part A Objective (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 4,
+        "qno": "11",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1A-12",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "12",
+    "topicTag": "Unit 1",
+    "question": "The sample of water contains 22.2 mg of CaCl2. Its hardness in CaCO3 equivalence is ________.",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 4,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 4,
+    "sourceOrder": 12,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part A Objective (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 4,
+        "qno": "12",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1A-13",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "13",
+    "topicTag": "Unit 1",
+    "question": "Match the following:\nList-I:\n  (i) Calgon   (ii) Reverse osmosis   (iii) Sedimentation   (iv) CO2\nList-II:\n  (A) Potable water treatment   (B) Boiler corrosion   (C) Complexation   (D) Hyper filtration\nThe correct answer is (i) (ii) (iii) (iv):\n  (a) (B) (C) (D) (A)\n  (b) (A) (C) (B) (D)\n  (c) (D) (C) (A) (B)\n  (d) (C) (D) (A) (B)",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 4,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 4,
+    "sourceOrder": 13,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part A Objective (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 4,
+        "qno": "13",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1A-14",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "14",
+    "topicTag": "Unit 1",
+    "question": "Match the following:\nList-I:\n  (i) Non-carbonate hardness   (ii) Ion exchangers   (iii) Blowdown operation   (iv) Coagulant\nList-II:\n  (A) Potable water treatment   (B) Scale formation   (C) Demineralization   (D) chlorides and sulfates\nThe correct answer is (i) (ii) (iii) (iv):\n  (a) (B) (C) (D) (A)\n  (b) (A) (C) (B) (D)\n  (c) (D) (C) (B) (A)\n  (d) (C) (D) (A) (B)",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 5,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 4,
+    "sourceOrder": 14,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part A Objective (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 5,
+        "qno": "14",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1A-15",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "15",
+    "topicTag": "Unit 2",
+    "question": "Solar battery exploits solar energy by conversion to electrical energy directly using ________.",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 5,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 4,
+    "sourceOrder": 15,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part A Objective (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 5,
+        "qno": "15",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1A-16",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "16",
+    "topicTag": "Unit 2",
+    "question": "Chemical Composition of Rust is ________________.",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 5,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 4,
+    "sourceOrder": 16,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part A Objective (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 5,
+        "qno": "16",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1A-17",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "17",
+    "topicTag": "Unit 2",
+    "question": "Match the following:\nList-I:\n  (i) Li-ion battery   (ii) CH3OH-O2 fuel cell   (iii) Solid oxide fuel cell   (iv) Zinc-Air battery\nList-II:\n  (A) Ceramic   (B) KOH   (C) Ethylene carbonate   (D) Sulfuric acid\nThe correct answer is (i) (ii) (iii) (iv):\n  (a) (B) (C) (D) (A)\n  (b) (C) (D) (A) (B)\n  (c) (D) (B) (A) (C)\n  (d) (C) (A) (B) (D)",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 5,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 4,
+    "sourceOrder": 17,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part A Objective (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 5,
+        "qno": "17",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1A-18",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "18",
+    "topicTag": "Unit 2",
+    "question": "Match the following:\nList-I:\n  (i) Sacrificial anodic method   (ii) Galvanic Corrosion   (iii) Concentration cell corrosion   (iv) Electroplating\nList-II:\n  (A) A metal partly immersed in a neutral solution   (B) Metallic coating   (C) Protection of underground cables/ pipelines   (D) A steel screw in brass marine hardware\nThe correct answer is (i) (ii) (iii) (iv):\n  (a) (B) (C) (D) (A)\n  (b) (A) (C) (B) (D)\n  (c) (C) (D) (A) (B)\n  (d) (C) (A) (B) (D)",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 5,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 4,
+    "sourceOrder": 18,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part A Objective (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 5,
+        "qno": "18",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1A-19",
+    "subjectId": "EC",
+    "chapter": 3,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "19",
+    "topicTag": "Unit 3",
+    "question": "The functionality of ethylene is ________.",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 5,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 4,
+    "sourceOrder": 19,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part A Objective (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 5,
+        "qno": "19",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1A-20",
+    "subjectId": "EC",
+    "chapter": 3,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "20",
+    "topicTag": "Unit 3",
+    "question": "Match the following:\nList-I:\n  (i) Condensation polymerization   (ii) Natural Polymer   (iii) Homopolymer   (iv) Degree of polymerization\nList-II:\n  (A) Protein   (B) Number of monomeric units   (C) Formation of byproduct   (D) PVC\nThe correct answer is (i) (ii) (iii) (iv):\n  (a) (B) (C) (D) (A)\n  (b) (A) (C) (B) (D)\n  (c) (D) (B) (A) (C)\n  (d) (C) (A) (D) (B)",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 5,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 4,
+    "sourceOrder": 20,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part A Objective (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part A Objective), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 5,
+        "qno": "20",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1B-1-a",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "B",
+    "marks": 3,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "1.a",
+    "topicTag": "Unit 1",
+    "question": "Explain how brackish water can be desalinated by reverse osmosis method? Enlist the advantages and limitations.",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 6,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 5,
+    "sourceOrder": 1,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part B (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 6,
+        "qno": "1.a",
+        "marks": 3,
+        "part": "B",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1B-1-b",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "B",
+    "marks": 2,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "1.b",
+    "topicTag": "Unit 2",
+    "question": "What is cathodic protection? explain sacrificial anodic protection method and mention its applications",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 6,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 5,
+    "sourceOrder": 2,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part B (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 6,
+        "qno": "1.b",
+        "marks": 2,
+        "part": "B",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1B-2-a",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "B",
+    "marks": 3,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "2.a",
+    "topicTag": "Unit 1",
+    "question": "What is break-point chlorination? Explain it with breakpoint chlorination curve.",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 6,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 5,
+    "sourceOrder": 3,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part B (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 6,
+        "qno": "2.a",
+        "marks": 3,
+        "part": "B",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1B-2-b",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "B",
+    "marks": 2,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "2.b",
+    "topicTag": "Unit 2",
+    "question": "What is fuel cell. Illustrate construction and working principle of Methanol-O2 fuel cell.",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 6,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 5,
+    "sourceOrder": 4,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part B (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 6,
+        "qno": "2.b",
+        "marks": 2,
+        "part": "B",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1B-3-a",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "B",
+    "marks": 2,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "3.a",
+    "topicTag": "Unit 1",
+    "question": "How do Calgon and Phosphate conditioning prevent scale formation in boilers?",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 6,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 5,
+    "sourceOrder": 5,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part B (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 6,
+        "qno": "3.a",
+        "marks": 2,
+        "part": "B",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1B-3-b",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "B",
+    "marks": 3,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "3.b",
+    "topicTag": "Unit 2",
+    "question": "Define electrochemical corrosion. Explain the electrochemical corrosion by taking rusting of iron as an example.",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 6,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 5,
+    "sourceOrder": 6,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part B (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 6,
+        "qno": "3.b",
+        "marks": 3,
+        "part": "B",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1B-4-a",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "B",
+    "marks": 3,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "4.a",
+    "topicTag": "Unit 2",
+    "question": "What are solar cells? Explain the principle involved in the generation of electric current by it.",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 6,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 5,
+    "sourceOrder": 7,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part B (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 6,
+        "qno": "4.a",
+        "marks": 3,
+        "part": "B",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1B-4-b",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "B",
+    "marks": 2,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "4.b",
+    "topicTag": "Unit 1",
+    "question": "Calculate the temporary and permanent hardness of water sample containing the following salts 16.2 mg/L of Ca(HCO3)2, 11.1 mg/L of CaCl2, 60mg/L of MgSO4 and 19 mg/L of MgCl2.",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 6,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 5,
+    "sourceOrder": 8,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part B (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 6,
+        "qno": "4.b",
+        "marks": 2,
+        "part": "B",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1B-5-a",
+    "subjectId": "EC",
+    "chapter": 3,
+    "part": "B",
+    "marks": 3,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "5.a",
+    "topicTag": "Unit 3",
+    "question": "Define the following terms i) Homopolymer ii) Copolymer iii) Functionality",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 6,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 5,
+    "sourceOrder": 9,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part B (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 6,
+        "qno": "5.a",
+        "marks": 3,
+        "part": "B",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1B-5-b",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "B",
+    "marks": 2,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "5.b",
+    "topicTag": "Unit 1",
+    "question": "Explain the regeneration of exhausted ion exchangers?",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 6,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 5,
+    "sourceOrder": 10,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part B (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 6,
+        "qno": "5.b",
+        "marks": 2,
+        "part": "B",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1B-6-a",
+    "subjectId": "EC",
+    "chapter": 3,
+    "part": "B",
+    "marks": 3,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "6.a",
+    "topicTag": "Unit 3",
+    "question": "Differentiate between thermoplastic and thermosetting resins. Give two examples for each.",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 6,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 5,
+    "sourceOrder": 11,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part B (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 6,
+        "qno": "6.a",
+        "marks": 3,
+        "part": "B",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-JAN-MID1B-6-b",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "B",
+    "marks": 2,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "6.b",
+    "topicTag": "Unit 2",
+    "question": "i) How does a fuel cell differ from a battery?\nii) The corrosion occurs faster if a steel pipe is connected to copper plumbing. Give the reason.",
+    "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 02/01/2023 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 6,
+    "semester": "I",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 5,
+    "sourceOrder": 12,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 1,
+        "session": "Mid-Term I Jan 2023",
+        "examType": "Mid-Term I",
+        "semester": "I",
+        "label": "Mid-I Jan 2023 Part B (CSE, CSM, CSD, CSBS, IT)",
+        "paperName": "B.Tech. I Semester Mid-Term Examination I (Part B Descriptive), 02/01/2023 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 6,
+        "qno": "6.b",
+        "marks": 2,
+        "part": "B",
+        "branch": "CSE, CSM, CSD, CSBS & IT",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CSE, CSM, CSD, CSBS & IT",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1A-1",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "1",
+    "topicTag": "Unit 1",
+    "question": "Temporary hardness of water is due to the presence of\n(a) CaCl2  (b) MgSO4  (c) Ca(HCO3)2  (d) CaSO4",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 7,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 6,
+    "sourceOrder": 1,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part A Objective (CE, ME, ECE, EEE, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 7,
+        "qno": "1",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, ECE, EEE, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, ECE, EEE, MCT & MME",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1A-2",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "2",
+    "topicTag": "Unit 1",
+    "question": "Calgon conditioning prevents scale formation because ---\n(a) Ca salts will form soluble complex  (b) Ca salts are removed from water  (c) Ca salts will form precipitate  (d) None of the above",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 7,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 6,
+    "sourceOrder": 2,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part A Objective (CE, ME, ECE, EEE, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 7,
+        "qno": "2",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, ECE, EEE, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, ECE, EEE, MCT & MME",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1A-3",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "3",
+    "topicTag": "Unit 1",
+    "question": "Which method removes ionic, non-ionic, colloidal and high molecular weight organic matter\n(a) Ion exchange  (b) Reverse osmosis  (c) Zeolite  (d) Municipal water treatment",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 7,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 6,
+    "sourceOrder": 3,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part A Objective (CE, ME, ECE, EEE, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 7,
+        "qno": "3",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, ECE, EEE, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, ECE, EEE, MCT & MME",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1A-4",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "4",
+    "topicTag": "Unit 1",
+    "question": "Boiler corrosion is caused due to\n(a) CO2  (b) MgCl2  (c) NaOH  (d) All",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 7,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 6,
+    "sourceOrder": 4,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part A Objective (CE, ME, ECE, EEE, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 7,
+        "qno": "4",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, ECE, EEE, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, ECE, EEE, MCT & MME",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1A-5",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "5",
+    "topicTag": "Unit 2",
+    "question": "Rusting of iron in the moistured air is an example of\n(a) Dry corrosion  (b) stress corrosion  (c) Galvanic corrosion  (d) Electrochemical corrosion",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 7,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 6,
+    "sourceOrder": 5,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part A Objective (CE, ME, ECE, EEE, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 7,
+        "qno": "5",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, ECE, EEE, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, ECE, EEE, MCT & MME",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1A-6",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "6",
+    "topicTag": "Unit 2",
+    "question": "In Li-ion battery, polyethylene is used as\n(a) Cathode  (b) Anode  (c) Electrolyte  (d) Separator",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 7,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 6,
+    "sourceOrder": 6,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part A Objective (CE, ME, ECE, EEE, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 7,
+        "qno": "6",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, ECE, EEE, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, ECE, EEE, MCT & MME",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1A-7",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "7",
+    "topicTag": "Unit 2",
+    "question": "Which of the following is a feature of corrosion\n(a) Spontaneous  (b) Metal undergoes oxidation  (c) Chemical or electrochemical  (d) All the above",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 7,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 6,
+    "sourceOrder": 7,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part A Objective (CE, ME, ECE, EEE, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 7,
+        "qno": "7",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, ECE, EEE, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, ECE, EEE, MCT & MME",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1A-8",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "8",
+    "topicTag": "Unit 2",
+    "question": "The product of Zinc-air battery is\n(a) Zn(OH)2  (b) ZnO  (c) Zn-MnO2  (d) None of the above",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 7,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 6,
+    "sourceOrder": 8,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part A Objective (CE, ME, ECE, EEE, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 7,
+        "qno": "8",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, ECE, EEE, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, ECE, EEE, MCT & MME",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1A-9",
+    "subjectId": "EC",
+    "chapter": 3,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "9",
+    "topicTag": "Unit 3",
+    "question": "Functionality of ethylene and Phenol are\n(a) 2 & 1  (b) 2 & 3  (c) 2 & 2  (d) 1 & 2",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 7,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 6,
+    "sourceOrder": 9,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part A Objective (CE, ME, ECE, EEE, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 7,
+        "qno": "9",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, ECE, EEE, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, ECE, EEE, MCT & MME",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1A-10",
+    "subjectId": "EC",
+    "chapter": 3,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "10",
+    "topicTag": "Unit 3",
+    "question": "Polyethylene is an example of\n(a) Plastic  (b) Elastomer  (c) Fibre  (d) Natural Rubber",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 7,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 6,
+    "sourceOrder": 10,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part A Objective (CE, ME, ECE, EEE, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 7,
+        "qno": "10",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, ECE, EEE, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, ECE, EEE, MCT & MME",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1A-11",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "11",
+    "topicTag": "Unit 1",
+    "question": "Removal of salt from water is known as ______________",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 7,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 6,
+    "sourceOrder": 11,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part A Objective (CE, ME, ECE, EEE, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 7,
+        "qno": "11",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, ECE, EEE, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, ECE, EEE, MCT & MME",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1A-12",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "12",
+    "topicTag": "Unit 1",
+    "question": "Sodium hexametaphosphate is called as ______________",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 7,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 6,
+    "sourceOrder": 12,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part A Objective (CE, ME, ECE, EEE, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 7,
+        "qno": "12",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, ECE, EEE, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, ECE, EEE, MCT & MME",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1A-13",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "13",
+    "topicTag": "Unit 1",
+    "question": "Chlorine in water produces ______________, which acts as disinfectant",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 7,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 6,
+    "sourceOrder": 13,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part A Objective (CE, ME, ECE, EEE, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 7,
+        "qno": "13",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, ECE, EEE, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, ECE, EEE, MCT & MME",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1A-14",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "14",
+    "topicTag": "Unit 1",
+    "question": "Caustic embrittlement is caused due to the presence of dissolved NaOH ... (True / False)",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 7,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 6,
+    "sourceOrder": 14,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part A Objective (CE, ME, ECE, EEE, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 7,
+        "qno": "14",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, ECE, EEE, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, ECE, EEE, MCT & MME",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1A-15",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "15",
+    "topicTag": "Unit 2",
+    "question": "The Voltage of Li-Ion battery is about ______________",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 7,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 6,
+    "sourceOrder": 15,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part A Objective (CE, ME, ECE, EEE, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 7,
+        "qno": "15",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, ECE, EEE, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, ECE, EEE, MCT & MME",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1A-16",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "16",
+    "topicTag": "Unit 2",
+    "question": "The battery which is to be activated before its use is called ______________",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 7,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 6,
+    "sourceOrder": 16,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part A Objective (CE, ME, ECE, EEE, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 7,
+        "qno": "16",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, ECE, EEE, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, ECE, EEE, MCT & MME",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1A-17",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "17",
+    "topicTag": "Unit 2",
+    "question": "The fuel cell that operates around 1000°C is ______________",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 7,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 6,
+    "sourceOrder": 17,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part A Objective (CE, ME, ECE, EEE, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 7,
+        "qno": "17",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, ECE, EEE, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, ECE, EEE, MCT & MME",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1A-18",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "18",
+    "topicTag": "Unit 2",
+    "question": "In Li-ion battery, LiCoO2 is used as Anode. (True / False)",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 7,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 6,
+    "sourceOrder": 18,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part A Objective (CE, ME, ECE, EEE, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 7,
+        "qno": "18",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, ECE, EEE, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, ECE, EEE, MCT & MME",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1A-19",
+    "subjectId": "EC",
+    "chapter": 3,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "19",
+    "topicTag": "Unit 3",
+    "question": "Cotton and jute are the examples of ______________ polymers",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 7,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 6,
+    "sourceOrder": 19,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part A Objective (CE, ME, ECE, EEE, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 7,
+        "qno": "19",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, ECE, EEE, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, ECE, EEE, MCT & MME",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1A-20",
+    "subjectId": "EC",
+    "chapter": 3,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "20",
+    "topicTag": "Unit 3",
+    "question": "The arrangement of functional groups on the same side of asymmetric carbons is called ______________ polymer",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 7,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 6,
+    "sourceOrder": 20,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part A Objective (CE, ME, ECE, EEE, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 7,
+        "qno": "20",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, ECE, EEE, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, ECE, EEE, MCT & MME",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1B-1-a",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "B",
+    "marks": 3,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "1.a",
+    "topicTag": "Unit 1",
+    "question": "Describe the demineralization process of softening of hard water.",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 8,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 7,
+    "sourceOrder": 1,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part B (ECE, EEE, CE, ME, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 8,
+        "qno": "1.a",
+        "marks": 3,
+        "part": "B",
+        "branch": "ECE, EEE, CE, ME, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "ECE, EEE, CE, ME, MCT & MME",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1B-1-b",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "B",
+    "marks": 2,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "1.b",
+    "topicTag": "Unit 2",
+    "question": "Explain the mechanism of electrochemical corrosion by evolution of hydrogen.",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 8,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 7,
+    "sourceOrder": 2,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part B (ECE, EEE, CE, ME, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 8,
+        "qno": "1.b",
+        "marks": 2,
+        "part": "B",
+        "branch": "ECE, EEE, CE, ME, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "ECE, EEE, CE, ME, MCT & MME",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1B-2-a",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "B",
+    "marks": 2,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "2.a",
+    "topicTag": "Unit 1",
+    "question": "How are Phosphate and Calgon conditionings used to remove scale forming substances from water?",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 8,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 7,
+    "sourceOrder": 3,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part B (ECE, EEE, CE, ME, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 8,
+        "qno": "2.a",
+        "marks": 2,
+        "part": "B",
+        "branch": "ECE, EEE, CE, ME, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "ECE, EEE, CE, ME, MCT & MME",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1B-2-b",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "B",
+    "marks": 3,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "2.b",
+    "topicTag": "Unit 2",
+    "question": "What is fuel cell. Illustrate construction and working principle of Methanol-O2 fuel cell.",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 8,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 7,
+    "sourceOrder": 4,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part B (ECE, EEE, CE, ME, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 8,
+        "qno": "2.b",
+        "marks": 3,
+        "part": "B",
+        "branch": "ECE, EEE, CE, ME, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "ECE, EEE, CE, ME, MCT & MME",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1B-3-a",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "B",
+    "marks": 3,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "3.a",
+    "topicTag": "Unit 1",
+    "question": "How scales are formed? What are their disadvantages?",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 8,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 7,
+    "sourceOrder": 5,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part B (ECE, EEE, CE, ME, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 8,
+        "qno": "3.a",
+        "marks": 3,
+        "part": "B",
+        "branch": "ECE, EEE, CE, ME, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "ECE, EEE, CE, ME, MCT & MME",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1B-3-b",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "B",
+    "marks": 2,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "3.b",
+    "topicTag": "Unit 2",
+    "question": "Define corrosion. Explain the oxidation corrosion.",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 8,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 7,
+    "sourceOrder": 6,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part B (ECE, EEE, CE, ME, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 8,
+        "qno": "3.b",
+        "marks": 2,
+        "part": "B",
+        "branch": "ECE, EEE, CE, ME, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "ECE, EEE, CE, ME, MCT & MME",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1B-4-a",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "B",
+    "marks": 3,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "4.a",
+    "topicTag": "Unit 2",
+    "question": "Explain working principle of Li-ion battery. What are the chemical reactions involved in it.",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 8,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 7,
+    "sourceOrder": 7,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part B (ECE, EEE, CE, ME, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 8,
+        "qno": "4.a",
+        "marks": 3,
+        "part": "B",
+        "branch": "ECE, EEE, CE, ME, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "ECE, EEE, CE, ME, MCT & MME",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1B-4-b",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "B",
+    "marks": 2,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "4.b",
+    "topicTag": "Unit 1",
+    "question": "Calculate the temporary and permanent hardness of water sample containing the following salts. 16.2 mg/L of Ca(HCO3)2, 22 mg/L of CaCl2, 12.0 mg/L of MgSO4 and 13.6 mg/L of CaSO4.",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 8,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 7,
+    "sourceOrder": 8,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part B (ECE, EEE, CE, ME, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 8,
+        "qno": "4.b",
+        "marks": 2,
+        "part": "B",
+        "branch": "ECE, EEE, CE, ME, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "ECE, EEE, CE, ME, MCT & MME",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1B-5-a",
+    "subjectId": "EC",
+    "chapter": 3,
+    "part": "B",
+    "marks": 3,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "5.a",
+    "topicTag": "Unit 3",
+    "question": "Define the following terms i) Functionality ii) Copolymer iii) Homopolymer with an examples.",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 8,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 7,
+    "sourceOrder": 9,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part B (ECE, EEE, CE, ME, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 8,
+        "qno": "5.a",
+        "marks": 3,
+        "part": "B",
+        "branch": "ECE, EEE, CE, ME, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "ECE, EEE, CE, ME, MCT & MME",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1B-5-b",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "B",
+    "marks": 2,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "5.b",
+    "topicTag": "Unit 1",
+    "question": "Explain the disinfection of water by chlorination method.",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 8,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 7,
+    "sourceOrder": 10,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part B (ECE, EEE, CE, ME, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 8,
+        "qno": "5.b",
+        "marks": 2,
+        "part": "B",
+        "branch": "ECE, EEE, CE, ME, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "ECE, EEE, CE, ME, MCT & MME",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1B-6-a",
+    "subjectId": "EC",
+    "chapter": 3,
+    "part": "B",
+    "marks": 3,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "6.a",
+    "topicTag": "Unit 3",
+    "question": "Differentiate between addition and condensation polymers. Give two examples for each.",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 8,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 7,
+    "sourceOrder": 11,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part B (ECE, EEE, CE, ME, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 8,
+        "qno": "6.a",
+        "marks": 3,
+        "part": "B",
+        "branch": "ECE, EEE, CE, ME, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "ECE, EEE, CE, ME, MCT & MME",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2024-APR-MID1B-6-b",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "B",
+    "marks": 2,
+    "years": [
+      2024
+    ],
+    "frequency": 1,
+    "questionNumber": "6.b",
+    "topicTag": "Unit 2",
+    "question": "i) How does a fuel cell differ from a battery?\nii) How solar cells are advantageous compared to traditional fuels?",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 16/04/2024 AN",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 8,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 7,
+    "sourceOrder": 12,
+    "appearances": [
+      {
+        "year": 2024,
+        "month": 4,
+        "session": "Mid-Term I Apr 2024",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Apr 2024 Part B (ECE, EEE, CE, ME, MCT, MME)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 16/04/2024 AN",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 8,
+        "qno": "6.b",
+        "marks": 2,
+        "part": "B",
+        "branch": "ECE, EEE, CE, ME, MCT & MME",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "ECE, EEE, CE, ME, MCT & MME",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1B-1-a",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "B",
+    "marks": 3,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "1.a",
+    "topicTag": "Unit 1",
+    "question": "Describe the Ion Exchange process of softening of water with a neat Diagram.",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 1,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 8,
+    "sourceOrder": 1,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part B (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 1,
+        "qno": "1.a",
+        "marks": 3,
+        "part": "B",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1B-1-b",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "B",
+    "marks": 2,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "1.b",
+    "topicTag": "Unit 2",
+    "question": "Explain the construction and working of Lithium-ion battery. How this battery is more advanced than all the batteries?",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 1,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 8,
+    "sourceOrder": 2,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part B (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 1,
+        "qno": "1.b",
+        "marks": 2,
+        "part": "B",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1B-2-a",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "B",
+    "marks": 3,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "2.a",
+    "topicTag": "Unit 1",
+    "question": "What are scale and sludge? Discuss the consequences of their formation in boilers and mention their preventions.",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 1,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 8,
+    "sourceOrder": 3,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part B (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 1,
+        "qno": "2.a",
+        "marks": 3,
+        "part": "B",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1B-2-b",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "B",
+    "marks": 2,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "2.b",
+    "topicTag": "Unit 2",
+    "question": "What are Solar cells? Describe the construction and function of solar cell. Give the importance at present scenario.",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 1,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 8,
+    "sourceOrder": 4,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part B (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 1,
+        "qno": "2.b",
+        "marks": 2,
+        "part": "B",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1B-3-a",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "B",
+    "marks": 2,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "3.a",
+    "topicTag": "Unit 1",
+    "question": "Discuss the principle and working of reverse osmosis. Enlist the advantages and limitations",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 1,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 8,
+    "sourceOrder": 5,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part B (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 1,
+        "qno": "3.a",
+        "marks": 2,
+        "part": "B",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1B-3-b",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "B",
+    "marks": 3,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "3.b",
+    "topicTag": "Unit 2",
+    "question": "Describe the mechanism involved in Electrochemical Corrosion by evolution of Hydrogen.",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 1,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 8,
+    "sourceOrder": 6,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part B (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 1,
+        "qno": "3.b",
+        "marks": 3,
+        "part": "B",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1B-4-a",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "B",
+    "marks": 3,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "4.a",
+    "topicTag": "Unit 2",
+    "question": "Write the principle of cathodic protection and discuss sacrificial anodic method along with its advantages",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 1,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 8,
+    "sourceOrder": 7,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part B (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 1,
+        "qno": "4.a",
+        "marks": 3,
+        "part": "B",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1B-4-b",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "B",
+    "marks": 2,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "4.b",
+    "topicTag": "Unit 1",
+    "question": "Calculate the temporary and permanent hardness of water when the following dissolved salts are present per litre: Ca(HCO3)2 = 162mg, Mg(HCO3)2 = 73 mg, CaCl2 = 222 mg, MgCl2 = 9.5 mg, CaSO4 = 13.6mg and NaCl = 100 mg.",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 1,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 8,
+    "sourceOrder": 8,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part B (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 1,
+        "qno": "4.b",
+        "marks": 2,
+        "part": "B",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1B-5-a",
+    "subjectId": "EC",
+    "chapter": 3,
+    "part": "B",
+    "marks": 3,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "5.a",
+    "topicTag": "Unit 3",
+    "question": "Write the classification of polymers with suitable examples",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 1,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 8,
+    "sourceOrder": 9,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part B (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 1,
+        "qno": "5.a",
+        "marks": 3,
+        "part": "B",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1B-5-b",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "B",
+    "marks": 2,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "5.b",
+    "topicTag": "Unit 1",
+    "question": "Explain the various steps involved in the treatment of potable water.",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 1,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 8,
+    "sourceOrder": 10,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part B (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 1,
+        "qno": "5.b",
+        "marks": 2,
+        "part": "B",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1B-6-a",
+    "subjectId": "EC",
+    "chapter": 3,
+    "part": "B",
+    "marks": 3,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "6.a",
+    "topicTag": "Unit 3",
+    "question": "Differentiate between Thermoplastics and Thermoset Resins.",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 1,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 8,
+    "sourceOrder": 11,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part B (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 1,
+        "qno": "6.a",
+        "marks": 3,
+        "part": "B",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1B-6-b",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "B",
+    "marks": 2,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "6.b",
+    "topicTag": "Unit 2",
+    "question": "What are fuel cells? Give the construction and working of Methanol-O2 fuel cell",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 1,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 8,
+    "sourceOrder": 12,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part B (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part B Descriptive), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 1,
+        "qno": "6.b",
+        "marks": 2,
+        "part": "B",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1A-1",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "1",
+    "topicTag": "Unit 1",
+    "question": "Exhausted Cationic exchange resin can be regenerated by --------------\n(a) dil. HCl  (b) dil. NaCl  (c) dil. NaOH  (d) NH4OH",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 2,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 9,
+    "sourceOrder": 1,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part A Objective (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 2,
+        "qno": "1",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1A-2",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "2",
+    "topicTag": "Unit 1",
+    "question": "Chemical name of Calgon is\n(a) sodium meta phosphate  (b) sodium hexa meta phosphate  (c) sodium silicate  (d) calcium phosphate",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 2,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 9,
+    "sourceOrder": 2,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part A Objective (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 2,
+        "qno": "2",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1A-3",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "3",
+    "topicTag": "Unit 1",
+    "question": "Which of the following is not a boiler trouble\n(a) Priming  (b) Foaming  (c) Galvanization  (d) Caustic embrittlement",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 2,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 9,
+    "sourceOrder": 3,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part A Objective (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 2,
+        "qno": "3",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1A-4",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "4",
+    "topicTag": "Unit 1",
+    "question": "Which of the following method is not a treatment of boiler feed water\n(a) Calgon method  (b) Phosphate method  (c) Ion exchange method  (d) Demineralization",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 2,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 9,
+    "sourceOrder": 4,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part A Objective (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 2,
+        "qno": "4",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1A-5",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "5",
+    "topicTag": "Unit 2",
+    "question": "The electrolyte used in Lithium-ion battery is\n(a) KOH  (b) SOCl2  (c) LiBF4  (d) Polyethylene",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 2,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 9,
+    "sourceOrder": 5,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part A Objective (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 2,
+        "qno": "5",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1A-6",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "6",
+    "topicTag": "Unit 2",
+    "question": "Which of the following material is used as cathode in Zn-Air battery?\n(a) Zn  (b) Graphite  (c) Pt  (d) ZrO",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 2,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 9,
+    "sourceOrder": 6,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part A Objective (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 2,
+        "qno": "6",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1A-7",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "7",
+    "topicTag": "Unit 2",
+    "question": "According to the Electrochemical corrosion, corrosion takes place.\n(a) At Anode  (b) At Cathode  (c) Near to cathode  (d) Exactly between anode and cathode",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 2,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 9,
+    "sourceOrder": 7,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part A Objective (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 2,
+        "qno": "7",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1A-8",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "8",
+    "topicTag": "Unit 2",
+    "question": "Which of the following is not an example of Wet corrosion?\n(a) Galvanic corrosion  (b) Oxidation corrosion  (c) Pitting corrosion  (d) Stress corrosion",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 2,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 9,
+    "sourceOrder": 8,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part A Objective (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 2,
+        "qno": "8",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1A-9",
+    "subjectId": "EC",
+    "chapter": 3,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "9",
+    "topicTag": "Unit 3",
+    "question": "Which of the following is not a Natural polymer\n(a) Starch  (b) Nylon  (c) Silk  (d) Cis polyisoprene",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 2,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 9,
+    "sourceOrder": 9,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part A Objective (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 2,
+        "qno": "9",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1A-10",
+    "subjectId": "EC",
+    "chapter": 3,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "10",
+    "topicTag": "Unit 3",
+    "question": "Which one of the following polymer is an example of thermosetting plastic\n(a) PVC  (b) BUNA-N  (c) Polyethylene  (d) Bakelite",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 2,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 9,
+    "sourceOrder": 10,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part A Objective (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 2,
+        "qno": "10",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1A-11",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "11",
+    "topicTag": "Unit 1",
+    "question": "Acceptable pH range for drinking water is ......................",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 2,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 9,
+    "sourceOrder": 11,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part A Objective (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 2,
+        "qno": "11",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1A-12",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "12",
+    "topicTag": "Unit 1",
+    "question": "Match the following:\nList-I:\n  (i) Scale   (ii) Caustic embrittlement   (iii) Boiler corrosion   (iv) Sludge\nList-II:\n  (A) NaOH   (B) MgCl2   (C) CaSO4   (D) CO2\nThe correct answer is (i) (ii) (iii) (iv):\n  (a) (B) (C) (D) (A)\n  (b) (C) (D) (A) (B)\n  (c) (D) (B) (A) (C)\n  (d) (C) (A) (D) (B)",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 2,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 9,
+    "sourceOrder": 12,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part A Objective (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 2,
+        "qno": "12",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1A-13",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "13",
+    "topicTag": "Unit 1",
+    "question": "1°Fr = 1 part of CaCO3 equivalent hardness in 10^5 parts of water .....True/False",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 3,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 9,
+    "sourceOrder": 13,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part A Objective (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 3,
+        "qno": "13",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1A-14",
+    "subjectId": "EC",
+    "chapter": 1,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "14",
+    "topicTag": "Unit 1",
+    "question": "..................is powerful disinfectant in chlorination of municipal water treatment method.",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 3,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 9,
+    "sourceOrder": 14,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part A Objective (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 3,
+        "qno": "14",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1A-15",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "15",
+    "topicTag": "Unit 2",
+    "question": "Solid oxide fuel cells operate at the temperature around 1000°C....True/False",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 3,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 9,
+    "sourceOrder": 15,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part A Objective (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 3,
+        "qno": "15",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1A-16",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "16",
+    "topicTag": "Unit 2",
+    "question": "Match the following:\nList-I:\n  (i) Li-ion battery   (ii) CH3OH-O2 fuel cell   (iii) Solid oxide fuel cell   (iv) Zinc-Air battery\nList-II:\n  (A) Ceramic   (B) KOH   (C) LiPF6   (D) Sulfuric acid\nThe correct answer is (i) (ii) (iii) (iv):\n  (a) (B) (C) (D) (A)\n  (b) (C) (D) (A) (B)\n  (c) (D) (B) (A) (C)\n  (d) (C) (A) (B) (D)",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 3,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 9,
+    "sourceOrder": 16,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part A Objective (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 3,
+        "qno": "16",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1A-17",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "17",
+    "topicTag": "Unit 2",
+    "question": "Water line corrosion is not an example of Differential aeration corrosion.........True/False",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 3,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 9,
+    "sourceOrder": 17,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part A Objective (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 3,
+        "qno": "17",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1A-18",
+    "subjectId": "EC",
+    "chapter": 2,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "18",
+    "topicTag": "Unit 2",
+    "question": "Match the following:\nList-I:\n  (i) Sacrificial anodic method   (ii) Galvanic Corrosion   (iii) Concentration cell corrosion   (iv) Pitting\nList-II:\n  (A) A metal partly immersed in a neutral solution   (B) Localized and accelerated corrosion   (C) Protection of underground cables/ pipelines   (D) A steel screw in brass marine hardware\nThe correct answer is (i) (ii) (iii) (iv):\n  (a) (B) (C) (D) (A)\n  (b) (A) (C) (B) (D)\n  (c) (C) (D) (A) (B)\n  (d) (C) (A) (B) (D)",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 3,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 9,
+    "sourceOrder": 18,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part A Objective (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 3,
+        "qno": "18",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1A-19",
+    "subjectId": "EC",
+    "chapter": 3,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "19",
+    "topicTag": "Unit 3",
+    "question": "The functionality of Vinyl chloride is.....................",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 3,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 9,
+    "sourceOrder": 19,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part A Objective (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 3,
+        "qno": "19",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-JUN-MID1A-20",
+    "subjectId": "EC",
+    "chapter": 3,
+    "part": "A",
+    "marks": 0.5,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "20",
+    "topicTag": "Unit 3",
+    "question": "Polyethylene and Teflon are an example of homopolymers..........................True/False",
+    "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+    "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+    "pageNumber": 3,
+    "semester": "II",
+    "examType": "Mid-Term I",
+    "regulation": "MR-22",
+    "paperOrder": 9,
+    "sourceOrder": 20,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 6,
+        "session": "Mid-Term I Jun 2023",
+        "examType": "Mid-Term I",
+        "semester": "II",
+        "label": "Mid-I Jun 2023 Part A Objective (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination I (Part A Objective), 14/06/2023",
+        "driveFileId": "1ft9p1hE5rQYpCTSiHCRi7bLas3AreDdy",
+        "page": 3,
+        "qno": "20",
+        "marks": 0.5,
+        "part": "A",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
+  },
+{
+    "id": "EC-2023-AUG-MID2B-1-a",
+    "subjectId": "EC",
+    "chapter": 3,
+    "part": "B",
+    "marks": 3,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "1.a",
+    "topicTag": "Unit 3",
+    "question": "Illustrate the preparation, properties, and applications of Bakelite.",
+    "paperName": "B.Tech. II Semester Mid-Term Examination II (Part B Descriptive), 16/08/2023 FN",
+    "driveFileId": "171HVzOUHejmi1V7cSb8khdhwD_iQsJOu",
+    "pageNumber": 1,
+    "semester": "II",
+    "examType": "Mid-Term II",
+    "regulation": "MR-22",
+    "paperOrder": 10,
+    "sourceOrder": 1,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 8,
+        "session": "Mid-Term II Aug 2023",
+        "examType": "Mid-Term II",
+        "semester": "II",
+        "label": "Mid-II Aug 2023 Part B (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination II (Part B Descriptive), 16/08/2023 FN",
+        "driveFileId": "171HVzOUHejmi1V7cSb8khdhwD_iQsJOu",
+        "page": 1,
+        "qno": "1.a",
+        "marks": 3,
+        "part": "B",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-AUG-MID2B-1-b",
+    "subjectId": "EC",
+    "chapter": 4,
+    "part": "B",
+    "marks": 2,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "1.b",
+    "topicTag": "Unit 4",
+    "question": "Distinguish between petrol knock and diesel knock.",
+    "paperName": "B.Tech. II Semester Mid-Term Examination II (Part B Descriptive), 16/08/2023 FN",
+    "driveFileId": "171HVzOUHejmi1V7cSb8khdhwD_iQsJOu",
+    "pageNumber": 1,
+    "semester": "II",
+    "examType": "Mid-Term II",
+    "regulation": "MR-22",
+    "paperOrder": 10,
+    "sourceOrder": 2,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 8,
+        "session": "Mid-Term II Aug 2023",
+        "examType": "Mid-Term II",
+        "semester": "II",
+        "label": "Mid-II Aug 2023 Part B (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination II (Part B Descriptive), 16/08/2023 FN",
+        "driveFileId": "171HVzOUHejmi1V7cSb8khdhwD_iQsJOu",
+        "page": 1,
+        "qno": "1.b",
+        "marks": 2,
+        "part": "B",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-AUG-MID2B-2-a",
+    "subjectId": "EC",
+    "chapter": 3,
+    "part": "B",
+    "marks": 3,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "2.a",
+    "topicTag": "Unit 3",
+    "question": "Justify that biodegradable polymers are ecofriendly. How is polylactic acid prepared? Mention its applications.",
+    "paperName": "B.Tech. II Semester Mid-Term Examination II (Part B Descriptive), 16/08/2023 FN",
+    "driveFileId": "171HVzOUHejmi1V7cSb8khdhwD_iQsJOu",
+    "pageNumber": 1,
+    "semester": "II",
+    "examType": "Mid-Term II",
+    "regulation": "MR-22",
+    "paperOrder": 10,
+    "sourceOrder": 3,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 8,
+        "session": "Mid-Term II Aug 2023",
+        "examType": "Mid-Term II",
+        "semester": "II",
+        "label": "Mid-II Aug 2023 Part B (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination II (Part B Descriptive), 16/08/2023 FN",
+        "driveFileId": "171HVzOUHejmi1V7cSb8khdhwD_iQsJOu",
+        "page": 1,
+        "qno": "2.a",
+        "marks": 3,
+        "part": "B",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-AUG-MID2B-2-b",
+    "subjectId": "EC",
+    "chapter": 5,
+    "part": "B",
+    "marks": 2,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "2.b",
+    "topicTag": "Unit 5",
+    "question": "What is a lubricant? Give the characteristic features of a good lubricant.",
+    "paperName": "B.Tech. II Semester Mid-Term Examination II (Part B Descriptive), 16/08/2023 FN",
+    "driveFileId": "171HVzOUHejmi1V7cSb8khdhwD_iQsJOu",
+    "pageNumber": 1,
+    "semester": "II",
+    "examType": "Mid-Term II",
+    "regulation": "MR-22",
+    "paperOrder": 10,
+    "sourceOrder": 4,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 8,
+        "session": "Mid-Term II Aug 2023",
+        "examType": "Mid-Term II",
+        "semester": "II",
+        "label": "Mid-II Aug 2023 Part B (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination II (Part B Descriptive), 16/08/2023 FN",
+        "driveFileId": "171HVzOUHejmi1V7cSb8khdhwD_iQsJOu",
+        "page": 1,
+        "qno": "2.b",
+        "marks": 2,
+        "part": "B",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-AUG-MID2B-3-a",
+    "subjectId": "EC",
+    "chapter": 4,
+    "part": "B",
+    "marks": 3,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "3.a",
+    "topicTag": "Unit 4",
+    "question": "How do you determine carbon and hydrogen content of coal by ultimate analysis? Give its significance.",
+    "paperName": "B.Tech. II Semester Mid-Term Examination II (Part B Descriptive), 16/08/2023 FN",
+    "driveFileId": "171HVzOUHejmi1V7cSb8khdhwD_iQsJOu",
+    "pageNumber": 1,
+    "semester": "II",
+    "examType": "Mid-Term II",
+    "regulation": "MR-22",
+    "paperOrder": 10,
+    "sourceOrder": 5,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 8,
+        "session": "Mid-Term II Aug 2023",
+        "examType": "Mid-Term II",
+        "semester": "II",
+        "label": "Mid-II Aug 2023 Part B (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination II (Part B Descriptive), 16/08/2023 FN",
+        "driveFileId": "171HVzOUHejmi1V7cSb8khdhwD_iQsJOu",
+        "page": 1,
+        "qno": "3.a",
+        "marks": 3,
+        "part": "B",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-AUG-MID2B-3-b",
+    "subjectId": "EC",
+    "chapter": 5,
+    "part": "B",
+    "marks": 2,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "3.b",
+    "topicTag": "Unit 5",
+    "question": "Mention important properties of refractories and give its applications.",
+    "paperName": "B.Tech. II Semester Mid-Term Examination II (Part B Descriptive), 16/08/2023 FN",
+    "driveFileId": "171HVzOUHejmi1V7cSb8khdhwD_iQsJOu",
+    "pageNumber": 1,
+    "semester": "II",
+    "examType": "Mid-Term II",
+    "regulation": "MR-22",
+    "paperOrder": 10,
+    "sourceOrder": 6,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 8,
+        "session": "Mid-Term II Aug 2023",
+        "examType": "Mid-Term II",
+        "semester": "II",
+        "label": "Mid-II Aug 2023 Part B (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination II (Part B Descriptive), 16/08/2023 FN",
+        "driveFileId": "171HVzOUHejmi1V7cSb8khdhwD_iQsJOu",
+        "page": 1,
+        "qno": "3.b",
+        "marks": 2,
+        "part": "B",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-AUG-MID2B-4-a",
+    "subjectId": "EC",
+    "chapter": 4,
+    "part": "B",
+    "marks": 3,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "4.a",
+    "topicTag": "Unit 4",
+    "question": "Describe Fischer Tropsch's method for synthesizing petrol.",
+    "paperName": "B.Tech. II Semester Mid-Term Examination II (Part B Descriptive), 16/08/2023 FN",
+    "driveFileId": "171HVzOUHejmi1V7cSb8khdhwD_iQsJOu",
+    "pageNumber": 1,
+    "semester": "II",
+    "examType": "Mid-Term II",
+    "regulation": "MR-22",
+    "paperOrder": 10,
+    "sourceOrder": 7,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 8,
+        "session": "Mid-Term II Aug 2023",
+        "examType": "Mid-Term II",
+        "semester": "II",
+        "label": "Mid-II Aug 2023 Part B (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination II (Part B Descriptive), 16/08/2023 FN",
+        "driveFileId": "171HVzOUHejmi1V7cSb8khdhwD_iQsJOu",
+        "page": 1,
+        "qno": "4.a",
+        "marks": 3,
+        "part": "B",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-AUG-MID2B-4-b",
+    "subjectId": "EC",
+    "chapter": 5,
+    "part": "B",
+    "marks": 2,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "4.b",
+    "topicTag": "Unit 5",
+    "question": "Give the composition of Portland cement.",
+    "paperName": "B.Tech. II Semester Mid-Term Examination II (Part B Descriptive), 16/08/2023 FN",
+    "driveFileId": "171HVzOUHejmi1V7cSb8khdhwD_iQsJOu",
+    "pageNumber": 1,
+    "semester": "II",
+    "examType": "Mid-Term II",
+    "regulation": "MR-22",
+    "paperOrder": 10,
+    "sourceOrder": 8,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 8,
+        "session": "Mid-Term II Aug 2023",
+        "examType": "Mid-Term II",
+        "semester": "II",
+        "label": "Mid-II Aug 2023 Part B (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination II (Part B Descriptive), 16/08/2023 FN",
+        "driveFileId": "171HVzOUHejmi1V7cSb8khdhwD_iQsJOu",
+        "page": 1,
+        "qno": "4.b",
+        "marks": 2,
+        "part": "B",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-AUG-MID2B-5-a",
+    "subjectId": "EC",
+    "chapter": 5,
+    "part": "B",
+    "marks": 3,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "5.a",
+    "topicTag": "Unit 5",
+    "question": "Describe the process of setting and hardening of cement along with chemical reactions.",
+    "paperName": "B.Tech. II Semester Mid-Term Examination II (Part B Descriptive), 16/08/2023 FN",
+    "driveFileId": "171HVzOUHejmi1V7cSb8khdhwD_iQsJOu",
+    "pageNumber": 1,
+    "semester": "II",
+    "examType": "Mid-Term II",
+    "regulation": "MR-22",
+    "paperOrder": 10,
+    "sourceOrder": 9,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 8,
+        "session": "Mid-Term II Aug 2023",
+        "examType": "Mid-Term II",
+        "semester": "II",
+        "label": "Mid-II Aug 2023 Part B (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination II (Part B Descriptive), 16/08/2023 FN",
+        "driveFileId": "171HVzOUHejmi1V7cSb8khdhwD_iQsJOu",
+        "page": 1,
+        "qno": "5.a",
+        "marks": 3,
+        "part": "B",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-AUG-MID2B-5-b",
+    "subjectId": "EC",
+    "chapter": 4,
+    "part": "B",
+    "marks": 2,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "5.b",
+    "topicTag": "Unit 4",
+    "question": "What is catalytic cracking? List out its advantages.",
+    "paperName": "B.Tech. II Semester Mid-Term Examination II (Part B Descriptive), 16/08/2023 FN",
+    "driveFileId": "171HVzOUHejmi1V7cSb8khdhwD_iQsJOu",
+    "pageNumber": 1,
+    "semester": "II",
+    "examType": "Mid-Term II",
+    "regulation": "MR-22",
+    "paperOrder": 10,
+    "sourceOrder": 10,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 8,
+        "session": "Mid-Term II Aug 2023",
+        "examType": "Mid-Term II",
+        "semester": "II",
+        "label": "Mid-II Aug 2023 Part B (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination II (Part B Descriptive), 16/08/2023 FN",
+        "driveFileId": "171HVzOUHejmi1V7cSb8khdhwD_iQsJOu",
+        "page": 1,
+        "qno": "5.b",
+        "marks": 2,
+        "part": "B",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-AUG-MID2B-6-a",
+    "subjectId": "EC",
+    "chapter": 5,
+    "part": "B",
+    "marks": 3,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "6.a",
+    "topicTag": "Unit 5",
+    "question": "What are smart materials? Give the engineering applications of shape memory polymers.",
+    "paperName": "B.Tech. II Semester Mid-Term Examination II (Part B Descriptive), 16/08/2023 FN",
+    "driveFileId": "171HVzOUHejmi1V7cSb8khdhwD_iQsJOu",
+    "pageNumber": 1,
+    "semester": "II",
+    "examType": "Mid-Term II",
+    "regulation": "MR-22",
+    "paperOrder": 10,
+    "sourceOrder": 11,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 8,
+        "session": "Mid-Term II Aug 2023",
+        "examType": "Mid-Term II",
+        "semester": "II",
+        "label": "Mid-II Aug 2023 Part B (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination II (Part B Descriptive), 16/08/2023 FN",
+        "driveFileId": "171HVzOUHejmi1V7cSb8khdhwD_iQsJOu",
+        "page": 1,
+        "qno": "6.a",
+        "marks": 3,
+        "part": "B",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+  },
+{
+    "id": "EC-2023-AUG-MID2B-6-b",
+    "subjectId": "EC",
+    "chapter": 4,
+    "part": "B",
+    "marks": 2,
+    "years": [
+      2023
+    ],
+    "frequency": 1,
+    "questionNumber": "6.b",
+    "topicTag": "Unit 4",
+    "question": "Calculate gross and net calorific value of a coal sample having the following compositions using Dulong's formula:\nC = 75%; H = 5.2%; O = 12.1%; N = 3.2%; S = 4.5%.\nLatent Heat of Steam is 587 cal/g.",
+    "paperName": "B.Tech. II Semester Mid-Term Examination II (Part B Descriptive), 16/08/2023 FN",
+    "driveFileId": "171HVzOUHejmi1V7cSb8khdhwD_iQsJOu",
+    "pageNumber": 1,
+    "semester": "II",
+    "examType": "Mid-Term II",
+    "regulation": "MR-22",
+    "paperOrder": 10,
+    "sourceOrder": 12,
+    "appearances": [
+      {
+        "year": 2023,
+        "month": 8,
+        "session": "Mid-Term II Aug 2023",
+        "examType": "Mid-Term II",
+        "semester": "II",
+        "label": "Mid-II Aug 2023 Part B (CE, ME, MCT, MME, EEE, ECE)",
+        "paperName": "B.Tech. II Semester Mid-Term Examination II (Part B Descriptive), 16/08/2023 FN",
+        "driveFileId": "171HVzOUHejmi1V7cSb8khdhwD_iQsJOu",
+        "page": 1,
+        "qno": "6.b",
+        "marks": 2,
+        "part": "B",
+        "branch": "CE, ME, MCT, MME, EEE & ECE",
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
+      }
+    ],
+    "branch": "CE, ME, MCT, MME, EEE & ECE",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
   },
 {
     "id": "EC-2024-MID2-1-a",
@@ -379744,7 +385788,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 2,
+    "paperOrder": 11,
     "sourceOrder": 1,
     "appearances": [
       {
@@ -379761,10 +385805,12 @@ const QUESTIONS_DATABASE = [
         "marks": 3,
         "part": "B",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
   },
 {
     "id": "EC-2024-MID2-1-b",
@@ -379785,7 +385831,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 2,
+    "paperOrder": 11,
     "sourceOrder": 2,
     "appearances": [
       {
@@ -379802,10 +385848,12 @@ const QUESTIONS_DATABASE = [
         "marks": 2,
         "part": "B",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
   },
 {
     "id": "EC-2024-MID2-2-a",
@@ -379826,7 +385874,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 2,
+    "paperOrder": 11,
     "sourceOrder": 3,
     "appearances": [
       {
@@ -379843,10 +385891,12 @@ const QUESTIONS_DATABASE = [
         "marks": 3,
         "part": "B",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
   },
 {
     "id": "EC-2024-MID2-2-b",
@@ -379867,7 +385917,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 2,
+    "paperOrder": 11,
     "sourceOrder": 4,
     "appearances": [
       {
@@ -379884,10 +385934,12 @@ const QUESTIONS_DATABASE = [
         "marks": 2,
         "part": "B",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
   },
 {
     "id": "EC-2024-MID2-3-a",
@@ -379908,7 +385960,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 2,
+    "paperOrder": 11,
     "sourceOrder": 5,
     "appearances": [
       {
@@ -379925,10 +385977,12 @@ const QUESTIONS_DATABASE = [
         "marks": 3,
         "part": "B",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
   },
 {
     "id": "EC-2024-MID2-3-b",
@@ -379949,7 +386003,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 2,
+    "paperOrder": 11,
     "sourceOrder": 6,
     "appearances": [
       {
@@ -379966,10 +386020,12 @@ const QUESTIONS_DATABASE = [
         "marks": 2,
         "part": "B",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
   },
 {
     "id": "EC-2024-MID2-4-a",
@@ -379990,7 +386046,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 2,
+    "paperOrder": 11,
     "sourceOrder": 7,
     "appearances": [
       {
@@ -380007,10 +386063,12 @@ const QUESTIONS_DATABASE = [
         "marks": 3,
         "part": "B",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
   },
 {
     "id": "EC-2024-MID2-4-b",
@@ -380031,7 +386089,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 2,
+    "paperOrder": 11,
     "sourceOrder": 8,
     "appearances": [
       {
@@ -380048,10 +386106,12 @@ const QUESTIONS_DATABASE = [
         "marks": 2,
         "part": "B",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
   },
 {
     "id": "EC-2024-MID2-5-a",
@@ -380072,7 +386132,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 2,
+    "paperOrder": 11,
     "sourceOrder": 9,
     "appearances": [
       {
@@ -380089,10 +386149,12 @@ const QUESTIONS_DATABASE = [
         "marks": 3,
         "part": "B",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
   },
 {
     "id": "EC-2024-MID2-5-b",
@@ -380113,7 +386175,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 2,
+    "paperOrder": 11,
     "sourceOrder": 10,
     "appearances": [
       {
@@ -380130,10 +386192,12 @@ const QUESTIONS_DATABASE = [
         "marks": 2,
         "part": "B",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
   },
 {
     "id": "EC-2024-MID2-6-a",
@@ -380154,7 +386218,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 2,
+    "paperOrder": 11,
     "sourceOrder": 11,
     "appearances": [
       {
@@ -380171,10 +386235,12 @@ const QUESTIONS_DATABASE = [
         "marks": 3,
         "part": "B",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
   },
 {
     "id": "EC-2024-MID2-6-b",
@@ -380195,7 +386261,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 2,
+    "paperOrder": 11,
     "sourceOrder": 12,
     "appearances": [
       {
@@ -380212,10 +386278,12 @@ const QUESTIONS_DATABASE = [
         "marks": 2,
         "part": "B",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer any FOUR full questions (4 × 5M = 20 Marks)"
   },
 {
     "id": "EC-2025-END-1-a",
@@ -380236,7 +386304,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 3,
+    "paperOrder": 12,
     "sourceOrder": 1,
     "appearances": [
       {
@@ -380279,7 +386347,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 3,
+    "paperOrder": 12,
     "sourceOrder": 2,
     "appearances": [
       {
@@ -380322,7 +386390,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 3,
+    "paperOrder": 12,
     "sourceOrder": 3,
     "appearances": [
       {
@@ -380365,7 +386433,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 3,
+    "paperOrder": 12,
     "sourceOrder": 4,
     "appearances": [
       {
@@ -380408,7 +386476,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 3,
+    "paperOrder": 12,
     "sourceOrder": 5,
     "appearances": [
       {
@@ -380451,7 +386519,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 3,
+    "paperOrder": 12,
     "sourceOrder": 6,
     "appearances": [
       {
@@ -380494,7 +386562,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 3,
+    "paperOrder": 12,
     "sourceOrder": 7,
     "appearances": [
       {
@@ -380537,7 +386605,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 3,
+    "paperOrder": 12,
     "sourceOrder": 8,
     "appearances": [
       {
@@ -380580,7 +386648,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 3,
+    "paperOrder": 12,
     "sourceOrder": 9,
     "appearances": [
       {
@@ -380623,7 +386691,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 3,
+    "paperOrder": 12,
     "sourceOrder": 10,
     "appearances": [
       {
@@ -380666,7 +386734,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 3,
+    "paperOrder": 12,
     "sourceOrder": 11,
     "appearances": [
       {
@@ -380711,7 +386779,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 3,
+    "paperOrder": 12,
     "sourceOrder": 12,
     "appearances": [
       {
@@ -380756,7 +386824,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 3,
+    "paperOrder": 12,
     "sourceOrder": 13,
     "appearances": [
       {
@@ -380801,7 +386869,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 3,
+    "paperOrder": 12,
     "sourceOrder": 14,
     "appearances": [
       {
@@ -380846,7 +386914,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 3,
+    "paperOrder": 12,
     "sourceOrder": 15,
     "appearances": [
       {
@@ -380891,7 +386959,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 3,
+    "paperOrder": 12,
     "sourceOrder": 16,
     "appearances": [
       {
@@ -380936,7 +387004,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 3,
+    "paperOrder": 12,
     "sourceOrder": 17,
     "appearances": [
       {
@@ -380981,7 +387049,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 3,
+    "paperOrder": 12,
     "sourceOrder": 18,
     "appearances": [
       {
@@ -381026,7 +387094,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 3,
+    "paperOrder": 12,
     "sourceOrder": 19,
     "appearances": [
       {
@@ -381071,7 +387139,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 3,
+    "paperOrder": 12,
     "sourceOrder": 20,
     "appearances": [
       {
@@ -381116,7 +387184,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 3,
+    "paperOrder": 12,
     "sourceOrder": 21,
     "appearances": [
       {
@@ -381161,7 +387229,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 3,
+    "paperOrder": 12,
     "sourceOrder": 22,
     "appearances": [
       {
@@ -381206,7 +387274,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 3,
+    "paperOrder": 12,
     "sourceOrder": 23,
     "appearances": [
       {
@@ -381251,7 +387319,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 3,
+    "paperOrder": 12,
     "sourceOrder": 24,
     "appearances": [
       {
@@ -381296,7 +387364,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 3,
+    "paperOrder": 12,
     "sourceOrder": 25,
     "appearances": [
       {
@@ -381341,7 +387409,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 3,
+    "paperOrder": 12,
     "sourceOrder": 26,
     "appearances": [
       {
@@ -381386,7 +387454,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 3,
+    "paperOrder": 12,
     "sourceOrder": 27,
     "appearances": [
       {
@@ -381431,7 +387499,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 3,
+    "paperOrder": 12,
     "sourceOrder": 28,
     "appearances": [
       {
@@ -381476,7 +387544,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 3,
+    "paperOrder": 12,
     "sourceOrder": 29,
     "appearances": [
       {
@@ -381521,7 +387589,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 3,
+    "paperOrder": 12,
     "sourceOrder": 30,
     "appearances": [
       {
@@ -381566,7 +387634,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 13,
     "sourceOrder": 1,
     "appearances": [
       {
@@ -381583,10 +387651,12 @@ const QUESTIONS_DATABASE = [
         "marks": 0.5,
         "part": "A",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
   },
 {
     "id": "EC-2023-MID2-OBJ-2",
@@ -381607,7 +387677,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 13,
     "sourceOrder": 2,
     "appearances": [
       {
@@ -381624,10 +387694,12 @@ const QUESTIONS_DATABASE = [
         "marks": 0.5,
         "part": "A",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
   },
 {
     "id": "EC-2023-MID2-OBJ-3",
@@ -381648,7 +387720,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 13,
     "sourceOrder": 3,
     "appearances": [
       {
@@ -381665,10 +387737,12 @@ const QUESTIONS_DATABASE = [
         "marks": 0.5,
         "part": "A",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
   },
 {
     "id": "EC-2023-MID2-OBJ-4",
@@ -381689,7 +387763,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 13,
     "sourceOrder": 4,
     "appearances": [
       {
@@ -381706,10 +387780,12 @@ const QUESTIONS_DATABASE = [
         "marks": 0.5,
         "part": "A",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
   },
 {
     "id": "EC-2023-MID2-OBJ-5",
@@ -381730,7 +387806,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 13,
     "sourceOrder": 5,
     "appearances": [
       {
@@ -381747,10 +387823,12 @@ const QUESTIONS_DATABASE = [
         "marks": 0.5,
         "part": "A",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
   },
 {
     "id": "EC-2023-MID2-OBJ-6",
@@ -381771,7 +387849,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 13,
     "sourceOrder": 6,
     "appearances": [
       {
@@ -381788,10 +387866,12 @@ const QUESTIONS_DATABASE = [
         "marks": 0.5,
         "part": "A",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
   },
 {
     "id": "EC-2023-MID2-OBJ-7",
@@ -381812,7 +387892,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 13,
     "sourceOrder": 7,
     "appearances": [
       {
@@ -381829,10 +387909,12 @@ const QUESTIONS_DATABASE = [
         "marks": 0.5,
         "part": "A",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
   },
 {
     "id": "EC-2023-MID2-OBJ-8",
@@ -381853,7 +387935,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 13,
     "sourceOrder": 8,
     "appearances": [
       {
@@ -381870,10 +387952,12 @@ const QUESTIONS_DATABASE = [
         "marks": 0.5,
         "part": "A",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
   },
 {
     "id": "EC-2023-MID2-OBJ-9",
@@ -381894,7 +387978,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 13,
     "sourceOrder": 9,
     "appearances": [
       {
@@ -381911,10 +387995,12 @@ const QUESTIONS_DATABASE = [
         "marks": 0.5,
         "part": "A",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
   },
 {
     "id": "EC-2023-MID2-OBJ-10",
@@ -381935,7 +388021,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 13,
     "sourceOrder": 10,
     "appearances": [
       {
@@ -381952,10 +388038,12 @@ const QUESTIONS_DATABASE = [
         "marks": 0.5,
         "part": "A",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
   },
 {
     "id": "EC-2023-MID2-OBJ-11",
@@ -381976,7 +388064,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 13,
     "sourceOrder": 11,
     "appearances": [
       {
@@ -381993,10 +388081,12 @@ const QUESTIONS_DATABASE = [
         "marks": 0.5,
         "part": "A",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
   },
 {
     "id": "EC-2023-MID2-OBJ-12",
@@ -382017,7 +388107,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 13,
     "sourceOrder": 12,
     "appearances": [
       {
@@ -382034,10 +388124,12 @@ const QUESTIONS_DATABASE = [
         "marks": 0.5,
         "part": "A",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
   },
 {
     "id": "EC-2023-MID2-OBJ-13",
@@ -382051,14 +388143,14 @@ const QUESTIONS_DATABASE = [
     "frequency": 1,
     "questionNumber": "13",
     "topicTag": "Unit 4",
-    "question": "Match the following List-I List-II (i) Natural Gas (A) Highest rank of coal (ii) TEL (B) Methane (iii) Kjeldahl's Method (C) Octane Number (iv) Anthracite (D) Nitrogen content in coal The correct answer is (i) (ii) (iii) (iv) (a) (B) (C) (D) (A) (b) (A) (C) (B) (D) (c) (D) (C) (B) (A) (d) (C) (D) (A) (B)",
+    "question": "Match the following:\nList-I:\n  (i) Natural Gas   (ii) TEL   (iii) Kjeldahl's Method   (iv) Anthracite\nList-II:\n  (A) Highest rank of coal   (B) Methane   (C) Octane Number   (D) Nitrogen content in coal\nThe correct answer is (i) (ii) (iii) (iv):\n  (a) (B) (C) (D) (A)\n  (b) (A) (C) (B) (D)\n  (c) (D) (C) (B) (A)\n  (d) (C) (D) (A) (B)",
     "paperName": "B.Tech. I Semester Mid-Term Examination II (Objective), 02/03/2023",
     "driveFileId": "1D5eZhtMT1IqcAvfW8aIq_xuGYwA6g1le",
     "pageNumber": 2,
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 13,
     "sourceOrder": 13,
     "appearances": [
       {
@@ -382075,10 +388167,12 @@ const QUESTIONS_DATABASE = [
         "marks": 0.5,
         "part": "A",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
   },
 {
     "id": "EC-2023-MID2-OBJ-14",
@@ -382092,14 +388186,14 @@ const QUESTIONS_DATABASE = [
     "frequency": 1,
     "questionNumber": "14",
     "topicTag": "Unit 4",
-    "question": "Match the following List-I List-II (i) Refining (A) Transesterification reaction (ii) Catalytic Cracking (B) Separation of fractions of Crude oil (iii) Cottrell's Process (C) Heavy oil to gasoline (iv) Biodiesel (D) Removal of water from Crude oil The correct answer is (i) (ii) (iii) (iv) (a) (D) (B) (C) (A) (b) (A) (C) (B) (D) (c) (D) (C) (B) (A) (d) (B) (C) (D) (A)",
+    "question": "Match the following:\nList-I:\n  (i) Refining   (ii) Catalytic Cracking   (iii) Cottrell's Process   (iv) Biodiesel\nList-II:\n  (A) Transesterification reaction   (B) Separation of fractions of Crude oil   (C) Heavy oil to gasoline   (D) Removal of water from Crude oil\nThe correct answer is (i) (ii) (iii) (iv):\n  (a) (D) (B) (C) (A)\n  (b) (A) (C) (B) (D)\n  (c) (D) (C) (B) (A)\n  (d) (B) (C) (D) (A)",
     "paperName": "B.Tech. I Semester Mid-Term Examination II (Objective), 02/03/2023",
     "driveFileId": "1D5eZhtMT1IqcAvfW8aIq_xuGYwA6g1le",
     "pageNumber": 2,
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 13,
     "sourceOrder": 14,
     "appearances": [
       {
@@ -382116,10 +388210,12 @@ const QUESTIONS_DATABASE = [
         "marks": 0.5,
         "part": "A",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
   },
 {
     "id": "EC-2023-MID2-OBJ-15",
@@ -382140,7 +388236,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 13,
     "sourceOrder": 15,
     "appearances": [
       {
@@ -382157,10 +388253,12 @@ const QUESTIONS_DATABASE = [
         "marks": 0.5,
         "part": "A",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
   },
 {
     "id": "EC-2023-MID2-OBJ-16",
@@ -382181,7 +388279,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 13,
     "sourceOrder": 16,
     "appearances": [
       {
@@ -382198,10 +388296,12 @@ const QUESTIONS_DATABASE = [
         "marks": 0.5,
         "part": "A",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
   },
 {
     "id": "EC-2023-MID2-OBJ-17",
@@ -382215,14 +388315,14 @@ const QUESTIONS_DATABASE = [
     "frequency": 1,
     "questionNumber": "17",
     "topicTag": "Unit 5",
-    "question": "Match the following List-I List-II (i) Acidic Refractory (A) Lime and Silica (ii) Shape memory material (B) Poly (N-isopropyl acrylamide) (iii) Portland Cement (C) Poly L-Lactic acid (iv) Thermo-responsive material (D) Alumina The correct answer is (i) (ii) (iii) (iv) (a) (D) (B) (C) (A) (b) (A) (C) (B) (D) (c) (D) (C) (A) (B) (d) (B) (C) (D) (A)",
+    "question": "Match the following:\nList-I:\n  (i) Acidic Refractory   (ii) Shape memory material   (iii) Portland Cement   (iv) Thermo-responsive material\nList-II:\n  (A) Lime and Silica   (B) Poly (N-isopropyl acrylamide)   (C) Poly L-Lactic acid   (D) Alumina\nThe correct answer is (i) (ii) (iii) (iv):\n  (a) (D) (B) (C) (A)\n  (b) (A) (C) (B) (D)\n  (c) (D) (C) (A) (B)\n  (d) (B) (C) (D) (A)",
     "paperName": "B.Tech. I Semester Mid-Term Examination II (Objective), 02/03/2023",
     "driveFileId": "1D5eZhtMT1IqcAvfW8aIq_xuGYwA6g1le",
     "pageNumber": 2,
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 13,
     "sourceOrder": 17,
     "appearances": [
       {
@@ -382239,10 +388339,12 @@ const QUESTIONS_DATABASE = [
         "marks": 0.5,
         "part": "A",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
   },
 {
     "id": "EC-2023-MID2-OBJ-18",
@@ -382263,7 +388365,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 13,
     "sourceOrder": 18,
     "appearances": [
       {
@@ -382280,10 +388382,12 @@ const QUESTIONS_DATABASE = [
         "marks": 0.5,
         "part": "A",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
   },
 {
     "id": "EC-2023-MID2-OBJ-19",
@@ -382304,7 +388408,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 13,
     "sourceOrder": 19,
     "appearances": [
       {
@@ -382321,10 +388425,12 @@ const QUESTIONS_DATABASE = [
         "marks": 0.5,
         "part": "A",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
   },
 {
     "id": "EC-2023-MID2-OBJ-20",
@@ -382345,7 +388451,7 @@ const QUESTIONS_DATABASE = [
     "semester": "I",
     "examType": "Mid-Term II",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 13,
     "sourceOrder": 20,
     "appearances": [
       {
@@ -382362,10 +388468,12 @@ const QUESTIONS_DATABASE = [
         "marks": 0.5,
         "part": "A",
         "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
       }
     ],
-    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD"
+    "branch": "CSE-1, CSE-2, CSE-3, CSB, IT, CSM and CSD",
+    "choiceInstruction": "Answer All Questions (20 × 0.5M = 10 Marks)"
   },
 {
     "id": "EDC-2026-JAN-REG-1-a",
@@ -383046,7 +389154,7 @@ const QUESTIONS_DATABASE = [
     "frequency": 1,
     "questionNumber": "4.c",
     "topicTag": "Unit 3",
-    "question": "Draw the voltage divider bias circuit and deduce the expression for its stability factor (S).",
+    "question": "Draw the voltage divider bias circuit and deduce the expression for its stability factor (S').",
     "paperName": "B.Tech. I Semester Regular Examinations, January 2026",
     "driveFileId": "1VD6CwPJmoY87P451coK0vg5qiVRxANQt",
     "pageNumber": 1,
@@ -383071,11 +389179,13 @@ const QUESTIONS_DATABASE = [
         "part": "B",
         "branch": "Computer Science and Engineering",
         "courseCode": "B156CS5",
-        "regulation": "MR-25"
+        "regulation": "MR-25",
+        "locationHint": "Lower printed page inside the two-page scan (Q4(c))."
       }
     ],
     "branch": "Computer Science and Engineering",
     "courseCode": "B156CS5",
+    "locationHint": "Lower printed page inside the two-page scan (Q4(c)).",
     "orGroup": "4",
     "orRole": "B"
   },
@@ -383116,11 +389226,13 @@ const QUESTIONS_DATABASE = [
         "part": "B",
         "branch": "Computer Science and Engineering",
         "courseCode": "B156CS5",
-        "regulation": "MR-25"
+        "regulation": "MR-25",
+        "locationHint": "Lower printed page inside the two-page scan (Q4(d))."
       }
     ],
     "branch": "Computer Science and Engineering",
     "courseCode": "B156CS5",
+    "locationHint": "Lower printed page inside the two-page scan (Q4(d)).",
     "orGroup": "4",
     "orRole": "B"
   },
@@ -383161,11 +389273,13 @@ const QUESTIONS_DATABASE = [
         "part": "B",
         "branch": "Computer Science and Engineering",
         "courseCode": "B156CS5",
-        "regulation": "MR-25"
+        "regulation": "MR-25",
+        "locationHint": "Lower printed page inside the two-page scan (Q5(a))."
       }
     ],
     "branch": "Computer Science and Engineering",
     "courseCode": "B156CS5",
+    "locationHint": "Lower printed page inside the two-page scan (Q5(a)).",
     "orGroup": "5",
     "orRole": "A"
   },
@@ -383181,7 +389295,7 @@ const QUESTIONS_DATABASE = [
     "frequency": 1,
     "questionNumber": "5.b",
     "topicTag": "Unit 4",
-    "question": "A CB amplifier has Rs = 1KΩ and RL = 12 KΩ, consider h- parameters as hfb = 22Ω, hrb = -0.98, hib = 0.49μA/V, hob = 2.9 x10^-6. Calculate the values of input resistance, output resistance, current gain and voltage gain.",
+    "question": "A CB amplifier has Rs = 1KΩ and RL = 12 KΩ, consider h- parameters as hib = 22Ω, hfb = -0.98, hob = 0.49μA/V, hrb = 2.9 x10^-4. Calculate the values of input resistance, output resistance, current gain and voltage gain.",
     "paperName": "B.Tech. I Semester Regular Examinations, January 2026",
     "driveFileId": "1VD6CwPJmoY87P451coK0vg5qiVRxANQt",
     "pageNumber": 1,
@@ -383206,11 +389320,13 @@ const QUESTIONS_DATABASE = [
         "part": "B",
         "branch": "Computer Science and Engineering",
         "courseCode": "B156CS5",
-        "regulation": "MR-25"
+        "regulation": "MR-25",
+        "locationHint": "Lower printed page inside the two-page scan (Q5(b))."
       }
     ],
     "branch": "Computer Science and Engineering",
     "courseCode": "B156CS5",
+    "locationHint": "Lower printed page inside the two-page scan (Q5(b)).",
     "orGroup": "5",
     "orRole": "A"
   },
@@ -383251,11 +389367,13 @@ const QUESTIONS_DATABASE = [
         "part": "B",
         "branch": "Computer Science and Engineering",
         "courseCode": "B156CS5",
-        "regulation": "MR-25"
+        "regulation": "MR-25",
+        "locationHint": "Lower printed page inside the two-page scan (Q5(c))."
       }
     ],
     "branch": "Computer Science and Engineering",
     "courseCode": "B156CS5",
+    "locationHint": "Lower printed page inside the two-page scan (Q5(c)).",
     "orGroup": "5",
     "orRole": "B"
   },
@@ -383296,11 +389414,13 @@ const QUESTIONS_DATABASE = [
         "part": "B",
         "branch": "Computer Science and Engineering",
         "courseCode": "B156CS5",
-        "regulation": "MR-25"
+        "regulation": "MR-25",
+        "locationHint": "Lower printed page inside the two-page scan (Q5(d))."
       }
     ],
     "branch": "Computer Science and Engineering",
     "courseCode": "B156CS5",
+    "locationHint": "Lower printed page inside the two-page scan (Q5(d)).",
     "orGroup": "5",
     "orRole": "B"
   },
@@ -383341,11 +389461,13 @@ const QUESTIONS_DATABASE = [
         "part": "B",
         "branch": "Computer Science and Engineering",
         "courseCode": "B156CS5",
-        "regulation": "MR-25"
+        "regulation": "MR-25",
+        "locationHint": "Lower printed page inside the two-page scan (Q6(a))."
       }
     ],
     "branch": "Computer Science and Engineering",
     "courseCode": "B156CS5",
+    "locationHint": "Lower printed page inside the two-page scan (Q6(a)).",
     "orGroup": "6",
     "orRole": "A"
   },
@@ -383386,11 +389508,13 @@ const QUESTIONS_DATABASE = [
         "part": "B",
         "branch": "Computer Science and Engineering",
         "courseCode": "B156CS5",
-        "regulation": "MR-25"
+        "regulation": "MR-25",
+        "locationHint": "Lower printed page inside the two-page scan (Q6(b))."
       }
     ],
     "branch": "Computer Science and Engineering",
     "courseCode": "B156CS5",
+    "locationHint": "Lower printed page inside the two-page scan (Q6(b)).",
     "orGroup": "6",
     "orRole": "A"
   },
@@ -383431,11 +389555,13 @@ const QUESTIONS_DATABASE = [
         "part": "B",
         "branch": "Computer Science and Engineering",
         "courseCode": "B156CS5",
-        "regulation": "MR-25"
+        "regulation": "MR-25",
+        "locationHint": "Lower printed page inside the two-page scan (Q6(c))."
       }
     ],
     "branch": "Computer Science and Engineering",
     "courseCode": "B156CS5",
+    "locationHint": "Lower printed page inside the two-page scan (Q6(c)).",
     "orGroup": "6",
     "orRole": "B"
   },
@@ -383476,11 +389602,13 @@ const QUESTIONS_DATABASE = [
         "part": "B",
         "branch": "Computer Science and Engineering",
         "courseCode": "B156CS5",
-        "regulation": "MR-25"
+        "regulation": "MR-25",
+        "locationHint": "Lower printed page inside the two-page scan (Q6(d))."
       }
     ],
     "branch": "Computer Science and Engineering",
     "courseCode": "B156CS5",
+    "locationHint": "Lower printed page inside the two-page scan (Q6(d)).",
     "orGroup": "6",
     "orRole": "B"
   },
@@ -383684,10 +389812,12 @@ const QUESTIONS_DATABASE = [
         "marks": 0.5,
         "part": "A",
         "branch": "CIVIL, EEE, MECH, ECE, MCT and MME",
-        "regulation": "MR-25"
+        "regulation": "MR-25",
+        "locationHint": "Source paper omits the referenced Emerging Technologies passage (see Unit 2 textbook)."
       }
     ],
-    "branch": "CIVIL, EEE, MECH, ECE, MCT and MME"
+    "branch": "CIVIL, EEE, MECH, ECE, MCT and MME",
+    "locationHint": "Source paper omits the referenced Emerging Technologies passage (see Unit 2 textbook)."
   },
 {
     "id": "ENG-2025-MID1A-6",
@@ -383766,10 +389896,12 @@ const QUESTIONS_DATABASE = [
         "marks": 0.5,
         "part": "A",
         "branch": "CIVIL, EEE, MECH, ECE, MCT and MME",
-        "regulation": "MR-25"
+        "regulation": "MR-25",
+        "locationHint": "Source paper omits the referenced IoT passage (see Unit 2 textbook)."
       }
     ],
-    "branch": "CIVIL, EEE, MECH, ECE, MCT and MME"
+    "branch": "CIVIL, EEE, MECH, ECE, MCT and MME",
+    "locationHint": "Source paper omits the referenced IoT passage (see Unit 2 textbook)."
   },
 {
     "id": "ENG-2025-MID1A-8",
@@ -386622,7 +392754,7 @@ const QUESTIONS_DATABASE = [
     "id": "EGCAD-2025-MID2-ECE-1",
     "subjectId": "EGCAD",
     "chapter": 3,
-    "part": "B",
+    "part": "ALL",
     "marks": 6,
     "years": [
       2025
@@ -386652,18 +392784,20 @@ const QUESTIONS_DATABASE = [
         "page": 1,
         "qno": "1",
         "marks": 6,
-        "part": "B",
+        "part": "ALL",
         "branch": "ECE-1",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE full questions (5 × 6M = 30 Marks)"
       }
     ],
-    "branch": "ECE-1"
+    "branch": "ECE-1",
+    "choiceInstruction": "Answer any FIVE full questions (5 × 6M = 30 Marks)"
   },
 {
     "id": "EGCAD-2025-MID2-ECE-2",
     "subjectId": "EGCAD",
     "chapter": 3,
-    "part": "B",
+    "part": "ALL",
     "marks": 6,
     "years": [
       2025
@@ -386693,18 +392827,20 @@ const QUESTIONS_DATABASE = [
         "page": 1,
         "qno": "2",
         "marks": 6,
-        "part": "B",
+        "part": "ALL",
         "branch": "ECE-1",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE full questions (5 × 6M = 30 Marks)"
       }
     ],
-    "branch": "ECE-1"
+    "branch": "ECE-1",
+    "choiceInstruction": "Answer any FIVE full questions (5 × 6M = 30 Marks)"
   },
 {
     "id": "EGCAD-2025-MID2-ECE-3",
     "subjectId": "EGCAD",
     "chapter": 4,
-    "part": "B",
+    "part": "ALL",
     "marks": 6,
     "years": [
       2025
@@ -386734,14 +392870,14 @@ const QUESTIONS_DATABASE = [
         "page": 1,
         "qno": "3",
         "marks": 6,
-        "part": "B",
+        "part": "ALL",
         "branch": "ECE-1",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE full questions (5 × 6M = 30 Marks)"
       }
     ],
     "branch": "ECE-1",
-    "orGroup": "3",
-    "orRole": "A",
+    "choiceInstruction": "Answer any FIVE full questions (5 × 6M = 30 Marks)",
     "figure": "fig.1",
     "figureNote": "Pentagonal-prism development figure printed with Q3."
   },
@@ -386749,7 +392885,7 @@ const QUESTIONS_DATABASE = [
     "id": "EGCAD-2025-MID2-ECE-4",
     "subjectId": "EGCAD",
     "chapter": 4,
-    "part": "B",
+    "part": "ALL",
     "marks": 6,
     "years": [
       2025
@@ -386779,18 +392915,20 @@ const QUESTIONS_DATABASE = [
         "page": 1,
         "qno": "4",
         "marks": 6,
-        "part": "B",
+        "part": "ALL",
         "branch": "ECE-1",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE full questions (5 × 6M = 30 Marks)"
       }
     ],
-    "branch": "ECE-1"
+    "branch": "ECE-1",
+    "choiceInstruction": "Answer any FIVE full questions (5 × 6M = 30 Marks)"
   },
 {
     "id": "EGCAD-2025-MID2-ECE-5",
     "subjectId": "EGCAD",
     "chapter": 4,
-    "part": "B",
+    "part": "ALL",
     "marks": 6,
     "years": [
       2025
@@ -386820,18 +392958,20 @@ const QUESTIONS_DATABASE = [
         "page": 1,
         "qno": "5",
         "marks": 6,
-        "part": "B",
+        "part": "ALL",
         "branch": "ECE-1",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE full questions (5 × 6M = 30 Marks)"
       }
     ],
-    "branch": "ECE-1"
+    "branch": "ECE-1",
+    "choiceInstruction": "Answer any FIVE full questions (5 × 6M = 30 Marks)"
   },
 {
     "id": "EGCAD-2025-MID2-ECE-6",
     "subjectId": "EGCAD",
     "chapter": 5,
-    "part": "B",
+    "part": "ALL",
     "marks": 6,
     "years": [
       2025
@@ -386861,18 +393001,20 @@ const QUESTIONS_DATABASE = [
         "page": 1,
         "qno": "6",
         "marks": 6,
-        "part": "B",
+        "part": "ALL",
         "branch": "ECE-1",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE full questions (5 × 6M = 30 Marks)"
       }
     ],
-    "branch": "ECE-1"
+    "branch": "ECE-1",
+    "choiceInstruction": "Answer any FIVE full questions (5 × 6M = 30 Marks)"
   },
 {
     "id": "EGCAD-2025-MID2-ECE-7",
     "subjectId": "EGCAD",
     "chapter": 5,
-    "part": "B",
+    "part": "ALL",
     "marks": 6,
     "years": [
       2025
@@ -386902,22 +393044,22 @@ const QUESTIONS_DATABASE = [
         "page": 1,
         "qno": "7",
         "marks": 6,
-        "part": "B",
+        "part": "ALL",
         "branch": "ECE-1",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE full questions (5 × 6M = 30 Marks)"
       }
     ],
     "branch": "ECE-1",
-    "orGroup": "7",
-    "orRole": "A",
+    "choiceInstruction": "Answer any FIVE full questions (5 × 6M = 30 Marks)",
     "figure": "fig.2",
-    "figureNote": "Two-view step model printed with Q7."
+    "figureNote": "Two-view step model printed with Q7 on page 2 PDF."
   },
 {
     "id": "EGCAD-2025-MID2-ECE-8",
     "subjectId": "EGCAD",
     "chapter": 5,
-    "part": "B",
+    "part": "ALL",
     "marks": 6,
     "years": [
       2025
@@ -386947,22 +393089,22 @@ const QUESTIONS_DATABASE = [
         "page": 1,
         "qno": "8",
         "marks": 6,
-        "part": "B",
+        "part": "ALL",
         "branch": "ECE-1",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE full questions (5 × 6M = 30 Marks)"
       }
     ],
     "branch": "ECE-1",
-    "orGroup": "8",
-    "orRole": "A",
+    "choiceInstruction": "Answer any FIVE full questions (5 × 6M = 30 Marks)",
     "figure": "fig.3",
-    "figureNote": "Dimensioned part drawing printed with Q8."
+    "figureNote": "Dimensioned part drawing printed with Q8 on page 2 PDF."
   },
 {
     "id": "EGCAD-2024-JF-SUP-1-1-a",
     "subjectId": "EGCAD",
     "chapter": 1,
-    "part": "A",
+    "part": "ALL",
     "marks": 6,
     "years": [
       2024
@@ -386986,24 +393128,28 @@ const QUESTIONS_DATABASE = [
         "session": "Jan/Feb 2024 Supplementary",
         "examType": "Supplementary",
         "semester": "II",
-        "label": "Supplementary Jan/Feb 2024 - page 1 (CE, EEE, ME, ECE, MCT & MME)",
+        "label": "Supplementary Jan/Feb 2024 (CE, EEE, ME, ECE, MCT & MME)",
         "paperName": "B.Tech. II Semester Supplementary Examinations, Jan/Feb-2024",
         "driveFileId": "1W01mSOUuBjZYbvG1vcRLq2D3LTI0MnXS",
         "page": 1,
         "qno": "1.a",
         "marks": 6,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+        "locationHint": "Page 1 PDF of Jan/Feb 2024 Supplementary."
       }
     ],
-    "branch": "Common to CE, EEE, ME, ECE, MCT & MME"
+    "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+    "locationHint": "Page 1 PDF of Jan/Feb 2024 Supplementary."
   },
 {
     "id": "EGCAD-2024-JF-SUP-1-1-b",
     "subjectId": "EGCAD",
     "chapter": 1,
-    "part": "A",
+    "part": "ALL",
     "marks": 6,
     "years": [
       2024
@@ -387027,24 +393173,28 @@ const QUESTIONS_DATABASE = [
         "session": "Jan/Feb 2024 Supplementary",
         "examType": "Supplementary",
         "semester": "II",
-        "label": "Supplementary Jan/Feb 2024 - page 1 (CE, EEE, ME, ECE, MCT & MME)",
+        "label": "Supplementary Jan/Feb 2024 (CE, EEE, ME, ECE, MCT & MME)",
         "paperName": "B.Tech. II Semester Supplementary Examinations, Jan/Feb-2024",
         "driveFileId": "1W01mSOUuBjZYbvG1vcRLq2D3LTI0MnXS",
         "page": 1,
         "qno": "1.b",
         "marks": 6,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+        "locationHint": "Page 1 PDF of Jan/Feb 2024 Supplementary."
       }
     ],
-    "branch": "Common to CE, EEE, ME, ECE, MCT & MME"
+    "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+    "locationHint": "Page 1 PDF of Jan/Feb 2024 Supplementary."
   },
 {
     "id": "EGCAD-2024-JF-SUP-1-2-a",
     "subjectId": "EGCAD",
     "chapter": 2,
-    "part": "A",
+    "part": "ALL",
     "marks": 6,
     "years": [
       2024
@@ -387068,24 +393218,28 @@ const QUESTIONS_DATABASE = [
         "session": "Jan/Feb 2024 Supplementary",
         "examType": "Supplementary",
         "semester": "II",
-        "label": "Supplementary Jan/Feb 2024 - page 1 (CE, EEE, ME, ECE, MCT & MME)",
+        "label": "Supplementary Jan/Feb 2024 (CE, EEE, ME, ECE, MCT & MME)",
         "paperName": "B.Tech. II Semester Supplementary Examinations, Jan/Feb-2024",
         "driveFileId": "1W01mSOUuBjZYbvG1vcRLq2D3LTI0MnXS",
         "page": 1,
         "qno": "2.a",
         "marks": 6,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+        "locationHint": "Page 1 PDF of Jan/Feb 2024 Supplementary."
       }
     ],
-    "branch": "Common to CE, EEE, ME, ECE, MCT & MME"
+    "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+    "locationHint": "Page 1 PDF of Jan/Feb 2024 Supplementary."
   },
 {
     "id": "EGCAD-2024-JF-SUP-1-2-b",
     "subjectId": "EGCAD",
     "chapter": 2,
-    "part": "A",
+    "part": "ALL",
     "marks": 6,
     "years": [
       2024
@@ -387109,24 +393263,28 @@ const QUESTIONS_DATABASE = [
         "session": "Jan/Feb 2024 Supplementary",
         "examType": "Supplementary",
         "semester": "II",
-        "label": "Supplementary Jan/Feb 2024 - page 1 (CE, EEE, ME, ECE, MCT & MME)",
+        "label": "Supplementary Jan/Feb 2024 (CE, EEE, ME, ECE, MCT & MME)",
         "paperName": "B.Tech. II Semester Supplementary Examinations, Jan/Feb-2024",
         "driveFileId": "1W01mSOUuBjZYbvG1vcRLq2D3LTI0MnXS",
         "page": 1,
         "qno": "2.b",
         "marks": 6,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+        "locationHint": "Page 1 PDF of Jan/Feb 2024 Supplementary."
       }
     ],
-    "branch": "Common to CE, EEE, ME, ECE, MCT & MME"
+    "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+    "locationHint": "Page 1 PDF of Jan/Feb 2024 Supplementary."
   },
 {
     "id": "EGCAD-2024-JF-SUP-1-3-a",
     "subjectId": "EGCAD",
     "chapter": 2,
-    "part": "A",
+    "part": "ALL",
     "marks": 6,
     "years": [
       2024
@@ -387150,24 +393308,28 @@ const QUESTIONS_DATABASE = [
         "session": "Jan/Feb 2024 Supplementary",
         "examType": "Supplementary",
         "semester": "II",
-        "label": "Supplementary Jan/Feb 2024 - page 1 (CE, EEE, ME, ECE, MCT & MME)",
+        "label": "Supplementary Jan/Feb 2024 (CE, EEE, ME, ECE, MCT & MME)",
         "paperName": "B.Tech. II Semester Supplementary Examinations, Jan/Feb-2024",
         "driveFileId": "1W01mSOUuBjZYbvG1vcRLq2D3LTI0MnXS",
         "page": 1,
         "qno": "3.a",
         "marks": 6,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+        "locationHint": "Page 1 PDF of Jan/Feb 2024 Supplementary."
       }
     ],
-    "branch": "Common to CE, EEE, ME, ECE, MCT & MME"
+    "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+    "locationHint": "Page 1 PDF of Jan/Feb 2024 Supplementary."
   },
 {
     "id": "EGCAD-2024-JF-SUP-1-3-b",
     "subjectId": "EGCAD",
     "chapter": 3,
-    "part": "A",
+    "part": "ALL",
     "marks": 6,
     "years": [
       2024
@@ -387191,24 +393353,28 @@ const QUESTIONS_DATABASE = [
         "session": "Jan/Feb 2024 Supplementary",
         "examType": "Supplementary",
         "semester": "II",
-        "label": "Supplementary Jan/Feb 2024 - page 1 (CE, EEE, ME, ECE, MCT & MME)",
+        "label": "Supplementary Jan/Feb 2024 (CE, EEE, ME, ECE, MCT & MME)",
         "paperName": "B.Tech. II Semester Supplementary Examinations, Jan/Feb-2024",
         "driveFileId": "1W01mSOUuBjZYbvG1vcRLq2D3LTI0MnXS",
         "page": 1,
         "qno": "3.b",
         "marks": 6,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+        "locationHint": "Page 1 PDF of Jan/Feb 2024 Supplementary."
       }
     ],
-    "branch": "Common to CE, EEE, ME, ECE, MCT & MME"
+    "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+    "locationHint": "Page 1 PDF of Jan/Feb 2024 Supplementary."
   },
 {
     "id": "EGCAD-2024-JF-SUP-1-4-a",
     "subjectId": "EGCAD",
     "chapter": 4,
-    "part": "A",
+    "part": "ALL",
     "marks": 6,
     "years": [
       2024
@@ -387232,24 +393398,28 @@ const QUESTIONS_DATABASE = [
         "session": "Jan/Feb 2024 Supplementary",
         "examType": "Supplementary",
         "semester": "II",
-        "label": "Supplementary Jan/Feb 2024 - page 1 (CE, EEE, ME, ECE, MCT & MME)",
+        "label": "Supplementary Jan/Feb 2024 (CE, EEE, ME, ECE, MCT & MME)",
         "paperName": "B.Tech. II Semester Supplementary Examinations, Jan/Feb-2024",
         "driveFileId": "1W01mSOUuBjZYbvG1vcRLq2D3LTI0MnXS",
         "page": 1,
         "qno": "4.a",
         "marks": 6,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+        "locationHint": "Page 1 PDF of Jan/Feb 2024 Supplementary."
       }
     ],
-    "branch": "Common to CE, EEE, ME, ECE, MCT & MME"
+    "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+    "locationHint": "Page 1 PDF of Jan/Feb 2024 Supplementary."
   },
 {
     "id": "EGCAD-2024-JF-SUP-1-4-b",
     "subjectId": "EGCAD",
     "chapter": 4,
-    "part": "A",
+    "part": "ALL",
     "marks": 6,
     "years": [
       2024
@@ -387273,24 +393443,28 @@ const QUESTIONS_DATABASE = [
         "session": "Jan/Feb 2024 Supplementary",
         "examType": "Supplementary",
         "semester": "II",
-        "label": "Supplementary Jan/Feb 2024 - page 1 (CE, EEE, ME, ECE, MCT & MME)",
+        "label": "Supplementary Jan/Feb 2024 (CE, EEE, ME, ECE, MCT & MME)",
         "paperName": "B.Tech. II Semester Supplementary Examinations, Jan/Feb-2024",
         "driveFileId": "1W01mSOUuBjZYbvG1vcRLq2D3LTI0MnXS",
         "page": 1,
         "qno": "4.b",
         "marks": 6,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+        "locationHint": "Page 1 PDF of Jan/Feb 2024 Supplementary."
       }
     ],
-    "branch": "Common to CE, EEE, ME, ECE, MCT & MME"
+    "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+    "locationHint": "Page 1 PDF of Jan/Feb 2024 Supplementary."
   },
 {
     "id": "EGCAD-2024-JF-SUP-1-5-a",
     "subjectId": "EGCAD",
     "chapter": 5,
-    "part": "A",
+    "part": "ALL",
     "marks": 6,
     "years": [
       2024
@@ -387314,28 +393488,30 @@ const QUESTIONS_DATABASE = [
         "session": "Jan/Feb 2024 Supplementary",
         "examType": "Supplementary",
         "semester": "II",
-        "label": "Supplementary Jan/Feb 2024 - page 1 (CE, EEE, ME, ECE, MCT & MME)",
+        "label": "Supplementary Jan/Feb 2024 (CE, EEE, ME, ECE, MCT & MME)",
         "paperName": "B.Tech. II Semester Supplementary Examinations, Jan/Feb-2024",
         "driveFileId": "1W01mSOUuBjZYbvG1vcRLq2D3LTI0MnXS",
         "page": 1,
         "qno": "5.a",
         "marks": 6,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+        "locationHint": "Page 1 PDF of Jan/Feb 2024 Supplementary."
       }
     ],
     "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
-    "orGroup": "5",
-    "orRole": "A",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+    "locationHint": "Page 1 PDF of Jan/Feb 2024 Supplementary.",
     "figure": "fig.a",
-    "figureNote": "Front and top views of the casting printed as Figure (a)."
+    "figureNote": "Front and top views of the casting printed as Figure (a) on page 1 PDF."
   },
 {
     "id": "EGCAD-2024-JF-SUP-2-5-b",
     "subjectId": "EGCAD",
     "chapter": 5,
-    "part": "A",
+    "part": "ALL",
     "marks": 6,
     "years": [
       2024
@@ -387350,8 +393526,8 @@ const QUESTIONS_DATABASE = [
     "semester": "II",
     "examType": "Supplementary",
     "regulation": "MR-22",
-    "paperOrder": 3,
-    "sourceOrder": 1,
+    "paperOrder": 2,
+    "sourceOrder": 10,
     "appearances": [
       {
         "year": 2024,
@@ -387359,28 +393535,30 @@ const QUESTIONS_DATABASE = [
         "session": "Jan/Feb 2024 Supplementary",
         "examType": "Supplementary",
         "semester": "II",
-        "label": "Supplementary Jan/Feb 2024 - page 2 (CE, EEE, ME, ECE, MCT & MME)",
+        "label": "Supplementary Jan/Feb 2024 (CE, EEE, ME, ECE, MCT & MME)",
         "paperName": "B.Tech. II Semester Supplementary Examinations, Jan/Feb-2024",
         "driveFileId": "1DL0uup06MBlmkEKWm8dJuVeQpy_hyrMv",
         "page": 1,
         "qno": "5.b",
         "marks": 6,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+        "locationHint": "Page 2 PDF of Jan/Feb 2024 Supplementary."
       }
     ],
     "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
-    "orGroup": "5",
-    "orRole": "A",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+    "locationHint": "Page 2 PDF of Jan/Feb 2024 Supplementary.",
     "figure": "fig.b",
-    "figureNote": "Isometric view of the object printed as Figure (b)."
+    "figureNote": "Isometric view of the object printed as Figure (b) on page 2 PDF."
   },
 {
     "id": "EGCAD-2024-JF-SUP-2-6-a",
     "subjectId": "EGCAD",
     "chapter": 1,
-    "part": "A",
+    "part": "ALL",
     "marks": 6,
     "years": [
       2024
@@ -387395,8 +393573,8 @@ const QUESTIONS_DATABASE = [
     "semester": "II",
     "examType": "Supplementary",
     "regulation": "MR-22",
-    "paperOrder": 3,
-    "sourceOrder": 2,
+    "paperOrder": 2,
+    "sourceOrder": 11,
     "appearances": [
       {
         "year": 2024,
@@ -387404,24 +393582,28 @@ const QUESTIONS_DATABASE = [
         "session": "Jan/Feb 2024 Supplementary",
         "examType": "Supplementary",
         "semester": "II",
-        "label": "Supplementary Jan/Feb 2024 - page 2 (CE, EEE, ME, ECE, MCT & MME)",
+        "label": "Supplementary Jan/Feb 2024 (CE, EEE, ME, ECE, MCT & MME)",
         "paperName": "B.Tech. II Semester Supplementary Examinations, Jan/Feb-2024",
         "driveFileId": "1DL0uup06MBlmkEKWm8dJuVeQpy_hyrMv",
         "page": 1,
         "qno": "6.a",
         "marks": 6,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+        "locationHint": "Page 2 PDF of Jan/Feb 2024 Supplementary."
       }
     ],
-    "branch": "Common to CE, EEE, ME, ECE, MCT & MME"
+    "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+    "locationHint": "Page 2 PDF of Jan/Feb 2024 Supplementary."
   },
 {
     "id": "EGCAD-2024-JF-SUP-2-6-b",
     "subjectId": "EGCAD",
     "chapter": 2,
-    "part": "A",
+    "part": "ALL",
     "marks": 6,
     "years": [
       2024
@@ -387436,8 +393618,8 @@ const QUESTIONS_DATABASE = [
     "semester": "II",
     "examType": "Supplementary",
     "regulation": "MR-22",
-    "paperOrder": 3,
-    "sourceOrder": 3,
+    "paperOrder": 2,
+    "sourceOrder": 12,
     "appearances": [
       {
         "year": 2024,
@@ -387445,24 +393627,28 @@ const QUESTIONS_DATABASE = [
         "session": "Jan/Feb 2024 Supplementary",
         "examType": "Supplementary",
         "semester": "II",
-        "label": "Supplementary Jan/Feb 2024 - page 2 (CE, EEE, ME, ECE, MCT & MME)",
+        "label": "Supplementary Jan/Feb 2024 (CE, EEE, ME, ECE, MCT & MME)",
         "paperName": "B.Tech. II Semester Supplementary Examinations, Jan/Feb-2024",
         "driveFileId": "1DL0uup06MBlmkEKWm8dJuVeQpy_hyrMv",
         "page": 1,
         "qno": "6.b",
         "marks": 6,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+        "locationHint": "Page 2 PDF of Jan/Feb 2024 Supplementary."
       }
     ],
-    "branch": "Common to CE, EEE, ME, ECE, MCT & MME"
+    "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+    "locationHint": "Page 2 PDF of Jan/Feb 2024 Supplementary."
   },
 {
     "id": "EGCAD-2024-JF-SUP-2-7-a",
     "subjectId": "EGCAD",
     "chapter": 3,
-    "part": "A",
+    "part": "ALL",
     "marks": 6,
     "years": [
       2024
@@ -387477,8 +393663,8 @@ const QUESTIONS_DATABASE = [
     "semester": "II",
     "examType": "Supplementary",
     "regulation": "MR-22",
-    "paperOrder": 3,
-    "sourceOrder": 4,
+    "paperOrder": 2,
+    "sourceOrder": 13,
     "appearances": [
       {
         "year": 2024,
@@ -387486,24 +393672,28 @@ const QUESTIONS_DATABASE = [
         "session": "Jan/Feb 2024 Supplementary",
         "examType": "Supplementary",
         "semester": "II",
-        "label": "Supplementary Jan/Feb 2024 - page 2 (CE, EEE, ME, ECE, MCT & MME)",
+        "label": "Supplementary Jan/Feb 2024 (CE, EEE, ME, ECE, MCT & MME)",
         "paperName": "B.Tech. II Semester Supplementary Examinations, Jan/Feb-2024",
         "driveFileId": "1DL0uup06MBlmkEKWm8dJuVeQpy_hyrMv",
         "page": 1,
         "qno": "7.a",
         "marks": 6,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+        "locationHint": "Page 2 PDF of Jan/Feb 2024 Supplementary."
       }
     ],
-    "branch": "Common to CE, EEE, ME, ECE, MCT & MME"
+    "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+    "locationHint": "Page 2 PDF of Jan/Feb 2024 Supplementary."
   },
 {
     "id": "EGCAD-2024-JF-SUP-2-7-b",
     "subjectId": "EGCAD",
     "chapter": 4,
-    "part": "A",
+    "part": "ALL",
     "marks": 6,
     "years": [
       2024
@@ -387518,8 +393708,8 @@ const QUESTIONS_DATABASE = [
     "semester": "II",
     "examType": "Supplementary",
     "regulation": "MR-22",
-    "paperOrder": 3,
-    "sourceOrder": 5,
+    "paperOrder": 2,
+    "sourceOrder": 14,
     "appearances": [
       {
         "year": 2024,
@@ -387527,24 +393717,28 @@ const QUESTIONS_DATABASE = [
         "session": "Jan/Feb 2024 Supplementary",
         "examType": "Supplementary",
         "semester": "II",
-        "label": "Supplementary Jan/Feb 2024 - page 2 (CE, EEE, ME, ECE, MCT & MME)",
+        "label": "Supplementary Jan/Feb 2024 (CE, EEE, ME, ECE, MCT & MME)",
         "paperName": "B.Tech. II Semester Supplementary Examinations, Jan/Feb-2024",
         "driveFileId": "1DL0uup06MBlmkEKWm8dJuVeQpy_hyrMv",
         "page": 1,
         "qno": "7.b",
         "marks": 6,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+        "locationHint": "Page 2 PDF of Jan/Feb 2024 Supplementary."
       }
     ],
-    "branch": "Common to CE, EEE, ME, ECE, MCT & MME"
+    "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+    "locationHint": "Page 2 PDF of Jan/Feb 2024 Supplementary."
   },
 {
     "id": "EGCAD-2024-JF-SUP-2-8-a",
     "subjectId": "EGCAD",
     "chapter": 5,
-    "part": "A",
+    "part": "ALL",
     "marks": 6,
     "years": [
       2024
@@ -387559,8 +393753,8 @@ const QUESTIONS_DATABASE = [
     "semester": "II",
     "examType": "Supplementary",
     "regulation": "MR-22",
-    "paperOrder": 3,
-    "sourceOrder": 6,
+    "paperOrder": 2,
+    "sourceOrder": 15,
     "appearances": [
       {
         "year": 2024,
@@ -387568,24 +393762,28 @@ const QUESTIONS_DATABASE = [
         "session": "Jan/Feb 2024 Supplementary",
         "examType": "Supplementary",
         "semester": "II",
-        "label": "Supplementary Jan/Feb 2024 - page 2 (CE, EEE, ME, ECE, MCT & MME)",
+        "label": "Supplementary Jan/Feb 2024 (CE, EEE, ME, ECE, MCT & MME)",
         "paperName": "B.Tech. II Semester Supplementary Examinations, Jan/Feb-2024",
         "driveFileId": "1DL0uup06MBlmkEKWm8dJuVeQpy_hyrMv",
         "page": 1,
         "qno": "8.a",
         "marks": 6,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+        "locationHint": "Page 2 PDF of Jan/Feb 2024 Supplementary."
       }
     ],
-    "branch": "Common to CE, EEE, ME, ECE, MCT & MME"
+    "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+    "locationHint": "Page 2 PDF of Jan/Feb 2024 Supplementary."
   },
 {
     "id": "EGCAD-2024-JF-SUP-2-8-b",
     "subjectId": "EGCAD",
     "chapter": 2,
-    "part": "A",
+    "part": "ALL",
     "marks": 6,
     "years": [
       2024
@@ -387600,8 +393798,8 @@ const QUESTIONS_DATABASE = [
     "semester": "II",
     "examType": "Supplementary",
     "regulation": "MR-22",
-    "paperOrder": 3,
-    "sourceOrder": 7,
+    "paperOrder": 2,
+    "sourceOrder": 16,
     "appearances": [
       {
         "year": 2024,
@@ -387609,24 +393807,28 @@ const QUESTIONS_DATABASE = [
         "session": "Jan/Feb 2024 Supplementary",
         "examType": "Supplementary",
         "semester": "II",
-        "label": "Supplementary Jan/Feb 2024 - page 2 (CE, EEE, ME, ECE, MCT & MME)",
+        "label": "Supplementary Jan/Feb 2024 (CE, EEE, ME, ECE, MCT & MME)",
         "paperName": "B.Tech. II Semester Supplementary Examinations, Jan/Feb-2024",
         "driveFileId": "1DL0uup06MBlmkEKWm8dJuVeQpy_hyrMv",
         "page": 1,
         "qno": "8.b",
         "marks": 6,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+        "locationHint": "Page 2 PDF of Jan/Feb 2024 Supplementary."
       }
     ],
-    "branch": "Common to CE, EEE, ME, ECE, MCT & MME"
+    "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
+    "locationHint": "Page 2 PDF of Jan/Feb 2024 Supplementary."
   },
 {
     "id": "EGCAD-2023-AUGSEP-REG-1-a",
     "subjectId": "EGCAD",
     "chapter": 1,
-    "part": "A",
+    "part": "ALL",
     "marks": 12,
     "years": [
       2023
@@ -387641,7 +393843,7 @@ const QUESTIONS_DATABASE = [
     "semester": "II",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 3,
     "sourceOrder": 1,
     "appearances": [
       {
@@ -387656,20 +393858,22 @@ const QUESTIONS_DATABASE = [
         "page": 1,
         "qno": "1.a",
         "marks": 12,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, MCT & MME",
         "courseCode": "B223CP8B",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
       }
     ],
     "branch": "Common to CE, EEE, ME, MCT & MME",
-    "courseCode": "B223CP8B"
+    "courseCode": "B223CP8B",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
   },
 {
     "id": "EGCAD-2023-AUGSEP-REG-2-a",
     "subjectId": "EGCAD",
     "chapter": 2,
-    "part": "A",
+    "part": "ALL",
     "marks": 12,
     "years": [
       2023
@@ -387684,7 +393888,7 @@ const QUESTIONS_DATABASE = [
     "semester": "II",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 3,
     "sourceOrder": 2,
     "appearances": [
       {
@@ -387699,20 +393903,22 @@ const QUESTIONS_DATABASE = [
         "page": 1,
         "qno": "2.a",
         "marks": 12,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, MCT & MME",
         "courseCode": "B223CP8B",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
       }
     ],
     "branch": "Common to CE, EEE, ME, MCT & MME",
-    "courseCode": "B223CP8B"
+    "courseCode": "B223CP8B",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
   },
 {
     "id": "EGCAD-2023-AUGSEP-REG-3-a",
     "subjectId": "EGCAD",
     "chapter": 3,
-    "part": "A",
+    "part": "ALL",
     "marks": 12,
     "years": [
       2023
@@ -387727,7 +393933,7 @@ const QUESTIONS_DATABASE = [
     "semester": "II",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 3,
     "sourceOrder": 3,
     "appearances": [
       {
@@ -387742,20 +393948,22 @@ const QUESTIONS_DATABASE = [
         "page": 1,
         "qno": "3.a",
         "marks": 12,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, MCT & MME",
         "courseCode": "B223CP8B",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
       }
     ],
     "branch": "Common to CE, EEE, ME, MCT & MME",
-    "courseCode": "B223CP8B"
+    "courseCode": "B223CP8B",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
   },
 {
     "id": "EGCAD-2023-AUGSEP-REG-4-a",
     "subjectId": "EGCAD",
     "chapter": 4,
-    "part": "A",
+    "part": "ALL",
     "marks": 12,
     "years": [
       2023
@@ -387770,7 +393978,7 @@ const QUESTIONS_DATABASE = [
     "semester": "II",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 3,
     "sourceOrder": 4,
     "appearances": [
       {
@@ -387785,20 +393993,22 @@ const QUESTIONS_DATABASE = [
         "page": 1,
         "qno": "4.a",
         "marks": 12,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, MCT & MME",
         "courseCode": "B223CP8B",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
       }
     ],
     "branch": "Common to CE, EEE, ME, MCT & MME",
-    "courseCode": "B223CP8B"
+    "courseCode": "B223CP8B",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
   },
 {
     "id": "EGCAD-2023-AUGSEP-REG-5-a",
     "subjectId": "EGCAD",
     "chapter": 5,
-    "part": "A",
+    "part": "ALL",
     "marks": 12,
     "years": [
       2023
@@ -387813,7 +394023,7 @@ const QUESTIONS_DATABASE = [
     "semester": "II",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 3,
     "sourceOrder": 5,
     "appearances": [
       {
@@ -387828,20 +394038,22 @@ const QUESTIONS_DATABASE = [
         "page": 1,
         "qno": "5.a",
         "marks": 12,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, MCT & MME",
         "courseCode": "B223CP8B",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
       }
     ],
     "branch": "Common to CE, EEE, ME, MCT & MME",
-    "courseCode": "B223CP8B"
+    "courseCode": "B223CP8B",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
   },
 {
     "id": "EGCAD-2023-AUGSEP-REG-6-a",
     "subjectId": "EGCAD",
     "chapter": 1,
-    "part": "A",
+    "part": "ALL",
     "marks": 6,
     "years": [
       2023
@@ -387856,7 +394068,7 @@ const QUESTIONS_DATABASE = [
     "semester": "II",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 3,
     "sourceOrder": 6,
     "appearances": [
       {
@@ -387871,20 +394083,22 @@ const QUESTIONS_DATABASE = [
         "page": 1,
         "qno": "6.a",
         "marks": 6,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, MCT & MME",
         "courseCode": "B223CP8B",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
       }
     ],
     "branch": "Common to CE, EEE, ME, MCT & MME",
-    "courseCode": "B223CP8B"
+    "courseCode": "B223CP8B",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
   },
 {
     "id": "EGCAD-2023-AUGSEP-REG-6-b",
     "subjectId": "EGCAD",
     "chapter": 2,
-    "part": "A",
+    "part": "ALL",
     "marks": 6,
     "years": [
       2023
@@ -387899,7 +394113,7 @@ const QUESTIONS_DATABASE = [
     "semester": "II",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 3,
     "sourceOrder": 7,
     "appearances": [
       {
@@ -387914,20 +394128,22 @@ const QUESTIONS_DATABASE = [
         "page": 1,
         "qno": "6.b",
         "marks": 6,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, MCT & MME",
         "courseCode": "B223CP8B",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
       }
     ],
     "branch": "Common to CE, EEE, ME, MCT & MME",
-    "courseCode": "B223CP8B"
+    "courseCode": "B223CP8B",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
   },
 {
     "id": "EGCAD-2023-AUGSEP-REG-7-a",
     "subjectId": "EGCAD",
     "chapter": 3,
-    "part": "A",
+    "part": "ALL",
     "marks": 6,
     "years": [
       2023
@@ -387942,7 +394158,7 @@ const QUESTIONS_DATABASE = [
     "semester": "II",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 3,
     "sourceOrder": 8,
     "appearances": [
       {
@@ -387957,20 +394173,22 @@ const QUESTIONS_DATABASE = [
         "page": 1,
         "qno": "7.a",
         "marks": 6,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, MCT & MME",
         "courseCode": "B223CP8B",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
       }
     ],
     "branch": "Common to CE, EEE, ME, MCT & MME",
-    "courseCode": "B223CP8B"
+    "courseCode": "B223CP8B",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
   },
 {
     "id": "EGCAD-2023-AUGSEP-REG-7-b",
     "subjectId": "EGCAD",
     "chapter": 4,
-    "part": "A",
+    "part": "ALL",
     "marks": 6,
     "years": [
       2023
@@ -387985,7 +394203,7 @@ const QUESTIONS_DATABASE = [
     "semester": "II",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 3,
     "sourceOrder": 9,
     "appearances": [
       {
@@ -388000,20 +394218,22 @@ const QUESTIONS_DATABASE = [
         "page": 1,
         "qno": "7.b",
         "marks": 6,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, MCT & MME",
         "courseCode": "B223CP8B",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
       }
     ],
     "branch": "Common to CE, EEE, ME, MCT & MME",
-    "courseCode": "B223CP8B"
+    "courseCode": "B223CP8B",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
   },
 {
     "id": "EGCAD-2023-AUGSEP-REG-8-a",
     "subjectId": "EGCAD",
     "chapter": 5,
-    "part": "A",
+    "part": "ALL",
     "marks": 6,
     "years": [
       2023
@@ -388028,7 +394248,7 @@ const QUESTIONS_DATABASE = [
     "semester": "II",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 3,
     "sourceOrder": 10,
     "appearances": [
       {
@@ -388043,20 +394263,22 @@ const QUESTIONS_DATABASE = [
         "page": 1,
         "qno": "8.a",
         "marks": 6,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, MCT & MME",
         "courseCode": "B223CP8B",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
       }
     ],
     "branch": "Common to CE, EEE, ME, MCT & MME",
-    "courseCode": "B223CP8B"
+    "courseCode": "B223CP8B",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
   },
 {
     "id": "EGCAD-2023-AUGSEP-REG-8-b",
     "subjectId": "EGCAD",
     "chapter": 3,
-    "part": "A",
+    "part": "ALL",
     "marks": 6,
     "years": [
       2023
@@ -388071,7 +394293,7 @@ const QUESTIONS_DATABASE = [
     "semester": "II",
     "examType": "Semester End",
     "regulation": "MR-22",
-    "paperOrder": 4,
+    "paperOrder": 3,
     "sourceOrder": 11,
     "appearances": [
       {
@@ -388086,20 +394308,22 @@ const QUESTIONS_DATABASE = [
         "page": 1,
         "qno": "8.b",
         "marks": 6,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, MCT & MME",
         "courseCode": "B223CP8B",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
       }
     ],
     "branch": "Common to CE, EEE, ME, MCT & MME",
-    "courseCode": "B223CP8B"
+    "courseCode": "B223CP8B",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
   },
 {
     "id": "EGCAD-MODEL-UNDATED-1",
     "subjectId": "EGCAD",
     "chapter": 1,
-    "part": "A",
+    "part": "ALL",
     "marks": 12,
     "years": [],
     "frequency": 1,
@@ -388112,7 +394336,7 @@ const QUESTIONS_DATABASE = [
     "semester": "II",
     "examType": "Model Paper",
     "regulation": "MR-22",
-    "paperOrder": 5,
+    "paperOrder": 4,
     "sourceOrder": 1,
     "appearances": [
       {
@@ -388127,20 +394351,22 @@ const QUESTIONS_DATABASE = [
         "page": 1,
         "qno": "1",
         "marks": 12,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
         "courseCode": "ME201ES",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
       }
     ],
     "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
-    "courseCode": "ME201ES"
+    "courseCode": "ME201ES",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
   },
 {
     "id": "EGCAD-MODEL-UNDATED-2",
     "subjectId": "EGCAD",
     "chapter": 2,
-    "part": "A",
+    "part": "ALL",
     "marks": 12,
     "years": [],
     "frequency": 1,
@@ -388153,7 +394379,7 @@ const QUESTIONS_DATABASE = [
     "semester": "II",
     "examType": "Model Paper",
     "regulation": "MR-22",
-    "paperOrder": 5,
+    "paperOrder": 4,
     "sourceOrder": 2,
     "appearances": [
       {
@@ -388168,20 +394394,22 @@ const QUESTIONS_DATABASE = [
         "page": 1,
         "qno": "2",
         "marks": 12,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
         "courseCode": "ME201ES",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
       }
     ],
     "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
-    "courseCode": "ME201ES"
+    "courseCode": "ME201ES",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
   },
 {
     "id": "EGCAD-MODEL-UNDATED-3",
     "subjectId": "EGCAD",
     "chapter": 3,
-    "part": "A",
+    "part": "ALL",
     "marks": 12,
     "years": [],
     "frequency": 1,
@@ -388194,7 +394422,7 @@ const QUESTIONS_DATABASE = [
     "semester": "II",
     "examType": "Model Paper",
     "regulation": "MR-22",
-    "paperOrder": 5,
+    "paperOrder": 4,
     "sourceOrder": 3,
     "appearances": [
       {
@@ -388209,20 +394437,22 @@ const QUESTIONS_DATABASE = [
         "page": 1,
         "qno": "3",
         "marks": 12,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
         "courseCode": "ME201ES",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
       }
     ],
     "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
-    "courseCode": "ME201ES"
+    "courseCode": "ME201ES",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
   },
 {
     "id": "EGCAD-MODEL-UNDATED-4",
     "subjectId": "EGCAD",
     "chapter": 4,
-    "part": "A",
+    "part": "ALL",
     "marks": 12,
     "years": [],
     "frequency": 1,
@@ -388235,7 +394465,7 @@ const QUESTIONS_DATABASE = [
     "semester": "II",
     "examType": "Model Paper",
     "regulation": "MR-22",
-    "paperOrder": 5,
+    "paperOrder": 4,
     "sourceOrder": 4,
     "appearances": [
       {
@@ -388250,20 +394480,22 @@ const QUESTIONS_DATABASE = [
         "page": 1,
         "qno": "4",
         "marks": 12,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
         "courseCode": "ME201ES",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
       }
     ],
     "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
-    "courseCode": "ME201ES"
+    "courseCode": "ME201ES",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
   },
 {
     "id": "EGCAD-MODEL-UNDATED-5",
     "subjectId": "EGCAD",
     "chapter": 5,
-    "part": "A",
+    "part": "ALL",
     "marks": 12,
     "years": [],
     "frequency": 1,
@@ -388276,7 +394508,7 @@ const QUESTIONS_DATABASE = [
     "semester": "II",
     "examType": "Model Paper",
     "regulation": "MR-22",
-    "paperOrder": 5,
+    "paperOrder": 4,
     "sourceOrder": 5,
     "appearances": [
       {
@@ -388291,16 +394523,16 @@ const QUESTIONS_DATABASE = [
         "page": 1,
         "qno": "5",
         "marks": 12,
-        "part": "A",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
         "courseCode": "ME201ES",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
       }
     ],
     "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
     "courseCode": "ME201ES",
-    "orGroup": "5",
-    "orRole": "A",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)",
     "figure": "fig.1",
     "figureNote": "Dimensioned part drawing printed as Fig. 1."
   },
@@ -388308,7 +394540,7 @@ const QUESTIONS_DATABASE = [
     "id": "EGCAD-MODEL-UNDATED-6-a",
     "subjectId": "EGCAD",
     "chapter": 1,
-    "part": "B",
+    "part": "ALL",
     "marks": 6,
     "years": [],
     "frequency": 1,
@@ -388321,7 +394553,7 @@ const QUESTIONS_DATABASE = [
     "semester": "II",
     "examType": "Model Paper",
     "regulation": "MR-22",
-    "paperOrder": 5,
+    "paperOrder": 4,
     "sourceOrder": 6,
     "appearances": [
       {
@@ -388336,20 +394568,22 @@ const QUESTIONS_DATABASE = [
         "page": 2,
         "qno": "6.a",
         "marks": 6,
-        "part": "B",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
         "courseCode": "ME201ES",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
       }
     ],
     "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
-    "courseCode": "ME201ES"
+    "courseCode": "ME201ES",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
   },
 {
     "id": "EGCAD-MODEL-UNDATED-6-b",
     "subjectId": "EGCAD",
     "chapter": 2,
-    "part": "B",
+    "part": "ALL",
     "marks": 6,
     "years": [],
     "frequency": 1,
@@ -388362,7 +394596,7 @@ const QUESTIONS_DATABASE = [
     "semester": "II",
     "examType": "Model Paper",
     "regulation": "MR-22",
-    "paperOrder": 5,
+    "paperOrder": 4,
     "sourceOrder": 7,
     "appearances": [
       {
@@ -388377,20 +394611,22 @@ const QUESTIONS_DATABASE = [
         "page": 2,
         "qno": "6.b",
         "marks": 6,
-        "part": "B",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
         "courseCode": "ME201ES",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
       }
     ],
     "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
-    "courseCode": "ME201ES"
+    "courseCode": "ME201ES",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
   },
 {
     "id": "EGCAD-MODEL-UNDATED-7-a",
     "subjectId": "EGCAD",
     "chapter": 3,
-    "part": "B",
+    "part": "ALL",
     "marks": 6,
     "years": [],
     "frequency": 1,
@@ -388403,7 +394639,7 @@ const QUESTIONS_DATABASE = [
     "semester": "II",
     "examType": "Model Paper",
     "regulation": "MR-22",
-    "paperOrder": 5,
+    "paperOrder": 4,
     "sourceOrder": 8,
     "appearances": [
       {
@@ -388418,20 +394654,22 @@ const QUESTIONS_DATABASE = [
         "page": 2,
         "qno": "7.a",
         "marks": 6,
-        "part": "B",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
         "courseCode": "ME201ES",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
       }
     ],
     "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
-    "courseCode": "ME201ES"
+    "courseCode": "ME201ES",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
   },
 {
     "id": "EGCAD-MODEL-UNDATED-7-b",
     "subjectId": "EGCAD",
     "chapter": 4,
-    "part": "B",
+    "part": "ALL",
     "marks": 6,
     "years": [],
     "frequency": 1,
@@ -388444,7 +394682,7 @@ const QUESTIONS_DATABASE = [
     "semester": "II",
     "examType": "Model Paper",
     "regulation": "MR-22",
-    "paperOrder": 5,
+    "paperOrder": 4,
     "sourceOrder": 9,
     "appearances": [
       {
@@ -388459,20 +394697,22 @@ const QUESTIONS_DATABASE = [
         "page": 2,
         "qno": "7.b",
         "marks": 6,
-        "part": "B",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
         "courseCode": "ME201ES",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
       }
     ],
     "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
-    "courseCode": "ME201ES"
+    "courseCode": "ME201ES",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
   },
 {
     "id": "EGCAD-MODEL-UNDATED-8-a",
     "subjectId": "EGCAD",
     "chapter": 5,
-    "part": "B",
+    "part": "ALL",
     "marks": 8,
     "years": [],
     "frequency": 1,
@@ -388485,7 +394725,7 @@ const QUESTIONS_DATABASE = [
     "semester": "II",
     "examType": "Model Paper",
     "regulation": "MR-22",
-    "paperOrder": 5,
+    "paperOrder": 4,
     "sourceOrder": 10,
     "appearances": [
       {
@@ -388500,20 +394740,22 @@ const QUESTIONS_DATABASE = [
         "page": 2,
         "qno": "8.a",
         "marks": 8,
-        "part": "B",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
         "courseCode": "ME201ES",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
       }
     ],
     "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
-    "courseCode": "ME201ES"
+    "courseCode": "ME201ES",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
   },
 {
     "id": "EGCAD-MODEL-UNDATED-8-b",
     "subjectId": "EGCAD",
     "chapter": 2,
-    "part": "B",
+    "part": "ALL",
     "marks": 4,
     "years": [],
     "frequency": 1,
@@ -388526,7 +394768,7 @@ const QUESTIONS_DATABASE = [
     "semester": "II",
     "examType": "Model Paper",
     "regulation": "MR-22",
-    "paperOrder": 5,
+    "paperOrder": 4,
     "sourceOrder": 11,
     "appearances": [
       {
@@ -388541,14 +394783,16 @@ const QUESTIONS_DATABASE = [
         "page": 2,
         "qno": "8.b",
         "marks": 4,
-        "part": "B",
+        "part": "ALL",
         "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
         "courseCode": "ME201ES",
-        "regulation": "MR-22"
+        "regulation": "MR-22",
+        "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
       }
     ],
     "branch": "Common to CE, EEE, ME, ECE, MCT & MME",
-    "courseCode": "ME201ES"
+    "courseCode": "ME201ES",
+    "choiceInstruction": "Answer any FIVE Questions (Each question carries 12 marks)"
   }
 // END GENERATED FIRST-YEAR QUESTIONS
 ];

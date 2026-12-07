@@ -37,9 +37,30 @@ function cleanText(value) {
   return String(value == null ? '' : value).replace(/\s+/g, ' ').trim();
 }
 
+function splitPipeFields(text) {
+  const fields = [];
+  let current = '';
+  for (let i = 0; i < text.length; i++) {
+    const ch = text[i];
+    if (ch === '\\' && text[i + 1] === '|') {
+      current += '|';
+      i += 1;
+      continue;
+    }
+    if (ch === '|') {
+      fields.push(current);
+      current = '';
+      continue;
+    }
+    current += ch;
+  }
+  fields.push(current);
+  return fields;
+}
+
 function splitQuestionRow(row, paperId, index) {
   if (typeof row === 'string') {
-    const parts = row.split('|');
+    const parts = splitPipeFields(row);
     if (parts.length < 6) {
       fail(paperId + ' row ' + (index + 1) + ' needs at least six fields: ' + JSON.stringify(row));
     }
@@ -49,27 +70,44 @@ function splitQuestionRow(row, paperId, index) {
       marks: Number(parts[2]),
       chapter: Number(parts[3]),
       page: Number(parts[4]),
-      question: parts.slice(5, 6).join('|'),
+      question: parts[5],
       orGroup: (parts[6] || '').trim(),
       orRole: (parts[7] || '').trim().toUpperCase(),
       figure: (parts[8] || '').trim(),
       figureNote: (parts[9] || '').trim(),
       // Some photographed papers keep page 2 in a separate Drive image.
       // `file` overrides the paper-level Drive id for that printed page.
-      file: (parts[10] || '').trim()
+      file: (parts[10] || '').trim(),
+      locationHint: (parts[11] || '').trim(),
+      id: (parts[12] || '').trim()
     };
   }
-  return row;
+  return Object.assign({}, row, {
+    qno: String(row.qno || '').trim(),
+    part: String(row.part || '').trim().toUpperCase(),
+    marks: Number(row.marks),
+    chapter: Number(row.chapter),
+    page: Number(row.page),
+    question: String(row.question || ''),
+    orGroup: row.orGroup ? String(row.orGroup).trim() : '',
+    orRole: row.orRole ? String(row.orRole).trim().toUpperCase() : '',
+    figure: row.figure ? String(row.figure).trim() : '',
+    figureNote: row.figureNote ? String(row.figureNote).trim() : '',
+    file: row.file ? String(row.file).trim() : '',
+    locationHint: row.locationHint ? String(row.locationHint).trim() : '',
+    choiceInstruction: row.choiceInstruction ? String(row.choiceInstruction).trim() : '',
+    id: row.id ? String(row.id).trim() : ''
+  });
 }
 
 function validateQuestion(q, paper, index) {
   const where = paper.id + ' row ' + (index + 1);
   if (!q.qno) fail(where + ': missing printed question number');
-  if (q.part !== 'A' && q.part !== 'B') fail(where + ': part must be A or B');
+  if (q.part !== 'A' && q.part !== 'B' && q.part !== 'ALL') fail(where + ': part must be A, B, or ALL');
   if (!Number.isFinite(q.marks) || q.marks <= 0) fail(where + ': invalid marks ' + q.marks);
   if (!Number.isInteger(q.chapter) || q.chapter < 1 || q.chapter > 5) fail(where + ': invalid unit ' + q.chapter);
   if (!Number.isInteger(q.page) || q.page < 1) fail(where + ': invalid page ' + q.page);
-  if (!q.question) fail(where + ': empty question');
+  if (!q.question || !String(q.question).trim()) fail(where + ': empty question');
   if (q.orGroup && !['A', 'B'].includes(q.orRole)) fail(where + ': OR group needs orRole A/B');
   if (!q.orGroup && q.orRole) fail(where + ': orRole without orGroup');
   if (q.file && !/^[A-Za-z0-9_-]{20,}$/.test(q.file)) fail(where + ': invalid per-question Drive id');
@@ -96,12 +134,14 @@ function expand() {
         if (seen.has(q.qno)) fail(paper.id + ': duplicate printed question number ' + q.qno);
         seen.add(q.qno);
         const safeQno = q.qno.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
-        const id = paper.id + '-' + safeQno;
+        const id = q.id || (paper.id + '-' + safeQno);
         // Undated model papers keep an honest empty year list instead of
         // inventing a sitting. Every real paper still has a numeric year.
         const paperYear = Number.isFinite(paper.year) ? paper.year : null;
         const paperMonth = Number.isFinite(paper.month) ? paper.month : null;
         const sourceFileId = q.file || paper.driveFileId;
+        const choiceInstr = q.choiceInstruction || paper.choiceInstruction || '';
+        const locHint = q.locationHint || paper.locationHint || '';
         const appearance = {
           year: paperYear,
           month: paperMonth,
@@ -119,6 +159,8 @@ function expand() {
         if (paper.branch) appearance.branch = paper.branch;
         if (paper.courseCode) appearance.courseCode = paper.courseCode;
         if (paper.regulation) appearance.regulation = paper.regulation;
+        if (choiceInstr) appearance.choiceInstruction = choiceInstr;
+        if (locHint) appearance.locationHint = locHint;
 
         const record = {
           id,
@@ -143,6 +185,8 @@ function expand() {
         };
         if (paper.branch) record.branch = paper.branch;
         if (paper.courseCode) record.courseCode = paper.courseCode;
+        if (choiceInstr) record.choiceInstruction = choiceInstr;
+        if (locHint) record.locationHint = locHint;
         if (q.orGroup) {
           record.orGroup = q.orGroup;
           record.orRole = q.orRole;
@@ -278,4 +322,4 @@ function main() {
 
 if (require.main === module) main();
 
-module.exports = { expand, formatRecords, TARGET_IDS, BEGIN_MARKER, END_MARKER };
+module.exports = { expand, formatRecords, splitQuestionRow, TARGET_IDS, BEGIN_MARKER, END_MARKER };

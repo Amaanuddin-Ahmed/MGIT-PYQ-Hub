@@ -47,16 +47,116 @@ module.exports = [
       '3.d|B|5|4|1|Draw the h-parameters equivalent circuit for a common base configuration. Define the h-parameters of the transistor in CB configuration.|3|B',
       '4.a|B|5|3|1|Explain the need for biasing the transistor. Define the stability factors.|4|A',
       '4.b|B|5|3|1|Determine the operating point of the transistor in CE Configuration using Fixed Bias technique with β = 150, VBE = 0.3V, VCC = 12V, RC = 3.3 KΩ and RB = 470 KΩ.|4|A',
-      '4.c|B|5|3|1|Draw the voltage divider bias circuit and deduce the expression for its stability factor (S).|4|B',
-      '4.d|B|5|3|1|Mention the advantages and disadvantages of the fixed bias and collector to base bias circuits.|4|B',
-      '5.a|B|5|4|1|Using h-parameter model of CB amplifier, define and deduce the expressions for current gain, voltage gain, input resistance.|5|A',
-      '5.b|B|5|4|1|A CB amplifier has Rs = 1KΩ and RL = 12 KΩ, consider h- parameters as hfb = 22Ω, hrb = -0.98, hib = 0.49μA/V, hob = 2.9 x10^-6. Calculate the values of input resistance, output resistance, current gain and voltage gain.|5|A',
-      '5.c|B|5|4|1|What is the purpose of emitter bypass capacitor in the CE amplifier? Explain impact of it on voltage gain, input resistance and stability of the CE amplifier.|5|B',
-      '5.d|B|5|4|1|A CE amplifier with RC = 3.3KΩ, RE = 1KΩ, hfe =100 and hie=1 KΩ, determine the voltage gain of the amplifier with and without emitter bypass capacitor using approximate model.|5|B',
-      '6.a|B|5|5|1|Compare BJT, JFET and MOSFET transistors.|6|A',
-      '6.b|B|5|5|1|Explain the operation and characteristics of the MOSFET in enhancement mode.|6|A',
-      '6.c|B|5|5|1|Explain the operation of Photo Diode and LED.|6|B',
-      '6.d|B|5|5|1|Explain the characteristics of the UJT.|6|B'
+      {
+        qno: '4.c',
+        part: 'B',
+        marks: 5,
+        chapter: 3,
+        page: 1,
+        question: "Draw the voltage divider bias circuit and deduce the expression for its stability factor (S').",
+        orGroup: '4',
+        orRole: 'B',
+        locationHint: 'Lower printed page inside the two-page scan (Q4(c)).'
+      },
+      {
+        qno: '4.d',
+        part: 'B',
+        marks: 5,
+        chapter: 3,
+        page: 1,
+        question: 'Mention the advantages and disadvantages of the fixed bias and collector to base bias circuits.',
+        orGroup: '4',
+        orRole: 'B',
+        locationHint: 'Lower printed page inside the two-page scan (Q4(d)).'
+      },
+      {
+        qno: '5.a',
+        part: 'B',
+        marks: 5,
+        chapter: 4,
+        page: 1,
+        question: 'Using h-parameter model of CB amplifier, define and deduce the expressions for current gain, voltage gain, input resistance.',
+        orGroup: '5',
+        orRole: 'A',
+        locationHint: 'Lower printed page inside the two-page scan (Q5(a)).'
+      },
+      {
+        qno: '5.b',
+        part: 'B',
+        marks: 5,
+        chapter: 4,
+        page: 1,
+        question: 'A CB amplifier has Rs = 1KΩ and RL = 12 KΩ, consider h- parameters as hib = 22Ω, hfb = -0.98, hob = 0.49μA/V, hrb = 2.9 x10^-4. Calculate the values of input resistance, output resistance, current gain and voltage gain.',
+        orGroup: '5',
+        orRole: 'A',
+        locationHint: 'Lower printed page inside the two-page scan (Q5(b)).'
+      },
+      {
+        qno: '5.c',
+        part: 'B',
+        marks: 5,
+        chapter: 4,
+        page: 1,
+        question: 'What is the purpose of emitter bypass capacitor in the CE amplifier? Explain impact of it on voltage gain, input resistance and stability of the CE amplifier.',
+        orGroup: '5',
+        orRole: 'B',
+        locationHint: 'Lower printed page inside the two-page scan (Q5(c)).'
+      },
+      {
+        qno: '5.d',
+        part: 'B',
+        marks: 5,
+        chapter: 4,
+        page: 1,
+        question: 'A CE amplifier with RC = 3.3KΩ, RE = 1KΩ, hfe =100 and hie=1 KΩ, determine the voltage gain of the amplifier with and without emitter bypass capacitor using approximate model.',
+        orGroup: '5',
+        orRole: 'B',
+        locationHint: 'Lower printed page inside the two-page scan (Q5(d)).'
+      },
+      {
+        qno: '6.a',
+        part: 'B',
+        marks: 5,
+        chapter: 5,
+        page: 1,
+        question: 'Compare BJT, JFET and MOSFET transistors.',
+        orGroup: '6',
+        orRole: 'A',
+        locationHint: 'Lower printed page inside the two-page scan (Q6(a)).'
+      },
+      {
+        qno: '6.b',
+        part: 'B',
+        marks: 5,
+        chapter: 5,
+        page: 1,
+        question: 'Explain the operation and characteristics of the MOSFET in enhancement mode.',
+        orGroup: '6',
+        orRole: 'A',
+        locationHint: 'Lower printed page inside the two-page scan (Q6(b)).'
+      },
+      {
+        qno: '6.c',
+        part: 'B',
+        marks: 5,
+        chapter: 5,
+        page: 1,
+        question: 'Explain the operation of Photo Diode and LED.',
+        orGroup: '6',
+        orRole: 'B',
+        locationHint: 'Lower printed page inside the two-page scan (Q6(c)).'
+      },
+      {
+        qno: '6.d',
+        part: 'B',
+        marks: 5,
+        chapter: 5,
+        page: 1,
+        question: 'Explain the characteristics of the UJT.',
+        orGroup: '6',
+        orRole: 'B',
+        locationHint: 'Lower printed page inside the two-page scan (Q6(d)).'
+      }
     ]
   }
 ];

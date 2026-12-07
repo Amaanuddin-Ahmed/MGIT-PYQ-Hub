@@ -578,6 +578,16 @@ html[data-theme="dark"] .ch-badge {
   color: #a5b4fc !important;
 }
 
+html[data-theme="dark"] .pyq-part-header {
+  background: #131f35 !important;
+}
+
+html[data-theme="dark"] .ch-badge.pyq-part-badge {
+  background: linear-gradient(135deg, #312e81 0%, #4338ca 100%) !important;
+  border-color: rgba(129, 140, 248, 0.55) !important;
+  color: #ffffff !important;
+}
+
 html[data-theme="dark"] .ch-count-badge {
   background: rgba(59, 130, 246, 0.18) !important;
   border: 1px solid rgba(59, 130, 246, 0.35) !important;
@@ -743,6 +753,18 @@ html[data-theme="dark"] .q-meta-chip.rep-chip {
   background: rgba(244, 63, 94, 0.18) !important;
   border-color: rgba(244, 63, 94, 0.4) !important;
   color: #fda4af !important;
+}
+
+html[data-theme="dark"] .q-meta-chip.choice-chip {
+  background: rgba(16, 185, 129, 0.16) !important;
+  border-color: rgba(52, 211, 153, 0.35) !important;
+  color: #a7f3d0 !important;
+}
+
+html[data-theme="dark"] .q-meta-chip.provenance-chip {
+  background: rgba(148, 163, 184, 0.14) !important;
+  border-color: rgba(148, 163, 184, 0.32) !important;
+  color: #cbd5e1 !important;
 }
 
 html[data-theme="dark"] .btn-q-drive {
