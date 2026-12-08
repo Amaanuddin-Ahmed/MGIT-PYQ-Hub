@@ -81,7 +81,6 @@
     maxAppHistoryIndex: 0,
     selectedFiles: [],
     homeScrollY: 0,
-    scrollMemory: {},
     currentTourStep: 0,
     tourActive: false,
     tourTimers: [],
@@ -225,7 +224,6 @@
     uploadContributorName: document.getElementById('uploadContributorName'),
     filePickerBox: document.getElementById('filePickerBox'),
     contribFilesInput: document.getElementById('contribFilesInput'),
-    selectedFilesList: document.getElementById('selectedFilesList'),
     contribHandoffPanel: document.getElementById('contribHandoffPanel'),
     contribHandoffNote: document.getElementById('contribHandoffNote'),
     copyContribMessageBtn: document.getElementById('copyContribMessageBtn'),
@@ -1499,19 +1497,6 @@ Do not provide meta-advice, revision hints, or disclaimers—write the actual wo
         span.textContent = item.label;
         el.appBreadcrumb.appendChild(span);
       }
-    });
-  }
-
-  function rememberScroll(key) {
-    if (!key) return;
-    state.scrollMemory[key] = window.scrollY || 0;
-  }
-
-  function restoreScroll(key) {
-    if (!key) return;
-    const y = Number(state.scrollMemory[key]) || 0;
-    requestAnimationFrame(() => {
-      window.scrollTo({ top: y, left: 0, behavior: 'auto' });
     });
   }
 
@@ -3795,13 +3780,6 @@ Do not provide meta-advice, revision hints, or disclaimers—write the actual wo
     return Array.from(new Set(list.map(a => a && a.semester).filter(Boolean)));
   }
 
-  // The Drive folders mix in papers that are printed for other semesters (mostly
-  // IV-sem Java/DBMS/SE papers from MR-21/22). Label them honestly instead of
-  // pretending every paper is a III-semester paper.
-  function semesterBadgeHtml(q) {
-    return '';
-  }
-
   function createQuestionCardElement(q) {
     const isPartA = q.part === 'A';
     const row = document.createElement('div');
@@ -3911,26 +3889,6 @@ Do not provide meta-advice, revision hints, or disclaimers—write the actual wo
       return window.RichText.render(text);
     }
     return escapeHtml(text);
-  }
-
-  function solveQuestionWithGemini(q) {
-    const sub = SUBJECTS_DATA[q.subjectId] || state.currentSubject;
-    const subName = sub ? (sub.shortName + ' — ' + sub.title) : q.subjectId;
-    const partDesc = 'Part ' + q.part + ' (' + marksLabel(q.marks) + ', ' + (q.part === 'A' ? 'short answer' : 'long answer') + ')';
-
-    const promptText = 'Explain and solve this MGIT examination question from ' + subName + '. ' +
-      'Unit ' + q.chapter + ', ' + partDesc + ', paper: ' + q.paperName + '. ' +
-      'Question: ' + q.question + ' ' +
-      'Structure the answer with definitions, steps, a diagram description or formula where useful, and the key points needed for full marks.';
-
-    openGeminiModal();
-    if (el.geminiQueryInput) {
-      el.geminiQueryInput.value = promptText;
-      el.geminiQueryInput.focus();
-      const end = el.geminiQueryInput.value.length;
-      try { el.geminiQueryInput.setSelectionRange(end, end); } catch (e) {}
-    }
-    showToast('Question added. Tap send when you are ready.');
   }
 
   // -------------------------------------------------------------
@@ -4124,14 +4082,6 @@ Do not provide meta-advice, revision hints, or disclaimers—write the actual wo
     if (el.contribHandoffPanel) el.contribHandoffPanel.hidden = true;
 
     el.contribUploadModal.style.display = 'flex';
-  }
-
-  function handleFilesChosen(filesList) {
-    // Direct WhatsApp send flow - files attached directly in WhatsApp
-  }
-
-  function renderSelectedFiles() {
-    if (el.selectedFilesList) el.selectedFilesList.innerHTML = '';
   }
 
   function submitContribution(e) {
@@ -5453,11 +5403,6 @@ function formatGeminiResponse(rawText) {
     if (el.filePickerBox && el.contribFilesInput) {
       el.filePickerBox.addEventListener('click', () => {
         el.contribFilesInput.click();
-      });
-      el.contribFilesInput.addEventListener('change', (e) => {
-        if (e.target.files && e.target.files.length > 0) {
-          handleFilesChosen(e.target.files);
-        }
       });
     }
 
